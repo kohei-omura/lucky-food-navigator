@@ -130,13 +130,68 @@
         .fold-summary.muted { background: var(--surface-3); color: var(--muted); font-weight: 400; text-align: left; box-shadow: none; }
         /* スマホ幅: メダル・絵文字を一回り小さくし、店名が語の途中で折れないようにする
            （375pxで「いきなりステ／ーキ」と折り返していた） */
-        .shop-name-link { word-break: auto-phrase; line-height: 1.35; }
+        /* min-width:0 と overflow-wrap が無いと「シアトルズベストコーヒー」等の長い店名が折り返せず、横スクロールが出る */
+        .shop-info { min-width: 0; }
+        .shop-name-link { word-break: auto-phrase; overflow-wrap: anywhere; line-height: 1.35; max-width: 100%; }
         @media (max-width: 420px) {
             .rank { font-size: 1.6rem; margin-right: 6px; }
             .shop-icon { font-size: 2rem; margin-right: 10px; }
             .shop-name-link { font-size: 1.12rem; }
             .result-card { padding: 20px 18px; }
         }
+        /* ── 今日のおすすめメニュー ── */
+        .menu-box { background: var(--accent-soft); border-radius: var(--radius-sm); padding: 13px 15px; margin-bottom: 12px; }
+        .menu-head { font-size: 0.75rem; font-weight: 700; color: var(--accent-ink); }
+        .menu-top { font-size: 1.12rem; font-weight: 900; line-height: 1.45; margin-top: 2px; color: var(--text); }
+        .menu-why, .menu-sub { font-size: 0.8rem; line-height: 1.6; margin-top: 4px; color: var(--reason-fg); }
+        .menu-box a { color: var(--accent-ink); font-size: 0.75rem; }
+        .lim-chip { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 0.7rem; font-weight: 700;
+            background: var(--closing-bg); color: var(--closing-fg); font-variant-numeric: tabular-nums; vertical-align: 0.1em; }
+        .menu-lims { margin-top: 8px; font-size: 0.8rem; color: var(--reason-fg); }
+        .menu-lims summary { cursor: pointer; font-weight: 700; color: var(--accent-ink); padding: 4px 0; }
+        .menu-lims ul { list-style: none; }
+        .menu-lims li { padding: 6px 0; border-top: 1px solid var(--line); line-height: 1.6; }
+        .menu-warn { margin-top: 6px; font-size: 0.73rem; line-height: 1.6; color: var(--closing-fg); }
+        .menu-note { font-size: 0.72rem; line-height: 1.7; color: var(--muted); margin-top: 14px; }
+        /* ── 食べた記録 ── */
+        .log-open { display: block; width: 100%; min-height: 48px; margin-bottom: 20px; border: 1px solid var(--line); border-radius: 15px;
+            background: var(--surface); color: var(--accent-ink); font: inherit; font-weight: 900; cursor: pointer; box-shadow: var(--shadow-sm); }
+        .log-row { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; margin-top: 12px; }
+        .visit-note { font-size: 0.75rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+        .log-dialog { margin: auto; width: min(480px, calc(100vw - 24px)); max-height: 88vh; max-height: 88dvh; overflow-y: auto;
+            border: 0; border-radius: var(--radius); background: var(--surface); color: var(--text); box-shadow: var(--shadow-lg); }
+        .log-dialog::backdrop { background: rgba(0, 0, 0, 0.55); }
+        .log-inner { padding: 0 18px 20px; }
+        .log-head { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; padding: 14px 0 10px; background: var(--surface); }
+        .log-head h2 { font-size: 1.1rem; }
+        .log-close { width: 40px; height: 40px; border: 0; border-radius: 50%; background: var(--btn-muted-bg); color: var(--btn-muted-fg); font-size: 1rem; cursor: pointer; }
+        .log-primary, .log-back, .log-danger { display: block; width: 100%; min-height: 48px; margin-top: 10px; border: 0; border-radius: 14px; font: inherit; font-weight: 900; cursor: pointer; }
+        .log-primary { background: var(--score-1); color: #fff; }
+        .log-back { background: var(--btn-muted-bg); color: var(--btn-muted-fg); }
+        .log-danger { background: transparent; color: var(--accent-ink); border: 1px solid var(--accent-ink); }
+        .log-stat { margin-top: 14px; font-size: 0.8rem; color: var(--muted); line-height: 1.6; font-variant-numeric: tabular-nums; }
+        .log-empty { text-align: center; padding: 28px 0; font-size: 0.88rem; line-height: 1.9; color: var(--muted); }
+        .log-list { list-style: none; margin-top: 8px; }
+        .log-list li { padding: 12px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+        .log-date { font-size: 0.78rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+        .log-star { color: var(--closing-fg); letter-spacing: 0.05em; }
+        .log-shop { font-weight: 900; }
+        .log-menus, .log-memo { font-size: 0.87rem; line-height: 1.6; color: var(--reason-fg); }
+        .log-memo { white-space: pre-wrap; }
+        .log-edit { min-height: 36px; border: 0; background: none; color: var(--accent-ink); font: inherit; font-size: 0.78rem; text-decoration: underline; cursor: pointer; }
+        .log-field { display: block; margin-top: 14px; border: 0; font-size: 0.82rem; font-weight: 700; color: var(--muted-strong); min-width: 0; }
+        .log-field[hidden] { display: none; }
+        /* 16px 未満だと iOS が入力時に画面を拡大してしまう */
+        .log-field input, .log-field select, .log-field textarea { display: block; width: 100%; min-height: 44px; margin-top: 5px; padding: 9px 12px; font: inherit; font-size: 16px; font-weight: 400;
+            border: 1px solid var(--muted); border-radius: 10px; background: var(--surface); color: var(--text); }
+        .log-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+        .log-hint { font-weight: 400; color: var(--muted); }
+        .log-add { display: flex; gap: 8px; margin-top: 8px; }
+        .log-add input { flex: 1; margin-top: 0; min-width: 0; }
+        .log-add button { border: 0; border-radius: 10px; padding: 0 16px; background: var(--btn-muted-bg); color: var(--btn-muted-fg); font: inherit; font-weight: 700; cursor: pointer; }
+        .log-stars button { width: 44px; height: 44px; border: 0; background: none; font-size: 1.7rem; line-height: 1; color: var(--line); cursor: pointer; -webkit-text-stroke: 1px var(--muted); }
+        .log-stars button.on { color: #F5A623; -webkit-text-stroke-color: transparent; }
+        .log-error { min-height: 1.4em; margin-top: 8px; font-size: 0.82rem; color: var(--accent-ink); }
         /* 閉店が近い店の残り時間 */
         .closing-chip {
             display: inline-block; margin-left: 6px; padding: 2px 8px; border-radius: 999px;
@@ -674,6 +729,8 @@
         ✨ 今すぐ食べるべき店を占う ✨
     </button>
     
+    <button type="button" class="log-open" onclick="lfnLogOpen()">📖 食べた記録</button>
+
     <div class="loading" id="loading">
         <div class="loading-icon">🔮</div>
         <div class="loading-text">星々に問いかけています...</div>
@@ -687,6 +744,7 @@
     </footer>
 </div>
 
+<script src="menus.js"></script>
 <script>
 // ========== イオンモール宮崎 全飲食店データ ==========
 const restaurants = [
@@ -1049,7 +1107,8 @@ function lfnRecentShops() {
   for (let i = 1; i <= LFN_AVOID_DAYS; i++) {
     const d = lfnNow(); d.setDate(d.getDate() - i); keys.push(lfnDateKey(d));
   }
-  return lfnHist().filter(x => x && keys.indexOf(x.date) >= 0).map(x => x.shop);
+  return lfnHist().filter(x => x && keys.indexOf(x.date) >= 0).map(x => x.shop)
+    .concat(lfnVisitedShops(lfnNow(), LFN_AVOID_DAYS).map(x => x.shop));   // 実際に行った店も被りとみなす
 }
 // 候補順を組み立てる。除外ではなく「後ろへ降格」。スコアも表示順位も変えない
 function lfnBuildCandidates(openShops) {
@@ -1062,7 +1121,11 @@ function lfnBuildCandidates(openShops) {
 }
 // 代表メニュー。先頭タグが店名そのもの（「スタバ」「タリーズ」）やジャンル名（「カフェ」「和食」）の店は
 // 「タリーズコーヒーのタリーズ」のような表示になるため、データ側の food を優先する。
-function lfnFoodOf(shop) { return shop.food || (shop.tags && shop.tags[0]) || shop.genre || ''; }
+// menus.js にデータがある店は、その日のおすすめメニューを使う。
+function lfnFoodOf(shop, now) {
+  const m = lfnPickMenu(shop, now || lfnNow(), _lfnMood);
+  return m ? m.name : (shop.food || (shop.tags && shop.tags[0]) || shop.genre || '');
+}
 
 function lfnShareText() {
   const s = _candList[_candIdx];
@@ -1114,7 +1177,7 @@ function lfnRenderFeatured() {
   if (!s) return;
   const nameEl = document.getElementById('featuredShop');
   const navEl  = document.getElementById('candNav');
-  if (nameEl) nameEl.innerHTML = s.emoji + ' ' + s.name + 'の' + lfnFoodOf(s);
+  if (nameEl) nameEl.textContent = s.emoji + ' ' + s.name + 'の' + lfnFoodOf(s);
   // 旧実装は被り回避や「別の候補」でランキング🥇以外の店を出しても「運気相性が最高です！」と表示していた
   const noteEl = document.getElementById('featuredNote');
   if (noteEl) noteEl.textContent = (!_rankTopName || s.name === _rankTopName)
@@ -1789,6 +1852,10 @@ function lfnVarietyPenalty(now, extraShown) {
         const ageW = 1 - (age - 1) / LFN_SHOWN_DAYS;           // 昨日=1.0 → 14日前=約0.07
         h.names.forEach((n, i) => { pen[n] = (pen[n] || 0) + ageW * (POS_W[i] || 0); });
     });
+    // 実際に行った店（食べた記録）は「1位で表示した」と同じ重さで後ろへ回す
+    lfnVisitedShops(now, LFN_SHOWN_DAYS).forEach(x => {
+        pen[x.shop] = (pen[x.shop] || 0) + 1 - (lfnDaysBetween(x.date, today) - 1) / LFN_SHOWN_DAYS;
+    });
     Object.keys(pen).forEach(n => { pen[n] = Math.min(pen[n], 1.6) * LFN_VARIETY; });
     return pen;
 }
@@ -1812,7 +1879,8 @@ function lfnApplyRotation(list, now, extraShown) {
     let arr = list.slice();
     const today = lfnDateKey(now);
     const recent = lfnRecentTops(now, LFN_TOP_DAYS)
-        .concat((extraShown || []).filter(h => h.date < today && h.names.length).map(h => h.names[0]));
+        .concat((extraShown || []).filter(h => h.date < today && h.names.length).map(h => h.names[0]))
+        .concat(lfnVisitedShops(now, LFN_TOP_DAYS).map(x => x.shop));   // 最近実際に行った店も1位にしない
 
     // ⓪ 最近上位に出た店を少し下げて並べ直す（点数は変えず、並びだけを調整する）
     const pen = lfnVarietyPenalty(now, extraShown);
@@ -1986,6 +2054,304 @@ function lfnOpenBadge(shop, now) {
         'border-radius:999px;background:var(--chip-muted-bg);color:var(--chip-muted-fg);font-weight:700;">' + txt + '</span>';
 }
 
+// ════════════════════════════════════════════════════════════
+//  今日のおすすめメニュー
+//  データは menus.js（公式サイト等で実在を確認した商品だけ・出典つき）。
+//  期間限定は from〜to の間だけ候補に入り、期間が過ぎれば自動で消える。
+//  点数は「どの店か」には影響させない（店の順位は従来どおり。メニューは店が決まったあとに選ぶ）。
+// ════════════════════════════════════════════════════════════
+const LFN_MENUS = (window.LFN_MENU_DATA && window.LFN_MENU_DATA.shops) ? window.LFN_MENU_DATA : { checked: '', shops: {} };
+const LFN_OPEN_END_DAYS  = 21;   // 終了日が未公表の限定品を、確認日から何日まで出すか
+const LFN_UPCOMING_DAYS  = 7;    // 何日前から「まもなく発売」を出すか
+const LFN_MENU_STALE_DAYS = 30;  // 確認日からこれ以上たったら「情報が古い可能性」を出す
+const LFN_ATE_DAYS = 14;         // 最近食べたメニューとみなす日数
+
+function lfnEsc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+function lfnAddDays(key, n) {
+    const d = new Date(key + 'T12:00:00'); d.setDate(d.getDate() + n); return lfnDateKey(d);
+}
+function lfnDaysBetween(a, b) { return Math.round((new Date(b + 'T12:00:00') - new Date(a + 'T12:00:00')) / 86400000); }
+function lfnMD(key) { return +key.slice(5, 7) + '/' + +key.slice(8, 10); }
+
+// その日の { regular, limited(販売中), upcoming(まもなく発売) }
+function lfnMenusOf(shop, now) {
+    const m = LFN_MENUS.shops[shop.name] || {};
+    const today = lfnDateKey(now), out = { regular: m.regular || [], limited: [], upcoming: [] };
+    (m.limited || []).forEach(x => {
+        if (!x.from || (x.skip || []).indexOf(today) >= 0) return;     // skip: 期間中でも販売しない日
+        // hide: 「1月上旬終了予定」のように日付が確定していない場合の、表示をやめる目安日
+        const end = x.to || x.hide || lfnAddDays(LFN_MENUS.checked > x.from ? LFN_MENUS.checked : x.from, LFN_OPEN_END_DAYS);
+        if (today > end) return;
+        if (today >= x.from) out.limited.push(x);
+        else if (today >= lfnAddDays(x.from, -LFN_UPCOMING_DAYS)) out.upcoming.push(x);
+    });
+    return out;
+}
+
+// 味 → 五行（五味: 甘=土・辛=金・鹹(海のもの)=水、火を使う肉・濃厚な品=火、野菜・軽い品=木）
+const MENU_TASTE_ELEM = { sweet: '土', spicy: '金', fish: '水', cold: '水', meat: '火', rich: '火', veg: '木', light: '木' };
+const MENU_ELEM_WORD = { '土': '甘みのある品', '金': '辛みのある品', '水': '海の幸・冷たい品', '火': '肉や濃厚な品', '木': '野菜・軽めの品' };
+//                      朝 昼 おやつ 夕 深夜
+const MENU_KIND_PT = {
+    main:     [1, 4, 0, 5, 2], noodle: [1, 5, 1, 4, 3], don:   [1, 5, 1, 4, 2], teishoku: [1, 5, 1, 5, 1],
+    light:    [5, 4, 3, 2, 2], sweet:  [1, 1, 5, 2, 2], drink: [3, 1, 5, 2, 2], side:     [1, 1, 3, 1, 2],
+};
+const MENU_SLOT_WORD = ['朝', 'ランチ', 'おやつ', '夕食', '夜'];
+const MENU_MOOD = {
+    hearty: x => /main|don|teishoku/.test(x.kind) || lfnHasTaste(x, 'meat', 'rich'),
+    light:  x => lfnHasTaste(x, 'veg', 'fish', 'light'),
+    noodle: x => x.kind === 'noodle',
+    sweet:  x => x.kind === 'sweet' || lfnHasTaste(x, 'sweet'),
+    cafe:   x => x.kind === 'drink' || x.kind === 'light',
+};
+function lfnHasTaste(x) {
+    const t = x.taste || [];
+    for (let i = 1; i < arguments.length; i++) if (t.indexOf(arguments[i]) >= 0) return true;
+    return false;
+}
+
+// 販売中のメニューを今日の相性順に並べる。各要素に _pt（点）と _why（理由）を付ける
+function lfnRankMenus(shop, now, mood) {
+    const m = lfnMenusOf(shop, now);
+    const list = m.limited.map(x => ({ ...x, _limited: true })).concat(m.regular);
+    if (!list.length) return [];
+    const today = lfnDateKey(now), slot = mealSlot(now.getHours()), month = now.getMonth() + 1;
+    const dayK = getDayKyusei(now), dayCompat = SHOP_ELEM_COMPAT[dayK.elem] || {}, mine = GOGYO_COMPAT[BIRTH_KYUSEI_ELEMENT] || {};
+    const ate = {};                                  // メニュー名 → 最後に食べたのが何日前か
+    lfnLogOfShop(shop.name).forEach(e => {
+        const ago = lfnDaysBetween(e.date, today);
+        if (ago >= 0 && ago <= LFN_ATE_DAYS) e.menus.forEach(n => { ate[n] = Math.min(ate[n] === undefined ? 99 : ate[n], ago); });
+    });
+    const cold = month === 12 || month <= 2, hot = month >= 6 && month <= 9;
+    return list.map(x => {
+        const why = [];
+        // 1. 五行の相性（日盤 −3〜+4、本命星は ±2 に縮めて加える）。複数の味は最も相性の良いもので見る
+        let elemPt = 0, bestE = null;
+        (x.taste || []).forEach(t => {
+            const e = MENU_TASTE_ELEM[t]; if (!e) return;
+            const v = (dayCompat[e] || 0) + (mine[e] || 0) / 5;
+            if (bestE === null || v > elemPt) { elemPt = v; bestE = e; }
+        });
+        if (bestE && elemPt >= 2) why.push('日盤の' + dayK.name + 'と相性の良い「' + bestE + '」の気（' + MENU_ELEM_WORD[bestE] + '）');
+        // 2. 時間帯
+        const timePt = (MENU_KIND_PT[x.kind] || [2, 2, 2, 2, 2])[slot];
+        if (timePt >= 4) why.push(MENU_SLOT_WORD[slot] + '向き');
+        // 3. 季節
+        let seasonPt = 0;
+        // 「温かい」は多くの料理に付くので、汁物・鍋・ホットドリンクなど体が温まる品だけを季節の対象にする
+        const isWarm = lfnHasTaste(x, 'warm') && (x.kind === 'noodle' || x.kind === 'drink' || /鍋|スープ|しゃぶ|シチュー|グラタン|グラコロ|ドリア|あんかけ|煮|釜/.test(x.name)), isCold = lfnHasTaste(x, 'cold');
+        if (cold) { if (isWarm) { seasonPt = 1.5; why.push('寒い時期に温まる'); } else if (isCold) seasonPt = -2; }
+        if (hot)  { if (isCold) { seasonPt = 1.5; why.push('暑い時期に涼しい'); } else if (isWarm) seasonPt = -2; }
+        // 4. 期間限定（終わりが近いほど優先）
+        let limPt = 0;
+        if (x._limited) {
+            limPt = 2; const left = x.to ? lfnDaysBetween(today, x.to) : null;
+            if (left !== null && left <= 7) { limPt = 3; why.unshift(left === 0 ? '期間限定・今日まで' : '期間限定・あと' + left + '日'); }
+        }
+        // 5. 気分  6. 最近食べた品は後ろへ  7. 日替わりの変化
+        const moodPt = mood && MENU_MOOD[mood] && MENU_MOOD[mood](x) ? 5 : 0;
+        const ago = ate[x.name], atePt = ago === undefined ? 0 : (ago <= 7 ? -8 : -4);
+        let h = lfnDaySeed(now); for (const c of x.name) h = Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0;
+        h = Math.imul(h ^ (h >>> 15), 2246822519) >>> 0;
+        const uniq = (h % 1000) / 1000 * 4 - 2;
+        return { ...x, _why: why, _pt: elemPt + timePt + seasonPt + limPt + moodPt + atePt + uniq };
+    }).sort((a, b) => b._pt - a._pt);
+}
+function lfnPickMenu(shop, now, mood) { return lfnRankMenus(shop, now, mood)[0] || null; }
+function lfnLimitedLabel(x) {
+    return x.to ? '〜' + lfnMD(x.to) : (x.toNote || '終了日未公表');
+}
+
+// カード内の「今日のおすすめメニュー」欄。データが無い店では何も出さない
+function lfnMenuBox(shop, now) {
+    const rank = lfnRankMenus(shop, now, _lfnMood);
+    if (!rank.length) return '';
+    const m = lfnMenusOf(shop, now), top = rank[0];
+    const src = x => /^https:\/\//.test(x.src || '') ? ` <a href="${lfnEsc(x.src)}" target="_blank" rel="noopener noreferrer">公式等で確認</a>` : '';
+    const others = rank.slice(1).filter(x => !x._limited).slice(0, 2);
+    const lims = m.limited.filter(x => x.name !== top.name);
+    const limRow = (x, label) => `<li><span class="menu-lim-name">${lfnEsc(x.name)}</span> <span class="lim-chip">${lfnEsc(label)}</span>${src(x)}</li>`;
+    return `<div class="menu-box">
+        <div class="menu-head">🍴 今日のおすすめメニュー</div>
+        <div class="menu-top">${lfnEsc(top.name)}${top._limited ? ` <span class="lim-chip">期間限定 ${lfnEsc(lfnLimitedLabel(top))}</span>` : ''}</div>
+        ${top._why.length ? `<div class="menu-why">${lfnEsc(top._why.slice(0, 3).join(' ／ '))}${top._limited ? src(top) : ''}</div>` : ''}
+        ${others.length ? `<div class="menu-sub">次点：${others.map(x => lfnEsc(x.name)).join('、')}</div>` : ''}
+        ${lims.length || m.upcoming.length ? `<details class="menu-lims"><summary>期間限定をほかにも見る（${lims.length + m.upcoming.length}品）</summary><ul>${
+            lims.map(x => limRow(x, lfnLimitedLabel(x))).join('')}${m.upcoming.map(x => limRow(x, lfnMD(x.from) + '発売')).join('')}</ul></details>` : ''}
+        ${(LFN_MENUS.shops[shop.name] || {}).warn ? `<div class="menu-warn">⚠ ${lfnEsc(LFN_MENUS.shops[shop.name].warn)}</div>` : ''}
+    </div>`;
+}
+function lfnMenuNote(now) {
+    if (!LFN_MENUS.checked) return '';
+    const old = lfnDaysBetween(LFN_MENUS.checked, lfnDateKey(now)) > LFN_MENU_STALE_DAYS;
+    return `<p class="menu-note">メニュー情報は ${lfnMD(LFN_MENUS.checked)} 時点の公式サイト等によるものです。店舗により取り扱いがない・売り切れの場合があります。${
+        old ? '<br>⚠ 確認から' + LFN_MENU_STALE_DAYS + '日以上たっています。新しい期間限定が載っていない可能性があります。' : ''}</p>`;
+}
+
+// ════════════════════════════════════════════════════════════
+//  食べた記録（端末の localStorage に保存。外部には送らない）
+//  [{id, date:'YYYY-MM-DD', shop, menus:[...], rating:0〜5, memo}]
+//  おすすめの履歴(lfn_hist / lfn_shown)は「表示した店」、こちらは「実際に行った店」。
+//  記録した店は翌日以降のランキングで少し後ろへ、食べたメニューは14日間選ばれにくくなる。
+// ════════════════════════════════════════════════════════════
+const LFN_LOG_KEY = 'lfn_log';
+function lfnLogAll() {
+    let a = [];
+    try { a = JSON.parse(localStorage.getItem(LFN_LOG_KEY) || '[]'); } catch (e) {}
+    if (!Array.isArray(a)) return [];
+    return a.filter(x => x && x.id && x.shop && /^\d{4}-\d{2}-\d{2}$/.test(x.date))
+            .map(x => ({ ...x, menus: Array.isArray(x.menus) ? x.menus : [], rating: x.rating || 0, memo: x.memo || '' }))
+            .sort((p, q) => p.date < q.date ? 1 : p.date > q.date ? -1 : 0);
+}
+function lfnLogWrite(a) {
+    try { localStorage.setItem(LFN_LOG_KEY, JSON.stringify(a)); return true; } catch (e) { return false; }
+}
+// 保存できたら id、できなければ null。id を渡すとその記録を書き換える
+function lfnLogSave(e) {
+    const shop = String(e.shop || '').trim();
+    if (!shop || !/^\d{4}-\d{2}-\d{2}$/.test(e.date || '')) return null;
+    const id = e.id || Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+    const rec = { id, date: e.date, shop, menus: (e.menus || []).map(x => String(x).trim()).filter(Boolean),
+                  rating: Math.max(0, Math.min(5, +e.rating || 0)), memo: String(e.memo || '').trim() };
+    return lfnLogWrite([rec].concat(lfnLogAll().filter(x => x.id !== id))) ? id : null;
+}
+function lfnLogDelete(id) { return lfnLogWrite(lfnLogAll().filter(x => x.id !== id)); }
+function lfnLogOfShop(name) { return lfnLogAll().filter(x => x.shop === name); }
+// 今日より前の days 日以内に行った店
+function lfnVisitedShops(now, days) {
+    const today = lfnDateKey(now), from = lfnAddDays(today, -days);
+    return lfnLogAll().filter(x => x.date < today && x.date >= from);
+}
+function lfnVisitNote(shop, now) {
+    const v = lfnLogOfShop(shop.name);
+    if (!v.length) return '';
+    return v[0].date === lfnDateKey(now) ? '✅ 今日行きました（通算' + v.length + '回）' : '📖 前回 ' + lfnMD(v[0].date) + '・通算' + v.length + '回';
+}
+
+function lfnLogListHtml() {
+    const all = lfnLogAll();
+    if (!all.length) return '<p class="log-empty">まだ記録がありません。<br>お店のカードの「ここで食べた」か、上の「記録する」から残せます。</p>';
+    const ym = lfnDateKey(lfnNow()).slice(0, 7), cnt = {};
+    all.forEach(x => { cnt[x.shop] = (cnt[x.shop] || 0) + 1; });
+    const best = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a])[0];
+    const WD = ['日', '月', '火', '水', '木', '金', '土'];
+    return `<p class="log-stat">今月 ${all.filter(x => x.date.slice(0, 7) === ym).length}回 ／ 通算 ${all.length}回 ／ いちばん多い店：${lfnEsc(best)}（${cnt[best]}回）</p>
+        <ul class="log-list">${all.map(x => `<li>
+            <div class="log-date">${x.date.slice(0, 4)}/${lfnMD(x.date)}(${WD[new Date(x.date + 'T12:00:00').getDay()]})${x.rating ? ` <span class="log-star" role="img" aria-label="5点中${x.rating}点">${'★'.repeat(x.rating)}</span>` : ''}</div>
+            <div class="log-shop">${lfnEsc(x.shop)}</div>
+            ${x.menus.length ? `<div class="log-menus">${x.menus.map(lfnEsc).join('、')}</div>` : ''}
+            ${x.memo ? `<div class="log-memo">${lfnEsc(x.memo)}</div>` : ''}
+            <button type="button" class="log-edit" data-id="${lfnEsc(x.id)}" onclick="lfnLogForm({id:this.dataset.id})">編集・削除</button>
+        </li>`).join('')}</ul>`;
+}
+
+let _logEdit = null;     // 編集中の記録（新規なら id なし）
+function lfnLogOpen() {
+    document.getElementById('logTitle').textContent = '📖 食べた記録';
+    document.getElementById('logBody').innerHTML =
+        '<button type="button" class="log-primary" onclick="lfnLogForm({})">＋ 記録する</button>' + lfnLogListHtml();
+    const d = document.getElementById('logDialog');
+    if (!d.open) d.showModal();
+    d.scrollTop = 0;
+}
+// 入力画面。o.id があれば編集、o.shop があればその店で新規
+function lfnLogForm(o) {
+    const now = lfnNow(), old = o.id ? lfnLogAll().find(x => x.id === o.id) : null;
+    _logEdit = old ? { ...old, menus: old.menus.slice() } : { date: lfnDateKey(now), shop: o.shop || '', menus: [], rating: 0, memo: '' };
+    const known = restaurants.some(r => r.name === _logEdit.shop);
+    const other = !!_logEdit.shop && !known;
+    document.getElementById('logTitle').textContent = old ? '記録を編集' : '食べた記録をつける';
+    document.getElementById('logBody').innerHTML = `
+        <form id="logForm" onsubmit="event.preventDefault();lfnLogSubmit()">
+            <label class="log-field">行った日<input type="date" id="logDate" required max="${lfnDateKey(now)}" value="${_logEdit.date}"></label>
+            <label class="log-field">お店<select id="logShop" onchange="lfnLogShopChange()">
+                <option value="">選んでください</option>
+                ${['1F', '2F'].map(f => `<optgroup label="${f}">${restaurants.filter(r => r.floor === f).map(r =>
+                    `<option value="${lfnEsc(r.name)}"${r.name === _logEdit.shop ? ' selected' : ''}>${lfnEsc(r.name)}</option>`).join('')}</optgroup>`).join('')}
+                <option value="__other"${other ? ' selected' : ''}>その他のお店</option></select></label>
+            <label class="log-field" id="logOtherWrap"${other ? '' : ' hidden'}>お店の名前<input type="text" id="logOther" maxlength="60" value="${other ? lfnEsc(_logEdit.shop) : ''}"></label>
+            <fieldset class="log-field"><legend>食べたメニュー（複数選べます）</legend>
+                <div id="logMenus" class="log-chips"></div>
+                <div class="log-add"><input type="text" id="logMenuFree" maxlength="60" placeholder="一覧にないメニュー" aria-label="一覧にないメニュー"
+                    onkeydown="if(event.key==='Enter'&&!event.isComposing){event.preventDefault();lfnLogAddMenu();}"><button type="button" onclick="lfnLogAddMenu()">追加</button></div>
+            </fieldset>
+            <fieldset class="log-field"><legend>評価（任意）</legend><div class="log-stars">${[1, 2, 3, 4, 5].map(n =>
+                `<button type="button" data-n="${n}" aria-label="${n}点" onclick="lfnLogRate(${n})">★</button>`).join('')}</div></fieldset>
+            <label class="log-field">メモ（任意）<textarea id="logMemo" rows="2" maxlength="300">${lfnEsc(_logEdit.memo)}</textarea></label>
+            <p id="logError" class="log-error" role="alert"></p>
+            <button type="submit" class="log-primary">保存する</button>
+            ${old ? '<button type="button" class="log-danger" onclick="lfnLogRemove()">この記録を削除</button>' : ''}
+            <button type="button" class="log-back" onclick="lfnLogOpen()">記録の一覧へ</button>
+        </form>`;
+    lfnLogMenuChips(); lfnLogRate(_logEdit.rating, true);
+    const d = document.getElementById('logDialog');
+    if (!d.open) d.showModal();
+    d.scrollTop = 0;
+}
+function lfnLogCurrentShop() {
+    const v = document.getElementById('logShop').value;
+    return v === '__other' ? document.getElementById('logOther').value.trim() : v;
+}
+function lfnLogShopChange() {
+    document.getElementById('logOtherWrap').hidden = document.getElementById('logShop').value !== '__other';
+    _logEdit.menus = [];                    // 店を変えたら、前の店のメニュー選択は引き継がない
+    lfnLogMenuChips();
+}
+function lfnLogMenuChips() {
+    const shop = restaurants.find(r => r.name === document.getElementById('logShop').value);
+    let names = [];
+    if (shop) {
+        const date = document.getElementById('logDate').value || lfnDateKey(lfnNow());
+        names = lfnRankMenus(shop, new Date(date + 'T12:00:00')).map(x => x.name)
+            .concat(...lfnLogOfShop(shop.name).map(x => x.menus));   // 以前に自分で入力したメニューも選べるように
+    }
+    names = names.concat(_logEdit.menus).filter((n, i, a) => a.indexOf(n) === i);
+    document.getElementById('logMenus').innerHTML = names.map(n => {
+        const on = _logEdit.menus.indexOf(n) >= 0;
+        return `<button type="button" class="mood-chip${on ? ' on' : ''}" aria-pressed="${on}" data-n="${lfnEsc(n)}" onclick="lfnLogToggleMenu(this.dataset.n)">${lfnEsc(n)}</button>`;
+    }).join('') || '<span class="log-hint">お店を選ぶとメニューが出ます。自由入力もできます。</span>';
+}
+function lfnLogToggleMenu(n) {
+    const i = _logEdit.menus.indexOf(n);
+    if (i >= 0) _logEdit.menus.splice(i, 1); else _logEdit.menus.push(n);
+    lfnLogMenuChips();
+}
+function lfnLogAddMenu() {
+    const el = document.getElementById('logMenuFree'), v = el.value.trim();
+    if (!v) return;
+    if (_logEdit.menus.indexOf(v) < 0) _logEdit.menus.push(v);
+    el.value = ''; lfnLogMenuChips();
+}
+function lfnLogRate(n, set) {
+    _logEdit.rating = (!set && _logEdit.rating === n) ? 0 : n;      // 同じ星をもう一度押すと取り消し
+    document.querySelectorAll('.log-stars button').forEach(b => {
+        b.classList.toggle('on', +b.dataset.n <= _logEdit.rating);
+        b.setAttribute('aria-pressed', +b.dataset.n === _logEdit.rating);
+    });
+}
+function lfnLogSubmit() {
+    lfnLogAddMenu();                        // 「追加」を押し忘れた入力も保存する
+    const err = document.getElementById('logError');
+    const shop = lfnLogCurrentShop(), date = document.getElementById('logDate').value;
+    if (!shop) { err.textContent = 'お店を選んでください。'; return; }
+    if (!date || date > lfnDateKey(lfnNow())) { err.textContent = '行った日を今日までの日付で入れてください。'; return; }
+    const id = lfnLogSave({ id: _logEdit.id, date, shop, menus: _logEdit.menus, rating: _logEdit.rating, memo: document.getElementById('logMemo').value });
+    if (!id) { err.textContent = '保存できませんでした。端末の空き容量や、プライベートブラウズになっていないかを確認してください。'; return; }
+    // 端末の容量整理で記録が消されにくいよう、保存領域の保護を申請する（非対応なら何もしない）
+    try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); } catch (e) {}
+    lfnLogOpen(); lfnLogRefresh();
+}
+function lfnLogRemove() {
+    if (!confirm('この記録を削除しますか？元に戻せません。')) return;
+    lfnLogDelete(_logEdit.id); lfnLogOpen(); lfnLogRefresh();
+}
+// 結果を表示中なら、カードの「今日行きました」などを最新にする（当日の順位は変わらない）
+function lfnLogRefresh() {
+    if (document.getElementById('result').classList.contains('show')) startFortune({ instant: true });
+}
+
 // ========== ランキングのカード描画 ==========
 const LFN_TOP_VISIBLE = 10;      // 常時表示する順位の数
 let _rankTopName   = null;       // ランキング🥇の店（おすすめ文言の切替に使う）
@@ -2007,6 +2373,8 @@ function lfnShopCard(shop, i, now, isOpenList) {
     const tags = `<div class="tags">${shop.tags.map(t => `<span class="tag">#${t}</span>`).join('')}</div>`;
     // 店名は <button> にして、キーボード（Tab→Enter）でもマップを開けるようにする
     const nameBtn = `<button type="button" class="shop-name shop-name-link" onclick="openMap(this.dataset.name)" data-name="${shop.name}" aria-label="${shop.name}のフロアマップを開く"><span class="map-pin-icon">📍</span>${shop.name}</button>`;
+    const visit = lfnVisitNote(shop, now);
+    const logRow = `<div class="log-row"><button type="button" class="pill-btn" data-name="${shop.name}" onclick="lfnLogForm({shop:this.dataset.name})">🍽 ここで食べた</button>${visit ? `<span class="visit-note">${visit}</span>` : ''}</div>`;
     if (!isOpenList) {
         const scoreColor = 'var(--score-4)';
         return `
@@ -2021,13 +2389,14 @@ function lfnShopCard(shop, i, now, isOpenList) {
                     </div>
                     <div class="score-badge" style="background:${scoreColor};">運気スコア：${shop.score.toFixed(1)}点</div>
                     ${tags}
+                    ${logRow}
                 </div>`;
     }
     const medals = ['🥇','🥈','🥉'];
     const medal = i < 3 ? medals[i] : `${i+1}位`;
     const scoreColor = shop.score >= 90 ? 'var(--score-1)' : shop.score >= 80 ? 'var(--score-2)' : shop.score >= 70 ? 'var(--score-3)' : 'var(--score-4)';
     const yielded = shop._yielded
-        ? '<div style="font-size:0.72rem;color:var(--muted);margin:-6px 0 10px;">🔄 最近よく上位に出ているため、今日は少し順番を譲っています</div>' : '';
+        ? '<div style="font-size:0.72rem;color:var(--muted);margin:-6px 0 10px;">🔄 最近行った・よく上位に出ているため、今日は少し順番を譲っています</div>' : '';
     return `
                 <div class="result-card${i < 3 ? ' rank-' + (i + 1) : ''}">
                     <div class="shop-header">
@@ -2040,9 +2409,11 @@ function lfnShopCard(shop, i, now, isOpenList) {
                     </div>
                     <div class="score-badge" style="background:${scoreColor};">運気スコア：${shop.score.toFixed(1)}点${shop._moodHit?' <span style="font-size:0.72rem;">(気分マッチ)</span>':''}</div>
                     ${yielded}
+                    ${lfnMenuBox(shop, now)}
                     <div class="reason">${generateReason(shop, i+1, now)}</div>
                     ${i===0 ? lfnReasonChips(shop, now) : ''}
                     ${tags}
+                    ${logRow}
                 </div>`;
 }
 
@@ -2150,6 +2521,7 @@ function startFortune(opts) {
         }
 
         html += lfnPreview3(now);          // [v2] 2-C 向こう3日の1位予測
+        html += lfnMenuNote(now);
         html += '<button class="back-btn" onclick="startFortune()">🔮 再占い</button>';
         
         const resultEl = document.getElementById('result');
@@ -2257,6 +2629,14 @@ document.addEventListener('keydown', function(e){
 });
 
 </script>
+
+<!-- 食べた記録（<dialog> なので Escape で閉じる・フォーカスの閉じ込めはブラウザに任せる） -->
+<dialog id="logDialog" class="log-dialog" aria-labelledby="logTitle" onclick="if(event.target===this)this.close()">
+  <div class="log-inner">
+    <div class="log-head"><h2 id="logTitle">📖 食べた記録</h2><button type="button" class="log-close" aria-label="閉じる" onclick="document.getElementById('logDialog').close()">✕</button></div>
+    <div id="logBody"></div>
+  </div>
+</dialog>
 
 <!-- フロアマップモーダル -->
 <div class="map-modal" id="mapModal" role="dialog" aria-modal="true" aria-labelledby="mapShopName" aria-hidden="true" onclick="if(event.target===this)closeMap()">

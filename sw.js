@@ -1,7 +1,7 @@
 // Lucky Food Navigator Service Worker
-const CACHE = 'lfn-v4';
+const CACHE = 'lfn-v5';
 const SHELL = [
-  './', './index.html', './manifest.json',
+  './', './index.html', './menus.js', './manifest.json',
   './icon-192.png', './icon-512.png', './icon-512-maskable.png', './apple-touch-icon.png',
   // フロアマップもプリキャッシュする。画像が loading="lazy" かつ display:none なので、
   // 「マップを一度も開かずにオフラインへ」という流れでもマップを表示できるようにする。
@@ -58,11 +58,12 @@ self.addEventListener('fetch', e => {
   try { url = new URL(req.url); } catch (err) { return; }
   if (url.protocol !== 'http:' && url.protocol !== 'https:') return;
 
-  // HTML: ネット優先（更新を即反映）。ただし NAV_TIMEOUT_MS を超えたらキャッシュで先に表示する
-  if (req.mode === 'navigate' || (req.headers.get('accept') || '').includes('text/html')) {
+  // HTML と メニューデータ: ネット優先（更新を即反映。期間限定メニューが古いまま残らないように）。ただし NAV_TIMEOUT_MS を超えたらキャッシュで先に表示する
+  const isMenus = url.origin === location.origin && url.pathname.endsWith('/menus.js');
+  if (isMenus || req.mode === 'navigate' || (req.headers.get('accept') || '').includes('text/html')) {
     const [network, settled] = fetchAndCache(req);
     e.waitUntil(settled);
-    const fromCache = () => caches.match(req).then(r => r || caches.match('./index.html'));
+    const fromCache = () => caches.match(req).then(r => r || (isMenus ? null : caches.match('./index.html')));
     e.respondWith(new Promise(resolve => {
       let done = false;
       const finish = r => { if (!done && r) { done = true; resolve(r); } };

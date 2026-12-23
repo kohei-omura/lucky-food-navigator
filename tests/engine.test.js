@@ -68,7 +68,8 @@ test('理由文と代表メニュー', () => {
   const E = fresh();
   const now = at('2026-09-23T15:30:00');
   for (const s of E.calculateRestaurantScores(now, null)) assert.ok(!E.generateReason(s, 5, now).startsWith('。'), s.name);
-  assert.equal(E.lfnFoodOf(E.restaurants.find(s => s.name === 'タリーズコーヒー')), 'コーヒー');
+  const noMenu = loadEngine(NAMES, { menus: { checked: '', shops: {} } });     // メニューデータが無いときの代替表示
+  assert.equal(noMenu.lfnFoodOf(noMenu.restaurants.find(s => s.name === 'タリーズコーヒー')), 'コーヒー');
   assert.ok(!E.lfnMoodMatch(E.restaurants.find(s => s.name === 'とんかつ 濱かつ'), 'light'));
 });
 

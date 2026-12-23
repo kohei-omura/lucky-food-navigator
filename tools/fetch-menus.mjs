@@ -172,6 +172,22 @@ export function parseMallNews(html) {
     from: day(o.eventStartAt) || day(o.publicStartAt), to: day(o.eventEndAt) || day(o.publicEndAt), shop: ten ? str(ten.name) || str(ten.tenantName) : '' };
 }
 
+// ── モールの営業時間変更のお知らせ（年末年始・お盆など） → { 日付: { mall:[開,閉], rest:[開,閉] } }（0時からの分） ──
+export function parseHoursNotice(text, from) {
+  const out = {}, y0 = +from.slice(0, 4), m0 = +from.slice(5, 7);
+  let sec = null;
+  for (const l of text.split('\n').map(x => x.normalize('NFKC').replace(/[〜∼]/g, '~').trim())) {
+    if (/^[■◆●□【]/.test(l)) sec = /専門店/.test(l) ? 'mall' : /レストラン/.test(l) ? 'rest' : null;      // イオン（スーパー）・映画館などは対象外
+    const m = sec && l.match(/(\d{1,2})月(\d{1,2})日(?:\([^)]*\))?(?:\s*[~-]\s*(?:(\d{1,2})月)?(\d{1,2})日(?:\([^)]*\))?)?[^\d]*(\d{1,2}):(\d{2})\s*[~-]\s*(\d{1,2}):(\d{2})/);
+    if (!m) continue;
+    const open = +m[5] * 60 + +m[6], close = +m[7] * 60 + +m[8];
+    if (open < 360 || open > 780 || close < 840 || close > 1440 || +m[6] > 59 || +m[8] > 59) continue;           // ありえない時刻は採用しない
+    const year = mo => (+mo < m0 - 1 ? y0 + 1 : y0), first = key(year(m[1]), m[1], m[2]), last = m[4] ? key(year(m[3] || m[1]), m[3] || m[1], m[4]) : first;
+    for (let d = first, i = 0; d <= last && i < 21; d = addDays(d, 1), i++) (out[d] ||= {})[sec] = [open, close];
+  }
+  return out;
+}
+
 // ── 公式の「期間限定」ページ。載っている間だけ表示する ──
 export const PAGES = [
   { shop: 'ゴディバ', url: 'https://www.godiva.co.jp/drink/', parse: h => {
@@ -266,6 +282,21 @@ export async function collect({ today = jstToday(), cache, log = console.log }) 
     for (const u of Object.keys(cache.mall)) if (!ids.includes(u)) delete cache.mall[u];
     return { 掲載: ids.length, 新規: read, 失敗: failed };
   });
+  // 1b. モールからのお知らせのうち、営業時間・休館に関するもの
+  const hoursSrc = source('モール営業時間', async () => {
+    const ids = [...new Set([...(await get('https://miyazaki.aeonmall.jp/sitemap.xml')).matchAll(/https:\/\/miyazaki\.aeonmall\.jp\/news\/mallnews\/[0-9a-f-]{36}/g)].map(m => m[0]))];
+    let read = 0;
+    for (const u of ids) if (!(u in cache.hours)) {
+      const x = parseMallNews(await get(u)); read++;
+      cache.hours[u] = x && /営業時間|休館|休業/.test(x.title) ? { title: x.title, from: x.from, hours: parseHoursNotice(x.title + '\n' + x.body, x.from || today) } : null;
+    }
+    // 「随時更新」されることがあるので、これから先の日を含むお知らせは毎回読み直す
+    for (const [u, x] of Object.entries(cache.hours)) {
+      if (!ids.includes(u)) { if (!x || !Object.keys(x.hours).some(d => d >= today)) delete cache.hours[u]; continue; }
+      if (read < ids.length && x && Object.keys(x.hours).some(d => d >= today)) { const y = parseMallNews(await get(u)), h = y && parseHoursNotice(y.title + '\n' + y.body, y.from || today); if (h && Object.keys(h).length) x.hours = h; }
+    }
+    return { お知らせ: ids.length, 新規: read };
+  });
   // 2. グルメ Watch（全国チェーンの新商品）。今月と前月の一覧から、店名で始まる見出しだけ読む
   const news = source('グルメWatch', async () => {
     const [y, m] = today.split('-').map(Number), months = [[y, m], m === 1 ? [y - 1, 12] : [y, m - 1]];
@@ -295,7 +326,7 @@ export async function collect({ today = jstToday(), cache, log = console.log }) 
     cache.lists[p.shop] = l.filter(x => x.date <= today && x.date >= addDays(today, -120));
     return { 件数: l.length };
   }));
-  await Promise.all([mall, news, ...pages, ...lists]);
+  await Promise.all([mall, hoursSrc, news, ...pages, ...lists]);
 
   // ── 控えから今日の一覧を組み立てる（取得に失敗した情報源も、前回までの控えで続ける） ──
   for (const p of PAGES) for (const x of Object.values(cache.pages[p.shop] || {})) {
@@ -322,12 +353,14 @@ export async function collect({ today = jstToday(), cache, log = console.log }) 
   }
   for (const o of Object.values(out)) { o.limited.sort((a, b) => a.from < b.from ? 1 : a.from > b.from ? -1 : a.name < b.name ? -1 : 1); o.news.sort((a, b) => a.from < b.from ? 1 : -1); o.news = o.news.slice(0, 3); }
   const ordered = {}; for (const s of shops) if (out[s] && (out[s].limited.length || out[s].news.length)) ordered[s] = out[s];
-  return { shops: ordered, status };
+  const hours = {}; let src = '';
+  for (const [u, x] of Object.entries(cache.hours)) for (const [d, h] of Object.entries(x ? x.hours : {})) if (d >= today) { hours[d] = { ...hours[d], ...h }; src = u; }
+  return { shops: ordered, status, hours: Object.fromEntries(Object.entries(hours).sort()), hoursSrc: src };
 }
 
 export function render(data) {
   return '// 自動生成（tools/fetch-menus.mjs が毎日更新）。手で直しても次の更新で上書きされる。手で足すときは menus.js へ\n' +
-    'window.LFN_MENU_AUTO = {\n  checked: ' + JSON.stringify(data.checked) + ',\n  shops: {\n' + Object.entries(data.shops).map(([n, v]) =>
+    'window.LFN_MENU_AUTO = {\n  checked: ' + JSON.stringify(data.checked) + ',\n  // 営業時間が変わる日（モール公式のお知らせより）。mall=専門店街・フードコート / rest=レストラン街、0時からの分\n  hours: ' + JSON.stringify(data.hours || {}) + ',\n  hoursSrc: ' + JSON.stringify(data.hoursSrc || '') + ',\n  shops: {\n' + Object.entries(data.shops).map(([n, v]) =>
       `    ${JSON.stringify(n)}: {\n      limited: [${v.limited.map(x => '\n        ' + JSON.stringify(x)).join(',')}${v.limited.length ? '\n      ' : ''}],\n      news: [${v.news.map(x => '\n        ' + JSON.stringify(x)).join(',')}${v.news.length ? '\n      ' : ''}]\n    }`).join(',\n') + '\n  }\n};\n';
 }
 export function readAuto(file = OUT) {
@@ -338,14 +371,14 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const dry = process.argv.includes('--dry-run'), today = jstToday();
   let cache = {}; try { cache = JSON.parse(fs.readFileSync(CACHE, 'utf8')); } catch {}
   if (cache.version !== PARSER_VERSION) cache = { version: PARSER_VERSION, pages: cache.pages || {} };
-  cache.mall ||= {}; cache.news ||= {}; cache.pages ||= {}; cache.lists ||= {};
-  const { shops, status } = await collect({ today, cache });
+  cache.mall ||= {}; cache.news ||= {}; cache.pages ||= {}; cache.lists ||= {}; cache.hours ||= {};
+  const { shops, status, hours, hoursSrc } = await collect({ today, cache });
   const failed = Object.entries(status).filter(([, s]) => !s.ok);
   // 主要な情報源が全部だめなときは、前回の内容を残して失敗で終える（Actions からメールで気づける）
   if (!status['モール公式'].ok && !status['グルメWatch'].ok) { console.error('主要な情報源をどれも取得できませんでした。前回の内容を残します。'); process.exit(1); }
-  const prev = readAuto(), changed = JSON.stringify(prev.shops) !== JSON.stringify(shops);
+  const prev = readAuto(), changed = JSON.stringify([prev.shops, prev.hours]) !== JSON.stringify([shops, hours]);
   console.log(`限定 ${Object.values(shops).reduce((n, v) => n + v.limited.length, 0)}品 / お知らせ ${Object.values(shops).reduce((n, v) => n + v.news.length, 0)}件 / 内容の変化 ${changed ? 'あり' : 'なし'}`);
-  if (dry) console.log(render({ checked: today, shops }));
-  else { fs.writeFileSync(OUT, render({ checked: today, shops })); fs.writeFileSync(CACHE, JSON.stringify(cache, null, 1) + '\n'); }
+  if (dry) console.log(render({ checked: today, shops, hours, hoursSrc }));
+  else { fs.writeFileSync(OUT, render({ checked: today, shops, hours, hoursSrc })); fs.writeFileSync(CACHE, JSON.stringify(cache, null, 1) + '\n'); }
   for (const [n, s] of failed) console.log(`::warning title=${n}::${s.error}`);
 }

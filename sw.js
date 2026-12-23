@@ -1,5 +1,5 @@
 // Lucky Food Navigator Service Worker
-const CACHE = 'lfn-v7';
+const CACHE = 'lfn-v8';
 const SHELL = [
   './', './index.html', './menus.js', './menus-auto.js', './manifest.json',
   './icon-192.png', './icon-512.png', './icon-512-maskable.png', './apple-touch-icon.png',
@@ -9,10 +9,6 @@ const SHELL = [
   // 高精細マップ(_hd)は重いので、マップを開いたときに取得して控える
   './fonts/rounded-400.woff2', './fonts/rounded-800.woff2', './fonts/zenmaru-900.woff2'
 ];
-// HTML をネットから待つ上限。モール内の弱い電波で真っ白な画面のまま待たされないよう、
-// これを超えたらキャッシュを先に表示する（取得は続けて、次回用にキャッシュを更新する）。
-const NAV_TIMEOUT_MS = 3000;
-
 // キャッシュに入れてよい応答か判定する。
 // 404/500 やレンジ応答(206)を保存すると、オンラインに戻ってもエラーを配り続けてしまう。
 function isCacheable(res) {
@@ -41,7 +37,7 @@ self.addEventListener('install', e => {
   e.waitUntil(
     caches.open(CACHE)
       // addAll は1件でも失敗すると全体が落ちるので個別に入れる
-      .then(c => Promise.all(SHELL.map(u => c.add(u).catch(() => {}))))
+      .then(c => Promise.all(SHELL.map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => {}))))
       .then(() => self.skipWaiting())
   );
 });
@@ -53,6 +49,22 @@ self.addEventListener('activate', e => {
   );
 });
 
+// 応答に「使う前に毎回確認する」印を付ける。GitHub Pages の応答は10分間有効なので、
+// 付けないとブラウザが menus*.js をメモリから使い回し、この Service Worker を通らない
+function alwaysAsk(r) {
+  if (!isCacheable(r)) return r;
+  const h = new Headers(r.headers); h.set('Cache-Control', 'no-cache');
+  return new Response(r.body, { status: r.status, statusText: r.statusText, headers: h });
+}
+
+// 直近の画面表示で行った「中身が変わったか」の確認（画面ごとに作り直す）。
+// 確認が済んだ時点で通知すると、画面側の受け取り準備より先に届いて消えるため、画面から聞かれたら答える
+let checks = [];
+self.addEventListener('message', e => {
+  if (!e.data || e.data.type !== 'lfn-check' || !e.source) return;
+  e.waitUntil(Promise.all(checks).then(r => { if (r.some(Boolean)) e.source.postMessage({ type: 'lfn-updated' }); }));
+});
+
 self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
@@ -60,19 +72,24 @@ self.addEventListener('fetch', e => {
   try { url = new URL(req.url); } catch (err) { return; }
   if (url.protocol !== 'http:' && url.protocol !== 'https:') return;
 
-  // HTML と メニューデータ: ネット優先（更新を即反映。期間限定メニューが古いまま残らないように）。ただし NAV_TIMEOUT_MS を超えたらキャッシュで先に表示する
+  // HTML と メニューデータ: 控えがあればすぐ返し、裏で必ず取り直す。中身が変わっていたら画面へ知らせる。
+  // 旧実装はネット優先（最大3秒待ち）で、弱い電波では HTML とデータで合わせて最大6秒、画面が出なかった。
   const isMenus = url.origin === location.origin && /\/menus(-auto)?\.js$/.test(url.pathname);
-  if (isMenus || req.mode === 'navigate' || (req.headers.get('accept') || '').includes('text/html')) {
-    const [network, settled] = fetchAndCache(req);
-    e.waitUntil(settled);
-    const fromCache = () => caches.match(req).then(r => r || (isMenus ? null : caches.match('./index.html')));
-    e.respondWith(new Promise(resolve => {
-      let done = false;
-      const finish = r => { if (!done && r) { done = true; resolve(r); } };
-      const timer = setTimeout(() => fromCache().then(finish), NAV_TIMEOUT_MS);
-      network.then(r => { clearTimeout(timer); finish(r); })
-             .catch(() => { clearTimeout(timer); fromCache().then(r => finish(r || Response.error())); });
-    }));
+  if (url.origin === location.origin && (isMenus || req.mode === 'navigate')) {
+    const key = isMenus ? url.origin + url.pathname : new URL('./index.html', self.registration.scope).href;
+    // no-cache: ブラウザ自身の一時保存（GitHub Pages は10分）を信じず、変わったかをサーバーに確かめる
+    let changed = false;
+    const fresh = fetch(key, { cache: 'no-cache' }).then(async r => {
+      if (!isCacheable(r)) return r;
+      const c = await caches.open(CACHE), old = await c.match(key), copy = r.clone();
+      changed = !!old && (await old.text()) !== (await r.clone().text());
+      await c.put(key, copy);
+      return r;
+    });
+    if (!isMenus) checks = [];
+    checks.push(fresh.then(() => changed, () => false));
+    e.waitUntil(fresh.catch(() => {}));
+    e.respondWith(caches.match(key).then(c => c || fresh).then(alwaysAsk));
     return;
   }
 

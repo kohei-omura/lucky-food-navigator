@@ -1592,5 +1592,51 @@
     "src": "https://www.pierthirty.co.jp/brand.php?brand=8&page=news&id=315"
    }
   ]
+ },
+ "hours": {
+  "https://miyazaki.aeonmall.jp/news/mallnews/523fa709-261f-40ad-98e9-df147b2b1723": {
+   "title": "年末年始営業時間のご案内 2026～2027",
+   "from": "2026-12-31",
+   "hours": {
+    "2026-12-31": {
+     "mall": [
+      600,
+      1200
+     ],
+     "rest": [
+      660,
+      1200
+     ]
+    },
+    "2027-01-01": {
+     "mall": [
+      540,
+      1260
+     ],
+     "rest": [
+      600,
+      1320
+     ]
+    }
+   }
+  },
+  "https://miyazaki.aeonmall.jp/news/mallnews/dcf7c9c0-bdf2-4d60-8fb8-25993ccb0b4d": null,
+  "https://miyazaki.aeonmall.jp/news/mallnews/7d3d1544-d6c2-4a7a-86e8-9c617a4ad4f2": null,
+  "https://miyazaki.aeonmall.jp/news/mallnews/8402918b-3c8f-4e29-a005-d815e6c6bd95": null,
+  "https://miyazaki.aeonmall.jp/news/mallnews/8564a18b-ac57-4045-b638-3df23c84f574": null,
+  "https://miyazaki.aeonmall.jp/news/mallnews/2465f672-6f27-44de-b5c5-c53cf2de459e": null,
+  "https://miyazaki.aeonmall.jp/news/mallnews/6d82077d-9ff4-41d3-b628-2edda9add500": null,
+  "https://miyazaki.aeonmall.jp/news/mallnews/2585fcca-97ab-461f-8c1b-0722a4533a14": null,
+  "https://miyazaki.aeonmall.jp/news/mallnews/67cfa04e-eaf6-4713-9490-18063c1abc39": null,
+  "https://miyazaki.aeonmall.jp/news/mallnews/1e90186d-d5ac-4e96-a9f9-0b0bd38b600e": null,
+  "https://miyazaki.aeonmall.jp/news/mallnews/7e3cb595-8fcb-4c44-b5c3-9afbcb102796": null,
+  "https://miyazaki.aeonmall.jp/news/mallnews/a6fbbeac-e138-41a6-b269-58d449d3d1e5": null,
+  "https://miyazaki.aeonmall.jp/news/mallnews/60074690-cb48-4d17-ac92-1fc2ff832961": null,
+  "https://miyazaki.aeonmall.jp/news/mallnews/9635972c-92c1-407d-b8aa-c7999e8fe338": null,
+  "https://miyazaki.aeonmall.jp/news/mallnews/84105554-8573-4d5c-8b04-dfc46752de3f": null,
+  "https://miyazaki.aeonmall.jp/news/mallnews/0d4352e4-768f-40a0-a188-c9d62df21b08": null,
+  "https://miyazaki.aeonmall.jp/news/mallnews/d0573d19-c89f-4bc4-b431-98d4c74bc0c8": null,
+  "https://miyazaki.aeonmall.jp/news/mallnews/75ef2942-af44-492d-911f-34f0d0001a56": null,
+  "https://miyazaki.aeonmall.jp/news/mallnews/52fcc223-f0fa-4fe6-98e5-9d886ec975b0": null
  }
 }

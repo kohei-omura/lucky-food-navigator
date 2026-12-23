@@ -146,6 +146,7 @@
         @media (prefers-color-scheme: dark) { :root { --ring-1: #FF7E86; --ring-2: #FF9A66; --ring-3: #F0B94E; --ring-4: #9AA0A8; } }
         .shop-header { gap: 12px; margin-bottom: 8px; }
         .emblem { position: relative; flex: none; width: 58px; height: 58px; display: grid; place-items: center; border-radius: 18px;
+            background: var(--surface-2);      /* color-mix に未対応の端末（iOS 16.1以前）用 */
             background: linear-gradient(145deg, color-mix(in srgb, var(--el) 22%, var(--surface)), color-mix(in srgb, var(--el) 50%, var(--surface)));
             box-shadow: inset 0 1px 0 rgba(255,255,255,0.45), 0 4px 10px color-mix(in srgb, var(--el) 28%, transparent); }
         .emblem .shop-icon { margin: 0; font-size: 1.95rem; line-height: 1; }
@@ -205,6 +206,16 @@
         .log-back { background: var(--btn-muted-bg); color: var(--btn-muted-fg); }
         .log-danger { background: transparent; color: var(--accent-ink); border: 1px solid var(--accent-ink); }
         .log-stat { margin-top: 14px; font-size: 0.8rem; color: var(--muted); line-height: 1.6; font-variant-numeric: tabular-nums; }
+        .log-msg { min-height: 0; font-size: 0.82rem; font-weight: 700; color: var(--accent-ink); }
+        .log-msg:not(:empty) { margin-top: 10px; }
+        .log-backup { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px; }
+        .log-backup p { flex: 1 0 100%; font-size: 0.75rem; line-height: 1.6; color: var(--muted); }
+        .log-backup button, .log-backup label { flex: 1; min-height: 44px; display: grid; place-items: center; border: 0; border-radius: 12px; background: var(--btn-muted-bg); color: var(--btn-muted-fg); font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer; }
+        .log-backup label:focus-within { outline: 3px solid var(--focus); outline-offset: 2px; }
+        .log-backup input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+        .hours-note { margin-top: 12px; padding: 12px 16px; border-radius: var(--radius-sm); background: var(--closing-bg); color: var(--closing-fg); font-size: 0.8rem; line-height: 1.7; }
+        .hours-note a { color: inherit; font-weight: 700; }
+        .update-bar { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 50; padding: 12px 18px; border: 0; border-radius: 999px; background: #2C3E50; color: #fff; font: inherit; font-size: 0.85rem; font-weight: 700; white-space: nowrap; box-shadow: var(--shadow-lg); cursor: pointer; }
         .log-empty { text-align: center; padding: 28px 0; font-size: 0.88rem; line-height: 1.9; color: var(--muted); }
         .log-list { list-style: none; margin-top: 8px; }
         .log-list li { padding: 12px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
@@ -1567,6 +1578,28 @@ function getAdditionalFortuneBonusFull(now) {
   return tsBonus+kyokuBonus+numBonus;
 }
 
+// ── 営業時間が変わる日（年末年始・お盆など）──
+//  menus-auto.js の hours に、モール公式のお知らせから自動で読み取った {日付:{mall,rest}} が入る。
+//  旧実装は日付を見ておらず、20時閉店の大晦日の20:30に「今すぐ行ける店」を勧めていた。
+//  店ごとの通常時間に、区画（専門店街10-21 / レストラン街11-22）の変更ぶんを足し引きする。
+const lfnHM = h => Math.floor(h) + ':' + ('0' + Math.round(h % 1 * 60)).slice(-2);
+function lfnSpecialHours() { return (window.LFN_MENU_AUTO && window.LFN_MENU_AUTO.hours) || {}; }
+function lfnHoursOn(shop, now) {
+    const sp = lfnSpecialHours()[lfnDateKey(now)];
+    if (!sp) return shop.hours;
+    const rest = shop.area === 'レストラン街' && shop.hours.close === 22, h = rest ? sp.rest : sp.mall, normal = rest ? [660, 1320] : [600, 1260];
+    if (!h) return shop.hours;
+    return { open: shop.hours.open + (h[0] - normal[0]) / 60, close: shop.hours.close + (h[1] - normal[1]) / 60, special: true };
+}
+// 当日と3日前からの予告
+function lfnHoursNote(now) {
+    const today = lfnDateKey(now), sp = lfnSpecialHours(), days = Object.keys(sp).filter(d => d >= today && d <= lfnAddDays(today, 3)).sort();
+    if (!days.length) return '';
+    const t = h => lfnHM(h[0] / 60) + '〜' + lfnHM(h[1] / 60), src = window.LFN_MENU_AUTO.hoursSrc || '';
+    return `<div class="hours-note" role="note"><b>🕘 営業時間が変わる日があります</b>${days.map(d => `<div>${lfnMD(d)}${d === today ? '（今日）' : ''}　${[sp[d].mall && '専門店・フードコート ' + t(sp[d].mall), sp[d].rest && 'レストラン街 ' + t(sp[d].rest)].filter(Boolean).map(x => `<span class="nb">${x}</span>`).join(' ／ ')}</div>`).join('')}${
+        /^https:\/\//.test(src) ? `<a href="${lfnEsc(src)}" target="_blank" rel="noopener noreferrer">公式のお知らせ</a>（一部異なる店があります）` : ''}</div>`;
+}
+
 // ラストオーダーの目安（閉店の何分前から「今すぐ行ける店」に出さないか）と、閉店が近い表示を出し始める分数
 const LFN_LAST_ORDER_MIN  = 30;
 const LFN_CLOSING_WARN_MIN = 60;
@@ -1595,8 +1628,9 @@ function calculateRestaurantScores(now, mood) {
     const rawScores = restaurants.map(shop => {
         // 営業時間は分単位で判定する。旧実装は「時」単位だったため、21:50 でも 22時閉店の店が
         // 🥇「今すぐ行ける店」に出ていた。閉店 LFN_LAST_ORDER_MIN 分前を過ぎたら対象外にする。
-        const minutesLeft = shop.hours.close * 60 - nowMin;
-        const inHours = nowMin >= shop.hours.open * 60 && minutesLeft > 0;
+        const hours = lfnHoursOn(shop, now);              // 年末年始などで変わる日は、その日の時間
+        const minutesLeft = Math.round(hours.close * 60) - nowMin;
+        const inHours = nowMin >= hours.open * 60 && minutesLeft > 0;
         const isOpen = inHours && minutesLeft > LFN_LAST_ORDER_MIN;
         const closingSoon = inHours && !isOpen;
 
@@ -1635,7 +1669,7 @@ function calculateRestaurantScores(now, mood) {
             dayName: dayKyuseiNow.name,
             rokuyoName: rokuyo
         };
-        return { ...shop, raw, isOpen, closingSoon, minutesLeft, _bd, _moodHit: mood ? lfnMoodMatch(shop, mood) : false };
+        return { ...shop, hours, raw, isOpen, closingSoon, minutesLeft, _bd, _moodHit: mood ? lfnMoodMatch(shop, mood) : false };
     });
 
     // ── 気分フィルタ ──
@@ -2060,7 +2094,7 @@ function lfnOpenBadge(shop, now) {
     const nowMin = now.getHours() * 60 + now.getMinutes();
     const o = shop.hours.open, c = shop.hours.close;
     const txt = shop.closingSoon ? ('⏰まもなく閉店（あと' + shop.minutesLeft + '分）')
-              : (nowMin < o * 60) ? ('⏰開店前(' + o + ':00〜)') : ('⏰本日終了(' + c + ':00まで)');
+              : (nowMin < o * 60) ? ('⏰開店前(' + lfnHM(o) + '〜)') : ('⏰本日終了(' + lfnHM(c) + 'まで)');
     return '<span style="display:inline-block;margin-left:6px;font-size:0.68rem;padding:2px 8px;' +
         'border-radius:999px;background:var(--chip-muted-bg);color:var(--chip-muted-fg);font-weight:700;">' + txt + '</span>';
 }
@@ -2282,11 +2316,44 @@ function lfnLogListHtml() {
         </li>`).join('')}</ul>`;
 }
 
+// ── バックアップ（端末のデータが消えたり、機種変更したときのため） ──
+function lfnLogExport() { return JSON.stringify({ app: 'lucky-food-navigator', version: 1, exported: lfnDateKey(lfnNow()), log: lfnLogAll() }, null, 1); }
+// 読み込んで今の記録に足す。同じ記録は二重に入れない。戻り値 {added, same} または {error}
+function lfnLogImport(text) {
+    let d; try { d = JSON.parse(text); } catch (e) { return { error: 'バックアップの形式ではありません。' }; }
+    if (!d || d.app !== 'lucky-food-navigator' || !Array.isArray(d.log)) return { error: 'このアプリのバックアップではありません。' };
+    const cur = lfnLogAll(), have = {}; let added = 0, same = 0;
+    cur.forEach(x => { have[x.id] = 1; });
+    d.log.forEach(x => {
+        if (!x || !x.id || !String(x.shop || '').trim() || !/^\d{4}-\d{2}-\d{2}$/.test(x.date)) return;
+        if (have[x.id]) { same++; return; }
+        have[x.id] = 1; added++;
+        cur.push({ id: String(x.id).slice(0, 40), date: x.date, shop: String(x.shop).trim().slice(0, 80), menus: (Array.isArray(x.menus) ? x.menus : []).slice(0, 40).map(m => String(m).slice(0, 80)), rating: Math.max(0, Math.min(5, +x.rating || 0)), memo: String(x.memo || '').slice(0, 300) });
+    });
+    return lfnLogWrite(cur) ? { added, same } : { error: '保存できませんでした。端末の空き容量を確認してください。' };
+}
+function lfnLogBackup() {
+    const name = 'lucky-food-kiroku-' + lfnDateKey(lfnNow()) + '.json', file = new File([lfnLogExport()], name, { type: 'application/json' });
+    // iPhone のホーム画面アプリでは共有シート（「ファイルに保存」）が確実。使えない環境ではダウンロードする
+    if (navigator.canShare && navigator.canShare({ files: [file] })) { navigator.share({ files: [file] }).catch(() => {}); return; }
+    const a = document.createElement('a'); a.href = URL.createObjectURL(file); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+}
+function lfnLogRestore(input) {
+    const f = input.files && input.files[0]; if (!f) return;
+    f.text().then(t => {
+        const r = lfnLogImport(t); lfnLogOpen(); lfnLogRefresh();
+        document.getElementById('logMsg').textContent = r.error || (r.added + '件を取り込みました' + (r.same ? '（' + r.same + '件は登録済み）' : '') + '。');
+    }, () => { document.getElementById('logMsg').textContent = 'ファイルを読めませんでした。'; });
+    input.value = '';
+}
+
 let _logEdit = null;     // 編集中の記録（新規なら id なし）
 function lfnLogOpen() {
     document.getElementById('logTitle').textContent = '📖 食べた記録';
     document.getElementById('logBody').innerHTML =
-        '<button type="button" class="log-primary" onclick="lfnLogForm({})">＋ 記録する</button>' + lfnLogListHtml();
+        '<button type="button" class="log-primary" onclick="lfnLogForm({})">＋ 記録する</button><p id="logMsg" class="log-msg" role="status"></p>' + lfnLogListHtml() +
+        '<div class="log-backup"><p>記録はこの端末の中だけにあります。機種変更やアプリの入れ直しの前に、書き出しておくと安心です。</p>' +
+        (lfnLogAll().length ? '<button type="button" onclick="lfnLogBackup()">⬆ 書き出す</button>' : '') + '<label>⬇ 読み込む<input type="file" accept=".json,application/json" onchange="lfnLogRestore(this)"></label></div>';
     const d = document.getElementById('logDialog');
     if (!d.open) d.showModal();
     d.scrollTop = 0;
@@ -2394,12 +2461,12 @@ let _lastFortuneDay = null;      // 最後に占った日（日付が変わっ�
 
 // 開店前・閉店後に占ったときの案内
 function lfnClosedNote(now) {
-    const nowMin = now.getHours() * 60 + now.getMinutes();
-    const firstOpen = Math.min.apply(null, restaurants.map(r => r.hours.open));
-    const lastClose = Math.max.apply(null, restaurants.map(r => r.hours.close));
-    if (nowMin < firstOpen * 60) return '⏰ まだ開店前です（' + firstOpen + ':00〜）。開店後に占うと「今すぐ行ける店」が出ます';
-    if (nowMin >= lastClose * 60) return '🌙 本日の営業は終了しました（〜' + lastClose + ':00）';
-    if (nowMin >= lastClose * 60 - LFN_LAST_ORDER_MIN) return '⏰ まもなく全店が閉店します（〜' + lastClose + ':00）。ラストオーダーにご注意ください';
+    const nowMin = now.getHours() * 60 + now.getMinutes(), hs = restaurants.map(r => lfnHoursOn(r, now));
+    const firstOpen = Math.min.apply(null, hs.map(h => h.open));
+    const lastClose = Math.max.apply(null, hs.map(h => h.close));
+    if (nowMin < firstOpen * 60) return '⏰ まだ開店前です（' + lfnHM(firstOpen) + '〜）。開店後に占うと「今すぐ行ける店」が出ます';
+    if (nowMin >= lastClose * 60) return '🌙 本日の営業は終了しました（〜' + lfnHM(lastClose) + '）';
+    if (nowMin >= lastClose * 60 - LFN_LAST_ORDER_MIN) return '⏰ まもなく全店が閉店します（〜' + lfnHM(lastClose) + '）。ラストオーダーにご注意ください';
     return '';
 }
 
@@ -2414,7 +2481,7 @@ function lfnShopCard(shop, i, now, isOpenList) {
     const tier = !isOpenList ? 4 : shop.score >= 90 ? 1 : shop.score >= 80 ? 2 : shop.score >= 70 ? 3 : 4;
     const score = shop.score.toFixed(1);
     const ring = `<div class="ring" style="--p:${score};--c:var(--ring-${tier});" role="img" aria-label="運気スコア ${score}点"><b>${score}</b><small>点</small></div>`;
-    const place = `${shop.floor} ${shop.area}${isOpenList ? ' ／ ' + shop.genre : ''} ／ <span class="nb">営業 ${shop.hours.open}:00〜${shop.hours.close}:00</span>`;
+    const place = `${shop.floor} ${shop.area}${isOpenList ? ' ／ ' + shop.genre : ''} ／ <span class="nb">営業 ${lfnHM(shop.hours.open)}〜${lfnHM(shop.hours.close)}</span>`;
     const chip = !isOpenList ? lfnOpenBadge(shop, now)
         : shop.minutesLeft <= LFN_CLOSING_WARN_MIN ? '<span class="closing-chip">⏰ あと' + shop.minutesLeft + '分で閉店</span>' : '';
     // 店名は <button> にして、キーボード（Tab→Enter）でもマップを開けるようにする
@@ -2503,6 +2570,8 @@ function startFortune(opts) {
             </label>
         </div>`;
         
+        html += lfnHoursNote(now);
+
         // ── 占術データ ──
         const dayKan  = getDayKan(now);
         html += `
@@ -2734,8 +2803,24 @@ document.addEventListener('keydown', function(e){
 
     <script>
       if ('serviceWorker' in navigator) {
+        var touched = false;
+        ['pointerdown', 'keydown'].forEach(function (t) { window.addEventListener(t, function () { touched = true; }, { once: true, passive: true }); });
         window.addEventListener('load', function () {
           navigator.serviceWorker.register('sw.js').catch(function (e) { console.warn('SW登録失敗', e); });
+          // 控えをすぐ表示し、裏で新しい版が届いたら知らせてもらう。
+          // まだ何も操作していなければそのまま読み直し、操作中なら「更新」ボタンを出して邪魔をしない
+          var timer = null;
+          navigator.serviceWorker.addEventListener('message', function (e) {
+            if (!e.data || e.data.type !== 'lfn-updated') return;
+            clearTimeout(timer);
+            timer = setTimeout(function () {
+              var last = 0; try { last = +sessionStorage.getItem('lfn_reload') || 0; } catch (x) {}
+              if (!touched && Date.now() - last > 60000) { try { sessionStorage.setItem('lfn_reload', Date.now()); } catch (x) {} location.reload(); return; }
+              if (document.querySelector('.update-bar')) return;
+              var b = document.createElement('button'); b.type = 'button'; b.className = 'update-bar'; b.textContent = '新しい情報が届きました ― タップで更新'; b.onclick = function () { location.reload(); }; document.body.appendChild(b);
+            }, 700);
+          });
+          if (navigator.serviceWorker.controller) navigator.serviceWorker.controller.postMessage({ type: 'lfn-check' });
         });
       }
     </script>

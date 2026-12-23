@@ -1,6 +1,9 @@
 // 自動生成（tools/fetch-menus.mjs が毎日更新）。手で直しても次の更新で上書きされる。手で足すときは menus.js へ
 window.LFN_MENU_AUTO = {
   checked: "2026-12-24",
+  // 営業時間が変わる日（モール公式のお知らせより）。mall=専門店街・フードコート / rest=レストラン街、0時からの分
+  hours: {"2026-12-31":{"mall":[600,1200],"rest":[660,1200]},"2027-01-01":{"mall":[540,1260],"rest":[600,1320]}},
+  hoursSrc: "https://miyazaki.aeonmall.jp/news/mallnews/523fa709-261f-40ad-98e9-df147b2b1723",
   shops: {
     "スターバックスコーヒー イオンモール宮崎 South Mall 1階店": {
       limited: [

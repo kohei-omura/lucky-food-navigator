@@ -6,7 +6,7 @@ const { loadEngine } = require('./load-engine.js');
 
 const NAMES = ['restaurants', 'lfnMenusOf', 'lfnPickMenu', 'lfnRankMenus', 'lfnFoodOf', 'lfnLogAll', 'lfnLogSave', 'lfnLogDelete',
   'lfnLogOfShop', 'lfnEsc', 'lfnMenuBox', 'lfnLogListHtml', 'lfnRecentShops', 'lfnVarietyPenalty',
-  'calculateRestaurantScores', 'lfnApplyRotation', 'lfnDateKey', 'lfnNow'];
+  'calculateRestaurantScores', 'lfnApplyRotation', 'lfnDateKey', 'lfnNow', 'lfnHoursOn', 'lfnClosedNote', 'lfnHoursNote', 'lfnLogExport', 'lfnLogImport'];
 const SHOP = '丸亀製麺';
 const FIX = {
   checked: '2026-12-24',
@@ -132,4 +132,33 @@ test('記録: 実際に行った店は、翌日以降のランキングと被り
   E.__storage.clear();
   E.lfnLogSave({ date: '2026-12-24', shop: top, menus: [], rating: 0, memo: '' });
   assert.equal(E.lfnApplyRotation(open, d)[0].name, top);
+});
+
+const HOURS = { checked: '2026-12-24', shops: {}, hours: { '2026-12-31': { mall: [600, 1200], rest: [660, 1200] }, '2027-01-01': { mall: [540, 1260], rest: [600, 1320] } }, hoursSrc: 'https://miyazaki.aeonmall.jp/news/mallnews/x' };
+test('特別営業時間: 大晦日は20時閉店、元日は1時間早く開く。通常日は変わらない', () => {
+  const E = loadEngine(NAMES, { menus: FIX, auto: HOURS });
+  const open = t => E.calculateRestaurantScores(new Date(t), null).filter(x => x.isOpen).length;
+  assert.equal(open('2026-12-31T20:30:00'), 0, '大晦日20:30は全店閉店');
+  assert.ok(open('2026-12-30T20:30:00') > 0, '前日の同じ時刻は営業中');
+  assert.equal(open('2026-12-31T19:20:00'), 38); assert.equal(open('2026-12-31T19:31:00'), 0, '閉店30分前から対象外');
+  assert.ok(open('2027-01-01T09:30:00') > 0, '元日は9時から'); assert.equal(open('2027-01-02T09:30:00'), 0);
+  const by = (n, t) => { const h = E.lfnHoursOn(E.restaurants.find(r => r.name === n), new Date(t)); return [h.open, h.close]; };
+  assert.deepEqual(by('コメダ珈琲店', '2026-12-31T12:00:00'), [10, 20]); assert.deepEqual(by('コメダ珈琲店', '2027-01-01T12:00:00'), [9, 22]);
+  assert.deepEqual(by('とんかつ 濱かつ', '2027-01-01T12:00:00'), [10, 22]); assert.deepEqual(by('丸亀製麺', '2027-01-01T12:00:00'), [9, 21]);
+  assert.match(E.lfnClosedNote(new Date('2026-12-31T20:10:00')), /終了しました（〜20:00）/);
+  assert.match(E.lfnHoursNote(new Date('2026-12-31T12:00:00')), /12\/31/); assert.equal(E.lfnHoursNote(new Date('2026-12-20T12:00:00')), '');
+  assert.match(E.lfnHoursNote(new Date('2026-12-29T12:00:00')), /12\/31/, '3日前から予告する');
+});
+
+test('バックアップ: 書き出して別の端末で読み込むと同じ記録になる。重複せず、壊れたデータは断る', () => {
+  const A = fresh(), B = fresh();
+  A.lfnLogSave({ date: '2026-12-20', shop: SHOP, menus: ['釜揚げうどん'], rating: 4, memo: '<b>' }); A.lfnLogSave({ date: '2026-12-21', shop: '魁力屋', menus: [], rating: 0, memo: '' });
+  B.lfnLogSave({ date: '2026-12-22', shop: 'ビスヌ', menus: [], rating: 0, memo: '' });
+  const text = A.lfnLogExport();
+  assert.deepEqual(B.lfnLogImport(text), { added: 2, same: 0 }); assert.equal(B.lfnLogAll().length, 3);
+  assert.deepEqual(B.lfnLogImport(text), { added: 0, same: 2 }, '2回読み込んでも増えない');
+  assert.deepEqual(B.lfnLogOfShop(SHOP)[0], A.lfnLogOfShop(SHOP)[0]);
+  for (const bad of ['', 'こんにちは', '{}', '[]', '{"app":"other","log":[]}']) assert.ok(B.lfnLogImport(bad).error, bad);
+  assert.deepEqual(B.lfnLogImport(JSON.stringify({ app: 'lucky-food-navigator', log: [{ id: 'z', date: 'x', shop: 'A' }, null, { id: 'y1', date: '2026-12-01', shop: 'A', menus: 'x', rating: 99 }] })), { added: 1, same: 0 });
+  assert.equal(B.lfnLogAll().find(x => x.id === 'y1').rating, 5);
 });

@@ -1,11 +1,13 @@
 // Lucky Food Navigator Service Worker
-const CACHE = 'lfn-v6';
+const CACHE = 'lfn-v7';
 const SHELL = [
   './', './index.html', './menus.js', './menus-auto.js', './manifest.json',
   './icon-192.png', './icon-512.png', './icon-512-maskable.png', './apple-touch-icon.png',
   // フロアマップもプリキャッシュする。画像が loading="lazy" かつ display:none なので、
   // 「マップを一度も開かずにオフラインへ」という流れでもマップを表示できるようにする。
-  './map_1f.webp', './map_2f.webp'
+  './map_1f.webp', './map_2f.webp', './logo.webp',
+  // 高精細マップ(_hd)は重いので、マップを開いたときに取得して控える
+  './fonts/rounded-400.woff2', './fonts/rounded-800.woff2', './fonts/zenmaru-900.woff2'
 ];
 // HTML をネットから待つ上限。モール内の弱い電波で真っ白な画面のまま待たされないよう、
 // これを超えたらキャッシュを先に表示する（取得は続けて、次回用にキャッシュを更新する）。

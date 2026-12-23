@@ -36,7 +36,10 @@ test('データ: 全38店に方位・座標があり、階が一致する', () =
     assert.equal(E.SHOP_MAP_POS[s.name].floor, s.floor, s.name + ' の階');
     assert.ok(s.cats.length > 0, s.name + ' の食事カテゴリ');
   }
-  assert.deepEqual(E.SHOP_MAP_POS['カフェ イタリアン・トマト'], { floor: '1F', x: 65.5, y: 58.0 });
+  // 公式フロアマップPDF（2026年9月版）の店番号 137-C の文字位置
+  assert.deepEqual(E.SHOP_MAP_POS['カフェ イタリアン・トマト'], { floor: '1F', x: 67.84, y: 56.81 });
+  const at = E.restaurants.map(s => E.SHOP_MAP_POS[s.name]).map(p => p.floor + p.x + ',' + p.y);
+  assert.equal(new Set(at).size, 38, '同じ場所を指す店がない');
 });
 
 test('スコア: 0〜99.9 の範囲に収まり、日によって上端が動く', () => {

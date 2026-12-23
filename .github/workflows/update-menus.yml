@@ -25,13 +25,17 @@ jobs:
           node-version: 22
       - name: 公開ページから集める
         run: node tools/fetch-menus.mjs
+      - name: 新しい漢字が増えていたら、フォントに足す
+        run: |
+          if python3 tools/build-fonts.py --check; then exit 0; fi
+          pip install -q fonttools brotli && python3 tools/build-fonts.py || { echo "::warning::フォントを作り直せませんでした（新しい漢字は標準の書体で出ます）"; git checkout -- fonts; }
       - name: 形式と動作を検査する（おかしければ公開しない）
         run: node --test tests/*.test.js
       - name: 変化があれば保存して公開する
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add menus-auto.js tools/menu-cache.json
+          git add menus-auto.js tools/menu-cache.json fonts
           if ! node tools/needs-publish.mjs; then echo "内容に変化なし"; exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

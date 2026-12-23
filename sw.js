@@ -1,7 +1,7 @@
 // Lucky Food Navigator Service Worker
-const CACHE = 'lfn-v5';
+const CACHE = 'lfn-v6';
 const SHELL = [
-  './', './index.html', './menus.js', './manifest.json',
+  './', './index.html', './menus.js', './menus-auto.js', './manifest.json',
   './icon-192.png', './icon-512.png', './icon-512-maskable.png', './apple-touch-icon.png',
   // フロアマップもプリキャッシュする。画像が loading="lazy" かつ display:none なので、
   // 「マップを一度も開かずにオフラインへ」という流れでもマップを表示できるようにする。
@@ -59,7 +59,7 @@ self.addEventListener('fetch', e => {
   if (url.protocol !== 'http:' && url.protocol !== 'https:') return;
 
   // HTML と メニューデータ: ネット優先（更新を即反映。期間限定メニューが古いまま残らないように）。ただし NAV_TIMEOUT_MS を超えたらキャッシュで先に表示する
-  const isMenus = url.origin === location.origin && url.pathname.endsWith('/menus.js');
+  const isMenus = url.origin === location.origin && /\/menus(-auto)?\.js$/.test(url.pathname);
   if (isMenus || req.mode === 'navigate' || (req.headers.get('accept') || '').includes('text/html')) {
     const [network, settled] = fetchAndCache(req);
     e.waitUntil(settled);

@@ -39,7 +39,8 @@ function loadEngine(names, opts) {
   // メニューデータ（本番では index.html の前に <script src="menus.js"> で読み込まれる）。
   // テスト用に差し替えたいときは opts.menus を渡す
   if (opts && opts.menus) shim.window.LFN_MENU_DATA = opts.menus;
-  else new Function('window', fs.readFileSync(path.join(__dirname, '..', 'menus.js'), 'utf8'))(shim.window);
+  else for (const f of ['menus.js', 'menus-auto.js']) new Function('window', fs.readFileSync(path.join(__dirname, '..', f), 'utf8'))(shim.window);
+  if (opts && opts.auto) shim.window.LFN_MENU_AUTO = opts.auto;
   const params = Object.keys(shim);
   const body = src + '\n;return {' + names.map(n => `${n}: (typeof ${n} !== 'undefined' ? ${n} : undefined)`).join(',') + '};';
   const api = new Function(...params, body)(...params.map(k => shim[k]));

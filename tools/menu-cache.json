@@ -1,0 +1,1596 @@
+{
+ "version": 3,
+ "mall": {
+  "https://miyazaki.aeonmall.jp/news/shopnews/7877d3ad-705a-47df-908f-bb9b0a6817f8": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/5ee48731-4ea1-4ad3-b5a8-5837e02c2594": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/d4d45416-1358-4215-888c-17465bc98796": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/0aa2a3e4-8530-4181-8a10-05532eb79fe4": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/731f7011-d1ee-41ac-90fc-86e6d1dbe0f5": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/385d5dae-fab4-4725-a088-6d365cad94fb": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/f9576120-c522-4462-a2c1-d29ac71d8c50": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/d17ad8e2-5b7c-4998-bed7-6e1162bf64d1": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/374d3c0f-8047-4c77-82d9-4df81061c3d9": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/3b61596e-e313-4d21-9705-d2d6a44056a2": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/1351c3fb-c4de-40a9-8fbc-19362d4b5d80": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/85ec017f-e764-499c-ad41-56ca3509ef39": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/baffc4f6-7c44-43bb-b14c-bcf8c98141e7": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/610297e0-6ddc-4bd5-9030-3378c88fa049": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/c1f2a0a5-acaf-4f35-a77d-e0599bcce6f9": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/ffb2d4c7-f559-403f-b743-f15bd98fb1da": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/5cd01d93-e5d4-4eca-b3fa-23c7705a7568": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/1db142f2-e4c0-45a2-b6ca-9bfaf0e42d28": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/15c7280d-ff8f-4f25-aa7c-1e92df208c69": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/b6bec296-3ad3-46ad-ab35-ac551f0c7417": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/fad0d5f4-49da-4942-a349-a4eee8486aa4": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/04ab212a-63e3-463c-80c9-663ad689f588": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/9aba851a-af08-4559-ab53-7841e7d51fc4": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/3fdeece5-f837-49b0-a437-1527405d1884": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/71031990-0ae7-4ecd-aa38-45d380771fa6": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/19955eaa-c340-4c78-92e9-7ed94dbd2bb5": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/ae597bd9-83a1-49dd-87aa-ea3b58c814ee": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/6be57be5-f9c2-4503-8b0c-1796a655c441": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/24cfc8d6-0df9-40fd-852c-9d69176d31d2": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/d1a088a9-99eb-4942-b511-db947416ac25": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/e1c46b10-040b-4ba3-9768-037c1bfddf41": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/86f38926-2889-4ccc-8512-020f63defbf4": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/33237945-58a7-42f0-8cfc-e97aa0a59e0b": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/28a37892-3fac-4950-8d63-c089791192ab": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/339ae178-b664-4fcd-a574-ed7e10e24365": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/b0a537db-0b57-4f80-bdb7-312901853d92": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/9bee9186-f7d7-45f9-ba2b-f6c739800d62": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/398a624b-6aba-4275-9877-4673fb8ef33e": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/3af09912-fc0a-4006-9535-566efceaea70": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/bed16839-ba7b-4a93-9fdb-de908c741eda": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/02117957-a4e5-47b6-9b67-8cc6cd7d8ca3": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/08b84ca8-1009-462d-bbb9-06eea758a0c9": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/dcb35e62-94b5-4191-b4fb-6fe288d636fc": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/be5fa896-e9f1-4be6-b847-9207a6667c6a": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/84eccfd0-d391-4a4e-aede-1c3e2e9f55d1": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/2c9ba25c-a554-4e16-af4f-e692d379cde1": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/919284ae-0f7a-44b6-b7ff-81a2c4a11901": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/638182dc-9362-4b30-8b30-190061746b46": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/e82ce496-ac9e-4439-87cb-00228a3e4780": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/5b40a90b-c16d-45c1-acbb-29e1ed122d4e": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/ca83f94b-04db-4926-88c0-453fe9c50b08": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/b101c0fc-b658-4998-a2ff-f323e10138ad": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/8f6c3813-4331-41a2-8487-d6b2e900a58b": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/8c1833e2-5bf2-435a-ba60-968bdff34238": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/8fe0fd67-9b77-4c13-9963-732ec54e303f": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/3ed3a3ca-9f42-40eb-9f9f-a6c9f6fbfec3": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/d6fa5b80-0827-47c2-95d1-3bda36dd712c": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/d8175d74-9465-4e8b-8e7b-3d943c743af3": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/8d99d4c4-5849-4d87-b725-2bc5ee2cdf65": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/68b245ec-ac0a-4a3d-a382-fbee6cf899b1": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/950070dd-5834-4706-9654-5e41b76ac53e": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/988fcdc3-0d7f-491f-b17a-95e30c5a9dee": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/cb1cf4d4-e078-48b7-9470-92b39e2d4fa8": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/2106ca86-c492-40d5-91db-2d4c38139c43": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/f1015a16-7e88-4acb-ade0-21cbc4389993": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/8bcd9f40-6ef1-4da8-9b4c-a7b59596159c": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/27ae0e90-ca71-40cc-b934-d2692fd1465a": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/bdf28482-4d2d-4001-a80c-7ed914bd3f7e": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/46e2a7b0-968d-4f2b-9cad-276c9524fae8": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/b3e10455-f14f-4420-a7f0-f1746fed9c0e": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/0b25fccc-2762-4abd-a1cb-0ea772b2acfc": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/4ab30d75-acc3-477a-ab74-a6c5e6efd327": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/82faefcd-797a-42dd-ab33-4f142c7cd8f1": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/4e1da0f7-9f21-4f5b-8816-05839a8ff701": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/8bdbb7ce-c965-41c9-87c4-1cce3f9f30b5": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/b67541e5-e263-4fff-8fa9-5754b9faddee": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/aaab1b61-7be6-4d0e-9ac7-a861e2c56ca2": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/4db591f1-c1e9-4a25-9660-1f31a350fcf2": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/cbd7b8db-b934-4498-b487-9d66822861b1": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/762dc359-b407-4154-a945-62039e395940": {
+   "title": "冬の限定メニューです！",
+   "category": "新商品",
+   "from": "2026-12-01",
+   "to": "2027-02-28",
+   "shop": "ビビン亭"
+  },
+  "https://miyazaki.aeonmall.jp/news/shopnews/9120090f-63f0-43e1-9d4c-0d3821c88b1b": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/d01d691b-de16-4ffb-aa88-bd43119b63b4": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/d715542d-fe82-4f23-86e0-4c00618acd91": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/9085e61f-6676-46da-b1f3-79288c577f25": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/5c3077c0-1065-40df-861c-2a2fbefe4394": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/537424d6-6f7e-45bf-8d01-5a903a35639a": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/cec32be4-b98a-4f47-b341-1ffd07427daf": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/105b1418-c7da-4b0d-98a3-c2cb089ea29d": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/561d96c4-be56-4c10-87e8-315119f67ff6": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/4815f424-3218-4cb4-ac62-97504f0006b7": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/77b7e543-8987-4f93-8688-7814f0799201": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/6aa7e644-ccc6-4424-aae1-3d70136ca4e4": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/7def4fe0-1a4c-41f8-9326-e3e212f7aad4": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/a646d822-cb6d-409f-b5e9-dba128c74e29": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/3d941879-b753-4140-9d88-7b9926a9ae32": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/399c7fe1-8101-46ef-b648-d3e23814a46a": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/6e5a6b1e-03ac-4361-a81a-2e859032dbd1": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/68a7cfdd-8740-4cd1-9df1-9ec132c82b1f": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/af989ef0-99b6-4ca2-a953-8b4b09186b0a": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/b7146c30-d0a3-439b-b489-afa61504b23d": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/42900dd7-4106-4067-a377-34dfabe5a3d0": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/86aae8e9-5126-44a5-8483-8659074567fb": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/43eb25f3-b8f4-4b73-8a8d-61ba81ca2fd1": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/d90aeba6-79d3-4004-ae64-b230545619d3": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/221a82ff-319e-48de-a74c-51fca7d3340c": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/ba135f16-8d02-40d5-a2fe-1b383d4c27ba": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/fc3f195b-19db-472b-98a8-2b40f58c87eb": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/1291c70f-6ad8-4294-9839-8fe21f913fea": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/8be0b1ec-e99a-462b-bea9-91706a364ac1": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/3bc2ceae-063c-4545-a706-8f44e4a87a85": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/dbdf1e50-34e0-4dad-8850-3af007467bd7": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/d067fdab-9584-49c6-afb9-0e8c304289a3": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/9bfc4914-78bb-4be6-ae8e-cc9ad8600a2a": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/bc63b006-08be-415b-bcef-21908233a69b": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/4048eb24-5581-4473-885a-447d7e00a2fd": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/05924d33-003d-4592-9782-163e9c1e2938": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/79e20e96-23d8-4cf3-94c0-b3dc06d97cef": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/c42598b4-cd3b-4c4a-8035-5e22a2e0bc61": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/0075341d-65a0-4801-96a9-e4487ffe2075": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/a76b44dd-da80-4224-a703-0e85d4dc4131": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/cea7a6ff-a228-4117-abae-c4090a041a49": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/e99112ff-8fc8-48c6-977e-1979d5fadf74": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/2775550d-92a5-4b78-8a8c-59962cf299d0": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/9fd0294f-375e-4aba-a0a3-cc5a8ab55c3b": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/d45a9848-1297-4530-b976-893863e9d904": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/a5f54bdb-471d-4880-bc2a-b38169c8bec8": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/e4eac2c5-313b-4496-abff-8044c8f2ae13": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/b4c60163-c640-499b-8b92-eceace118a24": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/e657bdab-798c-4cab-a8ae-46f6270f2538": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/5e6f2c09-adaa-43f2-90cc-4c1f53727c60": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/44249221-cf4a-4f81-ad6d-89de185b994e": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/ed47a3a8-0866-48d5-84aa-1f869acdeb57": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/f99f9a45-89f1-4b83-ac22-0d8010bb17fc": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/3fdcff75-560e-4c2b-8c7e-a8ffac0db50f": {
+   "title": "秋の新メニュー販売スタート",
+   "category": "新商品",
+   "from": "2026-08-31",
+   "to": "2027-11-30",
+   "shop": "ビビン亭"
+  },
+  "https://miyazaki.aeonmall.jp/news/shopnews/58e8dc76-c43c-4d52-9fb7-0db3cd708837": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/678e8b11-01c8-4e1d-a9fd-b6b73e2c12a5": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/430624e5-8964-4f09-9834-acc5e556af14": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/3b761990-f1b7-40ed-a3c0-786fc5424b14": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/252d4f66-59a7-453a-b0f0-7e0f6ead55f5": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/a2b049ad-885d-4895-ad74-1a45f4788772": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/f0f0b783-3935-4ef9-a2d2-bb02d0f7ef46": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/7ee7f413-c8ba-4202-a459-2c9dc3dce625": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/713bd8ad-61a6-4e41-8a32-1b3fc8daa80d": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/aa987a5f-3b0f-4b5b-83bf-90231c2ae0cd": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/14841b38-308b-46ab-aa99-7d606dbcfb7f": null
+ },
+ "pages": {
+  "魁力屋": {
+   "京都漆黒醤油ラメン": {
+    "name": "京都漆黒醤油ラーメン",
+    "from": "2026-12-24",
+    "seen": "2026-12-24",
+    "end": ""
+   },
+   "背脂生姜味噌らぁめん": {
+    "name": "背脂生姜味噌らぁめん",
+    "from": "2026-12-24",
+    "seen": "2026-12-24",
+    "end": ""
+   },
+   "北海道濃厚味噌らぁめん": {
+    "name": "北海道濃厚味噌らぁめん",
+    "from": "2026-12-24",
+    "seen": "2026-12-24",
+    "end": ""
+   }
+  },
+  "ポポラマーマ": {
+   "広島県産牡蠣とカブの出汁豆乳仕立て": {
+    "name": "広島県産牡蠣とカブの出汁豆乳仕立て",
+    "from": "2026-12-24",
+    "seen": "2026-12-24",
+    "end": "2027年2月28日まで"
+   },
+   "広島県産牡蠣とカブのバタしょう油": {
+    "name": "広島県産牡蠣とカブのバターしょう油",
+    "from": "2026-12-24",
+    "seen": "2026-12-24",
+    "end": "2027年2月28日まで"
+   },
+   "天恵美豚とカブのみぞれスプパスタ": {
+    "name": "天恵美豚とカブのみぞれスープパスタ",
+    "from": "2026-12-24",
+    "seen": "2026-12-24",
+    "end": "2027年2月28日まで"
+   },
+   "天恵美豚とカブ長ネギのおろしポン酢": {
+    "name": "天恵美豚とカブ・長ネギのおろしポン酢",
+    "from": "2026-12-24",
+    "seen": "2026-12-24",
+    "end": "2027年2月28日まで"
+   },
+   "うにのビスマルクピッツァ": {
+    "name": "うにのビスマルクピッツァ",
+    "from": "2026-12-24",
+    "seen": "2026-12-24",
+    "end": "2027年2月28日まで"
+   }
+  },
+  "ゴディバ": {
+   "ドバイチョコレトショコリキサ": {
+    "name": "ドバイチョコレート ショコリキサー",
+    "from": "2025-12-11",
+    "seen": "2026-12-24",
+    "end": ""
+   },
+   "ティラミスショコリキサ": {
+    "name": "ティラミス ショコリキサー",
+    "from": "2026-11-27",
+    "seen": "2026-12-24",
+    "end": ""
+   },
+   "ロイヤルミルクティホットショコリキサ": {
+    "name": "ロイヤルミルクティー ホットショコリキサー",
+    "from": "2026-11-27",
+    "seen": "2026-12-24",
+    "end": ""
+   },
+   "ミルクチョコレトマカダミアヘゼルナッツショコリキサ": {
+    "name": "ミルクチョコレート マカダミア＆ヘーゼルナッツ ショコリキサー",
+    "from": "2026-11-13",
+    "seen": "2026-12-24",
+    "end": ""
+   },
+   "ブルベリ抹茶ショコリキサ": {
+    "name": "ブルーベリー 抹茶 ショコリキサー",
+    "from": "2026-11-01",
+    "seen": "2026-12-24",
+    "end": ""
+   },
+   "クレムブリュレショコリキサ": {
+    "name": "クレームブリュレ ショコリキサー",
+    "from": "2026-12-24",
+    "seen": "2026-12-24",
+    "end": ""
+   },
+   "ホットショコリキサスパイスチャイ": {
+    "name": "ホットショコリキサー スパイスチャイ",
+    "from": "2026-12-24",
+    "seen": "2026-12-24",
+    "end": ""
+   },
+   "ホットショコリキサ宇治抹茶": {
+    "name": "ホットショコリキサー 宇治抹茶",
+    "from": "2026-10-02",
+    "seen": "2026-12-24",
+    "end": ""
+   }
+  }
+ },
+ "news": {
+  "https://gourmet.watch.impress.co.jp/docs/news/2167368.html": {
+   "title": "スターバックス、2027年の干支「ひつじ」のマグ/リユーザブルカップ/ティーストレーナー付きボトルなど新年グッズを発売",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2167284.html": {
+   "title": "丸亀製麺、TBS系「ジョブチューン」で冬の4商品が全品合格！「鴨ねぎうどん」1500万食、「牡蠣たまあんかけうどん」1000万食を突破",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2167230.html": {
+   "title": "ケンタッキー、冬の寒さは辛さで吹き飛ばす！「レッドホットチキン」を発売。「レッドホットツイスター」も登場",
+   "art": {
+    "from": "2027-01-04",
+    "items": [
+     "レッドホットチキン",
+     "レッドホットツイスター"
+    ],
+    "end": {
+     "hide": "2027-02-08",
+     "toNote": "なくなり次第終了"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2166988.html": {
+   "title": "丸亀製麺、12月24日の営業は15時30分まで。全店ディナー休業、ラストオーダー15時。テナント店舗は通常営業",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2166142.html": {
+   "title": "タリーズ“熟成抹茶”を使ったほろ苦ラテ2種をひと足先に味わった！　茶人の正月「口切りの茶事」から着想を得た一杯",
+   "art": {
+    "from": "2026-12-26",
+    "items": [
+     "熟成抹茶 くちどけ和三盆の宇治抹茶ラテ",
+     "熟成抹茶の宇治抹茶ラテ",
+     "タリーズ宇治抹茶スコーン ～北海道かのこ豆とアーモンドナッツ～"
+    ],
+    "end": {
+     "hide": "2027-01-30",
+     "toNote": "終了日未公表"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2167040.html": {
+   "title": "マクドナルド「マックポーク」「倍マックポーク」1月下旬に販売終了。サイドサラダも2月に終了",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2166468.html": {
+   "title": "マクドナルド×浜崎あゆみ、コラボを体感できるイベントを六本木ヒルズ店で実施！ライブ着用グッズの展示や撮影スポットも",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2166074.html": {
+   "title": "丸亀製麺の年明けうどんは約15cmの大海老天と本ずわい蟹！「大海老天と本ずわい蟹の玉子あんかけうどん」を味わった",
+   "art": {
+    "from": "2027-01-03",
+    "items": [
+     "大海老天と本ずわい蟹の玉子あんかけうどん"
+    ],
+    "end": {
+     "hide": "2027-02-07",
+     "toNote": "なくなり次第終了"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2166424.html": {
+   "title": "スターバックス、もっちり食感の「抹茶 米粉ロールケーキ」や「白桃ほうじ茶タルト」など日本茶を楽しむ新作フード発売！",
+   "art": {
+    "from": "2026-12-26",
+    "items": [
+     "抹茶 米粉ロールケーキ",
+     "白桃ほうじ茶タルト",
+     "抹茶ホワイトチョコレートパウンドケーキ",
+     "北海道産あずきのあんバター ほうじ茶スコーンサンド",
+     "深煎り焙煎 ほうじ茶 フラペチーノ",
+     "濃いくち 抹茶 クリーミー フラペチーノ"
+    ],
+    "end": {
+     "hide": "2027-01-30",
+     "toNote": "終了日未公表"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2166413.html": {
+   "title": "ケンタッキーの“おせち”、オリジナルチキンを詰めた「ケンタお重」発売。無料券が当たるおみくじ付き",
+   "art": {
+    "from": "2026-12-26",
+    "items": [
+     "ケンタお重",
+     "えびぷりぷりフライ"
+    ],
+    "end": {
+     "hide": "2027-01-30",
+     "toNote": "なくなり次第終了"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2166340.html": {
+   "title": "ケンタッキー、510円お得にオリジナルチキンを味わう「とりの日パック」を発売",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2166075.html": {
+   "title": "タリーズコーヒー、一部商品の価格を10～40円値上げ。「One More Coffee ＆ Tea」に「デカフェ コーヒー」を追加",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2165957.html": {
+   "title": "スターバックス、香ばしさと華やかな香りの「深煎り焙煎 ほうじ茶 フラペチーノ/ラテ」発売",
+   "art": {
+    "from": "2026-12-26",
+    "items": [
+     "深煎り焙煎 ほうじ茶 フラペチーノ",
+     "深煎り焙煎 ほうじ茶 ラテ"
+    ],
+    "end": {
+     "to": "2027-01-12"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2165925.html": {
+   "title": "ケンタッキー、ファイナルファンタジー40周年で大型コラボ実施！　東京国立博物館の記念展にコラボブースを出展",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2165579.html": {
+   "title": "スターバックス、カスタマイズ1点プレゼントの「Red/Green Holiday キャンペーン」を実施。ガチャピン・ムックがアンバサダーに",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2165223.html": {
+   "title": "ケンタッキー「フライングクリスマスパック」いよいよ金曜まで！　バーレル12ピースが1320円お得",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2165179.html": {
+   "title": "魁力屋、ラーメン全品が“100円引き”になる「年末感謝祭」を6日間限定で実施！　お子さまラーメンは半額",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2164646.html": {
+   "title": "マクドナルド、最大700円お得の「パーティーセット」2種、いよいよ発売！「トクニナルド」キャンペーン",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2163788.html": {
+   "title": "マクドナルド「とろ～りオニオングラタン風グラコロ」いよいよ発売！　おいしさの秘密をひと足先に体験してみた",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2164706.html": {
+   "title": "ケンタッキー、オリジナルチキンとクリスピーをたっぷり楽しめる「デリバリーの日パック」は12月15日まで期間延長中",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2164205.html": {
+   "title": "マクドナルド×鬼滅の刃、炭治郎たちがフィギュアに！「鬼滅の刃クルーセット」を販売。抽選応募受付は12月17日から",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2163525.html": {
+   "title": "魁力屋「京都漆黒醤油ラーメン」が今年も登場。すっきりとしてコク深い漆黒醤油スープに箸が止まらない！",
+   "art": {
+    "from": "2026-12-16",
+    "items": [
+     "京都漆黒醤油ラーメン"
+    ],
+    "end": {
+     "hide": "2027-01-20",
+     "toNote": "なくなり次第終了"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2163980.html": {
+   "title": "魁力屋、ラーメン1杯注文で「トッピング100円割引券」を配布。アプリで200魁ポイント当たる「ラーメンくじ」も実施",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2163366.html": {
+   "title": "ケンタッキー、500円引きになる「Xmas早割」は12月13日まで！",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2163560.html": {
+   "title": "スタバ京都4店舗限定「縁起物チャーム」に2027年の干支土鈴が登場！　開けるまで中身が分からない福玉カプセル",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2163122.html": {
+   "title": "マクドナルド、グラコロ第2弾「とろ～りオニオングラタン風グラコロ」を発売！　炒めた玉ねぎとチーズソースで濃厚に",
+   "art": {
+    "from": "2026-12-16",
+    "items": [
+     "とろ～りオニオングラタン風グラコロ"
+    ],
+    "end": {
+     "hide": "2027-01-10",
+     "toNote": "1月上旬まで（予定）"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2162625.html": {
+   "title": "マクドナルド、最大700円お得！ナゲット/ポテトなど詰めた「パーティーセット」2種発売。「トクニナルド」キャンペーン",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2161679.html": {
+   "title": "ゴディバ×石村萬盛堂「鶴乃子 ショコラ」発売。ふんわり生地となめらかチョコレート餡が調和したおいしさ！",
+   "art": {
+    "from": "2026-12-09",
+    "items": [
+     "鶴乃子 ショコラ"
+    ],
+    "end": {
+     "hide": "2027-01-13",
+     "toNote": "なくなり次第終了"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2161520.html": {
+   "title": "丸亀製麺、12月24日全店でディナー休業、ラストオーダー15時まで。テナント店舗は通常営業",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2161329.html": {
+   "title": "コメダ「桔梗信玄餅」コラボが2年ぶりに。黒蜜を自分でかけて仕上げるフラッペ",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2161191.html": {
+   "title": "魁力屋、新グランドメニューを発表！「京都背脂醤油 油そば」が登場、焼きめし定食の焼きめし1.5倍が無料",
+   "art": {
+    "from": "2026-12-02",
+    "items": [
+     "京都背脂醤油 油そば"
+    ],
+    "end": {
+     "hide": "2027-01-06",
+     "toNote": "終了日未公表"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2161188.html": {
+   "title": "ケンタッキー、バーレル12ピースが1320円お得な「フライングクリスマスパック」発売！",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2161167.html": {
+   "title": "ケンタッキーとFrancfrancが初コラボ！　クリスマス仕様のパーティルームにチキンが届く「フラクリルーム」を実施",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2160580.html": {
+   "title": "築地銀だこ×オキコパン、特濃ソースでたこ焼を再現した「たこ焼風焼きそばパン」を沖縄で発売",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2159106.html": {
+   "title": "魁力屋、生ビール・ハイボール・チューハイが何杯でも1杯319円になる「ハッピーアワー」実施",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2160419.html": {
+   "title": "築地銀だこ×鬼滅の刃、キャラクターをイメージしたコラボたこ焼5種発売。カップ付きドリンクセットも登場",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2160382.html": {
+   "title": "スターバックス、真っ赤なベリーとホワイトチョコレートを組み合わせた「ストロベリー ルージュ フラペチーノ」を発売",
+   "art": {
+    "from": "2026-12-04",
+    "items": [
+     "ストロベリー ルージュ フラペチーノ"
+    ],
+    "end": {
+     "hide": "2027-01-08",
+     "toNote": "終了日未公表"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2160303.html": {
+   "title": "ミスド「ポン・デ・ショコラ」第2弾発売！　クッキー＆生チョコクリームと、フレーク＆生チョコクリームが登場",
+   "art": {
+    "from": "2026-12-02",
+    "items": [
+     "ポン・デ・ショコラ",
+     "ポン・デ・ダブルショコラ",
+     "ポン・デ・ザクショコラ"
+    ],
+    "end": {
+     "hide": "2027-01-06",
+     "toNote": "なくなり次第終了"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2160224.html": {
+   "title": "丸亀製麺×鬼滅の刃のキャンペーン実施！キャラクターをイメージした天ぷらが登場。うどん札やぷっくりシールプレゼントも",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2160018.html": {
+   "title": "丸亀製麺、12月1日限定“半額”の「釜揚げうどんの日」いよいよ開始！1杯190円～",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2159852.html": {
+   "title": "マクドナルド「ザクザクジューシーマック」が11月30日に販売再開。1週間限定でバリューセット100円引きのクーポンも",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2159733.html": {
+   "title": "ケンタッキー「とりの日パック」を買える最後の週末！　オリジナルチキンとナゲットが510円お得な1290円は12月1日まで",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2159410.html": {
+   "title": "マクドナルド、さらに濃厚になって「とろ～り3種のチーズのビーフシチューパイ」登場！あつあつとろ～りをひと足早く体験",
+   "art": {
+    "from": "2026-12-02",
+    "items": [
+     "とろ～り3種のチーズのビーフシチューパイ"
+    ],
+    "end": {
+     "hide": "2027-01-10",
+     "toNote": "1月上旬まで（予定）"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2159098.html": {
+   "title": "タリーズ「LIGHT UP HOLIDAY」第2弾は冬を彩るドリンク2種といちごのミルクレープが登場",
+   "art": {
+    "from": "2026-12-02",
+    "items": [
+     "シナモンチュロスソイラテ",
+     "＆TEA ティラミスロイヤルミルクティー",
+     "ミルクレープ いちごとカスタード"
+    ],
+    "end": {
+     "hide": "2027-01-06",
+     "toNote": "終了日未公表"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2158410.html": {
+   "title": "丸亀製麺、熱々だしで味わう「まいたけ天と定番おかずのうどん弁当」など冬の丸亀うどん弁当を発売",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2159118.html": {
+   "title": "タリーズ、雪だるま姿の「ベアフル」やドリンクで色が変わるクマのグラスマグなどホリデーアイテム第2弾を発売",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2159070.html": {
+   "title": "サーティワン×ゴディバ、ベルギー産チョコ入りアイスにアーモンドを合わせた新作フレーバー。クリスマスのアイスケーキも",
+   "art": {
+    "from": "2026-12-01",
+    "items": [
+     "ゴディバ監修 ショコラ オ ザマンド",
+     "ゴディバ監修 プレミアムショコラサンデー"
+    ],
+    "end": {
+     "hide": "2027-01-05",
+     "toNote": "なくなり次第終了"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2158804.html": {
+   "title": "築地銀だこ、3日間限定でたこ焼500円！ 「年末大感謝祭」を実施。12月5日・6日はスタンプ2倍",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2158695.html": {
+   "title": "スタバ×ビームス、ブラックコーヒーをイメージしたレザージャケット/バッグ/ポーチ/タンブラーなど発売",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2158728.html": {
+   "title": "ケンタッキー×アベンジャーズ/ドゥームズデイの世界観を体感！　「ドゥーム バーレル」などを食べてみた",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2158339.html": {
+   "title": "丸亀製麺、肉厚な鴨とぷりっと牡蠣が染みる！「焼き鴨ねぎうどん」「牡蠣たまあんかけうどん」など食べてみた",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2158400.html": {
+   "title": "マクドナルドの福袋は「PLAZA」とコラボ！　事前抽選販売の応募受付を開始",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2158656.html": {
+   "title": "コメダ珈琲店「シロノワール」がそのままフタになったタンブラー。ソフトクリームもチェリーも立体で再現",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2157601.html": {
+   "title": "丸亀製麺、12月1日限定“半額”の「釜揚げうどんの日」。1杯190円～",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2158475.html": {
+   "title": "マクドナルド、福袋のアイテム候補5つ目は「ポテトクッションブランケット」。昨年は5つ目が商品化",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2158440.html": {
+   "title": "マクドナルド、福袋アイテム候補は「ポテト寝袋」。マックフライポテトに包まれてよい夢を",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2153473.html": {
+   "title": "マクドナルド、2027年福袋アイテム候補「ポテト手袋」を公開",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2158114.html": {
+   "title": "ケンタッキー、冬の定番「チキンクリームポットパイ」発売。サクサクのパイをザクザク崩して温かいシチューと味わう",
+   "art": {
+    "from": "2026-11-25",
+    "items": [
+     "チキンクリームポットパイ"
+    ],
+    "end": {
+     "hide": "2026-12-30",
+     "toNote": "なくなり次第終了"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2157590.html": {
+   "title": "丸亀製麺、11月21日は釜揚げうどん半額！「創業感謝祭」でアプリクーポンも配信",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2157920.html": {
+   "title": "スターバックス、濃厚な抹茶が楽しめる「濃い抹茶タルト」や「ナッツ＆キャラメルチーズケーキ」などフード5種を発売",
+   "art": {
+    "from": "2026-11-20",
+    "items": [
+     "濃い抹茶タルト",
+     "ナッツ＆キャラメルチーズケーキ"
+    ],
+    "end": {
+     "hide": "2026-12-25",
+     "toNote": "終了日未公表"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2157828.html": {
+   "title": "マクドナルド、2027年福袋アイテム候補「ポテトサイリウム」を公開",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2157775.html": {
+   "title": "スターバックス、ネイビーを基調にしたホリデー仕様のステンレスボトル/マグ/タンブラー/ベアリスタキーチェーンなど発売",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2157750.html": {
+   "title": "ケンタッキー「とりの日パック」を今回は12日間に拡大！　オリジナルチキンとナゲットが510円お得",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2157627.html": {
+   "title": "マクドナルド、今年の「グラコロ」は11月25日発売！　コク深い味わいの「コク旨ボロネーゼグラコロ」が新登場",
+   "art": {
+    "from": "2026-11-25",
+    "items": [
+     "グラコロ",
+     "コク旨ボロネーゼグラコロ"
+    ],
+    "end": {
+     "hide": "2027-01-10",
+     "toNote": "1月上旬まで（予定）"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2157624.html": {
+   "title": "マクドナルド、今年の「グラコロ」は「ボ○○ー○ ○○○○」（どうしても「ボボボーボ」に見えてしまう件）",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2157408.html": {
+   "title": "マクドナルド、福袋アイテムは「ポテトスノードーム」か!?",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2157396.html": {
+   "title": "魁力屋、スープのコクがアップした「北海道濃厚味噌らぁめん」を発売！「背脂生姜味噌らぁめん」も登場",
+   "art": {
+    "from": "2026-11-25",
+    "items": [
+     "北海道濃厚味噌らぁめん",
+     "背脂生姜味噌らぁめん"
+    ],
+    "end": {
+     "hide": "2026-12-30",
+     "toNote": "なくなり次第終了"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2157239.html": {
+   "title": "マクドナルド「チキンマックナゲット 15ピース」250円引き、いよいよ実施！「トクニナルド」キャンペーン",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2157107.html": {
+   "title": "コメダ珈琲店、冬限定バーガー「グラクロ」に和牛ボロネーゼが登場。5種のチーズで熱々とろ～りのグラタンクロケット",
+   "art": {
+    "from": "2026-11-25",
+    "items": [
+     "グラクロ",
+     "グラクロ～和牛ボロネーゼ～"
+    ],
+    "end": {
+     "hide": "2027-01-10",
+     "toNote": "1月初旬まで（予定）"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2156955.html": {
+   "title": "スターバックス、ほろ苦なエスプレッソにまろやかなマスカルポーネクリームを合わせた「ティラミス ラテ」を発売",
+   "art": {
+    "from": "2026-11-20",
+    "items": [
+     "ティラミス ラテ"
+    ],
+    "end": {
+     "hide": "2026-12-25",
+     "toNote": "終了日未公表"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2156917.html": {
+   "title": "丸亀製麺、鴨が香ばしい「焼き鴨ねぎうどん」を発売。旨みが詰まった「牡蠣たまあんかけうどん」なども登場！",
+   "art": {
+    "from": "2026-11-25",
+    "items": [
+     "焼き鴨ねぎうどん",
+     "牡蠣たまあんかけうどん",
+     "玉子あんかけうどん",
+     "明太玉子あんかけうどん",
+     "かけうどん",
+     "釜玉うどん",
+     "明太釜玉うどん",
+     "きつねうどん"
+    ],
+    "end": {
+     "hide": "2026-12-30",
+     "toNote": "なくなり次第終了"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2156657.html": {
+   "title": "ケンタッキー×アベンジャーズ、映画の世界観を表した「ドゥーム バーレル」など2品を発売。グッズが当たるキャンペーンも",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2156634.html": {
+   "title": "スターバックス、抹茶のほろ苦さと旨みにマスカルポーネクリームを重ねた「抹茶 ティラミス フラペチーノ」を発売",
+   "art": {
+    "from": "2026-11-20",
+    "items": [
+     "抹茶 ティラミス フラペチーノ"
+    ],
+    "end": {
+     "hide": "2026-12-25",
+     "toNote": "終了日未公表"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2156586.html": {
+   "title": "築地銀だこ、たこ焼8個入りが“半額”に！　実施店舗のリストを公開。「イオン 超！BLACK FRIDAY FES」の一環",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2156374.html": {
+   "title": "ケンタッキー、オリジナルチキン9ピース・カーネルクリスピー5ピースが“2980円”で届く「デリバリーの日パック」限定発売",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2156114.html": {
+   "title": "ゴディバ「ティラミス ショコリキサー」とアールグレイ香る「ロイヤルミルクティー ホットショコリキサー」を限定発売！",
+   "art": {
+    "from": "2026-11-27",
+    "items": [
+     "ティラミス ショコリキサー",
+     "ロイヤルミルクティー ホットショコリキサー"
+    ],
+    "end": {
+     "hide": "2027-01-01",
+     "toNote": "なくなり次第終了"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2155927.html": {
+   "title": "丸亀製麺「かけうどん」など全5種を最大60円値下げ！　質はそのまま、好きな天ぷらを選んで自分好みの一杯に",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2155803.html": {
+   "title": "ケンタッキー「欲望まみれの背徳バーガーズ」発売。チキンにマカロニチーズや厚切りベーコンを重ねる背徳感",
+   "art": {
+    "from": "2026-11-18",
+    "items": [
+     "欲望まみれの背徳バーガーズ",
+     "ガリマヨ厚切りベーコンチキンバーガー",
+     "マッケンチーズチキンバーガー"
+    ],
+    "end": {
+     "hide": "2026-12-23",
+     "toNote": "なくなり次第終了"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2155777.html": {
+   "title": "スターバックス、注ぐドリンクで色が変わる「ベアリスタグラス」の楽しみ方を紹介！　好きなビバレッジで推しカラーに",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2155735.html": {
+   "title": "マクドナルド、華やかでご褒美感のある「マックフルーリー ザクザク いちごのミルフィーユ味」を発売",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2155629.html": {
+   "title": "ゴディバ、Blackデニム風トートがセットの「2026 ブラックフライデー ハッピーバッグ」いよいよ発売！",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2155599.html": {
+   "title": "ケンタッキー「KFC公式アプリ」をリニューアル。ポイントがたまりクーポンなどと交換できる「KFCリワード」スタート！",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2155446.html": {
+   "title": "スターバックス初のカプセルトイ「ジョイフル カプセル」を18日に全国で発売！　ラテやドーナツ型のぬいぐるみチャーム",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2155435.html": {
+   "title": "ケンタッキー、クリスマスメニュー予約開始！　500円引きの「Xmas早割」は12月13日まで！",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2155404.html": {
+   "title": "魁力屋、ラーメン注文で餃子が何人前でも半額！　「餃子半額祭」を実施",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2155303.html": {
+   "title": "マクドナルド「チキンマックナゲット 15ピース」が250円引きで490円！「トクニナルド」キャンペーン",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2155313.html": {
+   "title": "マクドナルド「ザクザクジューシーマック」“想定を上回る売れ行き”で11月13日から販売を一時休止",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2154491.html": {
+   "title": "丸亀製麺、11月11日は釜揚げうどん半額！「創業感謝祭」実施中。アプリクーポンも配信中",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2154807.html": {
+   "title": "マクドナルド×原神「てりやきマックバーガー」コラボパッケージやリワード限定のゲーム内アイテムセットが登場",
+   "art": {
+    "from": "2026-11-18",
+    "items": [
+     "てりやきマックバーガー"
+    ],
+    "end": {
+     "to": "2026-12-08"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2154746.html": {
+   "title": "スターバックス、カプチーノ仕立てのスープ「ポテト スープチーノ」発売！　ほくほくポテトとミルクの冬の“ご自愛スープ”",
+   "art": {
+    "from": "2026-11-13",
+    "items": [
+     "ポテト スープチーノ"
+    ],
+    "end": {
+     "hide": "2026-12-18",
+     "toNote": "終了日未公表"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2154384.html": {
+   "title": "スターバックス「ジョイフルメドレー ストロベリー クリーミー ティー ラテ」など3種のおすすめカスタマイズを公開",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2153946.html": {
+   "title": "サーティワン、ティラミスアイスとココアパウダーがちょっぴり大人な味わいの「31 ティラミスケーキ」発売",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2153893.html": {
+   "title": "ケンタッキー、寒い冬に食べたい「生姜香る温辛チキン」限定販売。生姜の風味にじんわり広がる唐辛子の旨辛さ",
+   "art": {
+    "from": "2026-11-11",
+    "items": [
+     "生姜香る温辛チキン"
+    ],
+    "end": {
+     "hide": "2026-12-16",
+     "toNote": "なくなり次第終了"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2153821.html": {
+   "title": "マクドナルド×浜崎あゆみ「Golden Campaign」第2弾でダブチなどが入った「ayuベストセット」を発売",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2153109.html": {
+   "title": "スターバックス チルドカップ「メリーベリーチョコレートラテ」を限定発売！　ホイップをのせたアレンジなども",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2153058.html": {
+   "title": "スターバックス、プリンチの「パネトーネ」2種を発売！　パネットーネW杯日本代表の松田シェフが手掛ける伝統菓子",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2152756.html": {
+   "title": "マクドナルド“チーチーダブチ”を期間限定で販売。今年は「チーズチーズてりやきチキンジューシーマック」が新登場！",
+   "art": {
+    "from": "2026-11-04",
+    "items": [
+     "チーズチーズてりやきチキンジューシーマック"
+    ],
+    "end": {
+     "hide": "2026-12-09",
+     "toNote": "終了日未公表"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2152376.html": {
+   "title": "ミスド×ポケモン、いよいよ発売！ピカチュウ/アローラディグダなど登場。「みんなで集合！冬のポケモンキャンペーン」",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2166487.html": {
+   "title": "マクドナルド、3年連続で「シャカシャカポテト ハッピーターン味」を発売！“シーズニング2個”のセットも販売",
+   "art": {
+    "from": "2026-12-28",
+    "items": [
+     "シャカシャカポテト ハッピーターン味"
+    ],
+    "end": {
+     "hide": "2027-02-10",
+     "toNote": "2月上旬まで（予定）"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2159327.html": {
+   "title": "サブウェイ、冬限定の“鴨”サンド2種を発売！　割引券5000円分入りの福袋も数量限定で用意",
+   "art": {
+    "from": "2026-11-25",
+    "items": [
+     "鴨バルサミコ",
+     "鴨マスカルポーネ＆ハニマス"
+    ],
+    "end": {
+     "hide": "2026-12-30",
+     "toNote": "なくなり次第終了"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2158278.html": {
+   "title": "サブウェイ「イオンモール伊達店」を3階フードコート内にオープン。福島県では5年ぶりの営業",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2155678.html": {
+   "title": "サブウェイ、2週間で完売した「フラットブレッド」が復活！　新サンド「チリコンカン＆チキン」をひと足先に味わってみた",
+   "art": {
+    "from": "2026-11-20",
+    "items": [
+     "チリコンカン＆チキン",
+     "フラットブレッド チリコンカン＆チキン",
+     "チリコンカンスープ",
+     "ミルクコーンスープ"
+    ],
+    "end": {
+     "hide": "2026-12-25",
+     "toNote": "なくなり次第終了"
+    }
+   }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2154266.html": {
+   "title": "サブウェイ、冬限定の“鴨”サンド2種を11月25日から販売！　割引券5000円分入りの福袋も数量限定で発売",
+   "art": {
+    "from": "2026-11-25",
+    "items": [
+     "鴨バルサミコ",
+     "鴨マスカルポーネ＆ハニマス"
+    ],
+    "end": {
+     "hide": "2026-12-30",
+     "toNote": "なくなり次第終了"
+    }
+   }
+  }
+ },
+ "lists": {
+  "ゴンチャ": [
+   {
+    "date": "2026-12-21",
+    "title": "門真市初出店！ ゴンチャ ららぽーと門真店",
+    "src": "https://prtimes.jp/main/html/rd/p/000000470.000048503.html"
+   },
+   {
+    "date": "2026-12-18",
+    "title": "川口市3店舗目のゴンチャがアリオ川口に出店 ゴンチャ アリオ川口店",
+    "src": "https://prtimes.jp/main/html/rd/p/000000469.000048503.html"
+   },
+   {
+    "date": "2026-12-17",
+    "title": "ゴンチャの「初茶」が今年も登場！おもちパールが2色になってより華やかに 「もっちり抹茶 ミルクティー」12月28日(月)より期間限定販売 抹茶の豊かな香りを楽しむ、お正月気分にぴったりのデザートティー",
+    "src": "https://prtimes.jp/main/html/rd/p/000000468.000048503.html"
+   },
+   {
+    "date": "2026-12-15",
+    "title": "新潟県2店舗目、長岡市に初出店！ ゴンチャ リバーサイド千秋店",
+    "src": "https://prtimes.jp/main/html/rd/p/000000467.000048503.html"
+   },
+   {
+    "date": "2026-12-11",
+    "title": "「お茶しよ？」は誘いやすい言葉である一方、その言葉で想起するのは7割が「コーヒー」 ゴンチャ「お茶しよ？」に関する生活者調査を発表",
+    "src": "https://prtimes.jp/main/html/rd/p/000000466.000048503.html"
+   },
+   {
+    "date": "2026-12-11",
+    "title": "静岡市初出店！ ゴンチャ 静岡モディ店",
+    "src": "https://prtimes.jp/main/html/rd/p/000000465.000048503.html"
+   },
+   {
+    "date": "2026-12-10",
+    "title": "豊川市初！名鉄八幡駅隣接のショッピングセンターに出店 ゴンチャ イオンモール豊川店",
+    "src": "https://prtimes.jp/main/html/rd/p/000000464.000048503.html"
+   },
+   {
+    "date": "2026-12-09",
+    "title": "国立駅直結の商業施設に出店 ゴンチャ nonowa国立店",
+    "src": "https://prtimes.jp/main/html/rd/p/000000463.000048503.html"
+   },
+   {
+    "date": "2026-12-04",
+    "title": "JR桂川駅直結ショッピングセンター出店 ゴンチャ イオンモール京都桂川店",
+    "src": "https://prtimes.jp/main/html/rd/p/000000462.000048503.html"
+   },
+   {
+    "date": "2026-11-26",
+    "title": "仙台市2店舗目！ 大幅リニューアルする”パルイチ”に出店 ゴンチャ 仙台パルコ2店",
+    "src": "https://prtimes.jp/main/html/rd/p/000000461.000048503.html"
+   },
+   {
+    "date": "2026-11-25",
+    "title": "ゴンチャの冬限定ティーを、おうちでも 「TEACRAFT あまおう(R)和紅茶 ティーバッグ 5袋入」 2026年11月26日(木)より販売開始",
+    "src": "https://prtimes.jp/main/html/rd/p/000000459.000048503.html"
+   },
+   {
+    "date": "2026-11-24",
+    "title": "新船橋駅西口隣接のショッピングセンターに出店 ゴンチャ イオンモール船橋店",
+    "src": "https://prtimes.jp/main/html/rd/p/000000460.000048503.html"
+   },
+   {
+    "date": "2026-11-20",
+    "title": "豊田市初！豊田市駅・新豊田駅前の複合商業施設に出店 ゴンチャ 豊田T-FACE店",
+    "src": "https://prtimes.jp/main/html/rd/p/000000458.000048503.html"
+   },
+   {
+    "date": "2026-11-19",
+    "title": "待望の福島県初出店！ゴンチャ イオンモール伊達店",
+    "src": "https://prtimes.jp/main/html/rd/p/000000457.000048503.html"
+   },
+   {
+    "date": "2026-11-18",
+    "title": "ゴンチャの冬は、あまおうづくし！今年はジェラッティー(R)が新登場「あまおう(R)Holiday」11月26日(木)より期間限定販売 TEACRAFT第五弾「あまおう(R)和紅茶」も11月24日(火)から登場",
+    "src": "https://prtimes.jp/main/html/rd/p/000000455.000048503.html"
+   },
+   {
+    "date": "2026-11-16",
+    "title": "ゴンチャレッド基調デザイン店舗となって移転リニューアル ゴンチャ 富山MAROOT店",
+    "src": "https://prtimes.jp/main/html/rd/p/000000453.000048503.html"
+   },
+   {
+    "date": "2026-11-12",
+    "title": "大規模複合ビル「秋葉原UDX」に出店 ゴンチャ 秋葉原UDX店",
+    "src": "https://prtimes.jp/main/html/rd/p/000000452.000048503.html"
+   },
+   {
+    "date": "2026-11-10",
+    "title": "宗像地域に初出店 ゴンチャ イオンモール福津店 11月17日（火）イオンモール福津1F にオープンいたします",
+    "src": "https://prtimes.jp/main/html/rd/p/000000451.000048503.html"
+   },
+   {
+    "date": "2026-11-06",
+    "title": "佐賀市初出店！ゴンチャ ゆめタウン佐賀店 11月13日（金）ゆめタウン佐賀2F にオープンいたします",
+    "src": "https://prtimes.jp/main/html/rd/p/000000450.000048503.html"
+   },
+   {
+    "date": "2026-11-02",
+    "title": "全国のゴンチャクルーから集まった1,700件超のアイデアを分析！クルーの「飲みたい」から見えた、3つの発見を発表 秋冬のスイーツドリンク、約3割がフルーツを選択",
+    "src": "https://prtimes.jp/main/html/rd/p/000000449.000048503.html"
+   },
+   {
+    "date": "2026-10-30",
+    "title": "キタの地下街「ホワイティうめだ」に朝から営業するゴンチャが登場 ゴンチャ ホワイティうめだ店",
+    "src": "https://prtimes.jp/main/html/rd/p/000000448.000048503.html"
+   },
+   {
+    "date": "2026-10-30",
+    "title": "JR新宿駅直結「ルミネエスト新宿」に出店 ゴンチャ ルミネエスト新宿店",
+    "src": "https://prtimes.jp/main/html/rd/p/000000447.000048503.html"
+   },
+   {
+    "date": "2026-10-29",
+    "title": "毎年大好評のゴンチャ福袋、今年は過去最多のアイテム数！「Gong cha original HAPPINESS BAG 2027」11月13日(金)よりオンライン限定販売開始",
+    "src": "https://prtimes.jp/main/html/rd/p/000000446.000048503.html"
+   },
+   {
+    "date": "2026-10-27",
+    "title": "シャリッと、じゅわり。梨×りんご×アールグレイの華やかなハーモニー「華やぐ 梨＆りんご」11月5日(木)より期間限定で登場",
+    "src": "https://prtimes.jp/main/html/rd/p/000000443.000048503.html"
+   },
+   {
+    "date": "2026-10-26",
+    "title": "ゴンチャ初の“北海道限定商品”が登場！ 北海道産生乳のおいしさを楽しむ「北海道限定 ミルクプリン ミルクティー」10月29日(木)より北海道内5店舗で期間限定販売",
+    "src": "https://prtimes.jp/main/html/rd/p/000000442.000048503.html"
+   },
+   {
+    "date": "2026-10-23",
+    "title": "JR町田駅直結のファッションビルに出店 ゴンチャ ルミネ町田店",
+    "src": "https://prtimes.jp/main/html/rd/p/000000441.000048503.html"
+   },
+   {
+    "date": "2026-10-22",
+    "title": "都内屈指の観光地「東京スカイツリー(R)」エリアに出店 ゴンチャ 東京ソラマチ店",
+    "src": "https://prtimes.jp/main/html/rd/p/000000440.000048503.html"
+   },
+   {
+    "date": "2026-10-19",
+    "title": "ゴンチャ、グローバルアンバサダーを務めるStray KidsのFelixとのキャンペーン第2弾を10月20日（火）より開始！",
+    "src": "https://prtimes.jp/main/html/rd/p/000000438.000048503.html"
+   },
+   {
+    "date": "2026-10-16",
+    "title": "銀座・有楽町エリア初出店 ゴンチャ ルミネ有楽町店",
+    "src": "https://prtimes.jp/main/html/rd/p/000000437.000048503.html"
+   },
+   {
+    "date": "2026-10-14",
+    "title": "お茶にこだわるゴンチャから、昨年好評の特別なほうじ茶が今年も登場 心ほぐれる、秋のコク。「秋焙煎ほうじ茶」10月22日(木)より期間限定販売",
+    "src": "https://prtimes.jp/main/html/rd/p/000000436.000048503.html"
+   },
+   {
+    "date": "2026-09-29",
+    "title": "ゴンチャ初！もちっととろける新食感の「おいもパール」が登場 「紅はるか ミルクティー」10月8日(木)より期間限定販売",
+    "src": "https://prtimes.jp/main/html/rd/p/000000435.000048503.html"
+   },
+   {
+    "date": "2026-09-28",
+    "title": "会員数450万人のゴンチャのファンプログラムがアップデート 新機能「Ticketを贈る」が9月28日(月)スタート",
+    "src": "https://prtimes.jp/main/html/rd/p/000000434.000048503.html"
+   },
+   {
+    "date": "2026-09-24",
+    "title": "ゴンチャ 南砂町SUNAMO店 10月1日（木）SUNAMO 1F にオープンいたします",
+    "src": "https://prtimes.jp/main/html/rd/p/000000433.000048503.html"
+   },
+   {
+    "date": "2026-09-18",
+    "title": "座間市初出店 ゆったり47席を完備 ゴンチャ イオンモール座間店",
+    "src": "https://prtimes.jp/main/html/rd/p/000000432.000048503.html"
+   },
+   {
+    "date": "2026-09-11",
+    "title": "JR大阪駅桜橋口出てすぐの駅ナカ商業施設に出店 ゴンチャ エキマルシェ大阪店",
+    "src": "https://prtimes.jp/main/html/rd/p/000000430.000048503.html"
+   },
+   {
+    "date": "2026-09-15",
+    "title": "ゴンチャのペットボトルから秋にぴったりの新商品が登場！「貢茶 阿里山烏龍グレープティーエード」9月22日(火)より全国のセブン-イレブンで期間限定販売",
+    "src": "https://prtimes.jp/main/html/rd/p/000000431.000048503.html"
+   },
+   {
+    "date": "2026-09-08",
+    "title": "蜜入りりんごのような甘い香りを楽しむ秋限定の新作ティーTEACRAFT第四弾「蜜りんごジャスミン」9月10日(木)より期間限定で販売",
+    "src": "https://prtimes.jp/main/html/rd/p/000000429.000048503.html"
+   },
+   {
+    "date": "2026-08-28",
+    "title": "ゴンチャでこれからも、いいお茶しよう。グローバル誕生20周年記念キャンペーンを8月31日(月)よりスタート！",
+    "src": "https://prtimes.jp/main/html/rd/p/000000427.000048503.html"
+   },
+   {
+    "date": "2026-08-26",
+    "title": "ゴンチャから、巨峰果汁たっぷりのジューシーな秋、はじまる「JUICY巨峰」9月3日(木)より期間限定で登場",
+    "src": "https://prtimes.jp/main/html/rd/p/000000428.000048503.html"
+   }
+  ],
+  "シアトルズベストコーヒー": [
+   {
+    "date": "2026-12-01",
+    "title": "2027年福袋 店頭予約にて12/1(火)より受付開始！",
+    "src": "https://www.jrff.co.jp/seabest/news/2026-1201/"
+   },
+   {
+    "date": "2026-11-19",
+    "title": "アメリカのソフトクリームブランド『CARVEL』日本2号店として関西初上陸！",
+    "src": "https://www.jrff.co.jp/seabest/news/2026-11-19/"
+   },
+   {
+    "date": "2026-10-29",
+    "title": "シアトルズベストコーヒー×濃厚チョコレート！「Bush de Noel」シリーズを期間限定販売！ 2026.10.29～",
+    "src": "https://www.jrff.co.jp/seabest/news/2026-10-29/"
+   },
+   {
+    "date": "2026-09-03",
+    "title": "アーモンド効果®を使用した「大人珈琲シリーズ」を期間限定販売！ 2026.9.3～",
+    "src": "https://www.jrff.co.jp/seabest/news/2026-09-03/"
+   }
+  ],
+  "いきなりステーキ": [
+   {
+    "date": "2026-12-21",
+    "title": "いきなり！ステーキ『福袋』販売決定",
+    "src": "https://ikinaristeak.com/news/%e3%81%84%e3%81%8d%e3%81%aa%e3%82%8a%ef%bc%81%e3%82%b9%e3%83%86%e3%83%bc%e3%82%ad%e3%80%8e%e7%a6%8f%e8%a2%8b%e3%80%8f%e8%b2%a9%e5%a3%b2%e6%b1%ba%e5%ae%9a/"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "一部店舗の年末年始 営業時間変更のお知らせ",
+    "src": "https://ikinaristeak.com/news/27eigyojikan/"
+   },
+   {
+    "date": "2026-12-16",
+    "title": "期間限定！米国産「サーロインステーキ」を、いきなり！ステーキ全店で販売",
+    "src": "https://ikinaristeak.com/news/261222/"
+   },
+   {
+    "date": "2026-12-02",
+    "title": "2026年の肉納め！12月は９の付く日がお得！！",
+    "src": "https://ikinaristeak.com/news/261209/"
+   },
+   {
+    "date": "2026-11-27",
+    "title": "肉マネークーポン金額がいつもの２倍！ 肉マネーが毎日もれなく当たる「いきなり！スロット」が、いきなり！ステーキ公式アプリに期間限定で登場",
+    "src": "https://ikinaristeak.com/news/261201/"
+   },
+   {
+    "date": "2026-11-27",
+    "title": "11月29日「肉の日」は、お食事2回分の「肉マネークーポン」を進呈！",
+    "src": "https://ikinaristeak.com/news/261129/"
+   },
+   {
+    "date": "2026-11-16",
+    "title": "【いきなり！ステーキ自社デリバリー】期間限定で全品10%OFF！ 店頭と同じ価格、しかも肉マイレージも貯まる！お得な自社デリバリーを展開中",
+    "src": "https://ikinaristeak.com/news/%e3%80%90%e3%81%84%e3%81%8d%e3%81%aa%e3%82%8a%ef%bc%81%e3%82%b9%e3%83%86%e3%83%bc%e3%82%ad%e8%87%aa%e7%a4%be%e3%83%87%e3%83%aa%e3%83%90%e3%83%aa%e3%83%bc%e3%80%91%e6%9c%9f%e9%96%93%e9%99%90%e5%ae%9a/"
+   },
+   {
+    "date": "2026-11-05",
+    "title": "店舗オープン 佐賀県に『いきなり！ステーキ次世代型店舗』オープン！",
+    "src": "https://ikinaristeak.com/news/%e4%bd%90%e8%b3%80%e7%9c%8c%e3%81%ab%e3%80%8e%e3%81%84%e3%81%8d%e3%81%aa%e3%82%8a%ef%bc%81%e3%82%b9%e3%83%86%e3%83%bc%e3%82%ad%e6%ac%a1%e4%b8%96%e4%bb%a3%e5%9e%8b%e5%ba%97%e8%88%97%e3%80%8f%e3%82%aa/"
+   },
+   {
+    "date": "2026-10-27",
+    "title": "10月29日「肉の日」は、お食事2回分の「肉マネークーポン」を進呈！",
+    "src": "https://ikinaristeak.com/news/261029/"
+   },
+   {
+    "date": "2026-10-22",
+    "title": "景品総額5,000万円！ いきなり！ステーキ公式アプリ会員限定「いきなり！スクラッチ祭り」開催",
+    "src": "https://ikinaristeak.com/news/261028/"
+   }
+  ],
+  "五穀": [
+   {
+    "date": "2026-12-09",
+    "title": "一人一釜 五穀の季節限定メニューが12月中旬よりスタートします！",
+    "src": "https://www.pierthirty.co.jp/brand.php?brand=5&page=news&id=331"
+   },
+   {
+    "date": "2026-11-13",
+    "title": "新店情報 【一人一釜五穀・イオンモール伊達店】GRANDオープンのお知らせ",
+    "src": "https://www.pierthirty.co.jp/brand.php?brand=5&page=news&id=336"
+   }
+  ],
+  "乃が美 はなれ": [
+   {
+    "date": "2026-12-22",
+    "title": "【期間限定販売！1月5日㈫～ きな粉とあんこの「生」食パン】",
+    "src": "https://nogaminopan.com/info/kinakotoannko/"
+   },
+   {
+    "date": "2026-12-20",
+    "title": "【スフレチーズケーキ(4号12㎝サイズ)好評販売中！】",
+    "src": "https://nogaminopan.com/info/4gousuhure/"
+   },
+   {
+    "date": "2026-12-01",
+    "title": "【季節限定 12月1日(火)~『りんごと紅茶の「生」食パン』が販売開始！】",
+    "src": "https://nogaminopan.com/info/applebread/"
+   },
+   {
+    "date": "2026-12-01",
+    "title": "【限定ジャム】「長野県産 りんごジャム」を12月1日より販売開始！",
+    "src": "https://nogaminopan.com/info/notice/applejam_20261201/"
+   },
+   {
+    "date": "2026-11-15",
+    "title": "26年11月15日~ウルトラマンコラボ",
+    "src": "https://nogaminopan.com/info/20261115ultraman/"
+   },
+   {
+    "date": "2026-11-03",
+    "title": "発送品質へのこだわり ── 焼きたての美味しさを、そのままご自宅へ",
+    "src": "https://nogaminopan.com/info/%e7%99%ba%e9%80%81%e5%93%81%e8%b3%aa%e3%81%b8%e3%81%ae%e3%81%93%e3%81%a0%e3%82%8f%e3%82%8a-%e2%94%80%e2%94%80-%e7%84%bc%e3%81%8d%e3%81%9f%e3%81%a6%e3%81%ae%e7%be%8e%e5%91%b3%e3%81%97%e3%81%95%e3%82%92/"
+   },
+   {
+    "date": "2026-11-06",
+    "title": "【11月6日(金)~】新店舗オープンのお知らせ「熊本城南店」",
+    "src": "https://nogaminopan.com/info/kumamotojyounann20261106/"
+   },
+   {
+    "date": "2026-10-15",
+    "title": "【10月15日~販売】パンプキン「生」食パン",
+    "src": "https://nogaminopan.com/info/panpukin/"
+   },
+   {
+    "date": "2026-10-02",
+    "title": "(金)】乃が美の日についてのお知らせ",
+    "src": "https://nogaminopan.com/info/nogaminohi202610/"
+   },
+   {
+    "date": "2026-10-01",
+    "title": "~】「ミルフィーユ『生』食パン（メープル）」再登場",
+    "src": "https://nogaminopan.com/info/mirufiyume-puruhukkatu/"
+   }
+  ],
+  "Dipper Dan": [
+   {
+    "date": "2026-12-18",
+    "title": "★2026年12月 NEW OPEN！★「イオンモール豊川」店",
+    "src": "https://dipperdan.jp/13490/"
+   },
+   {
+    "date": "2026-12-11",
+    "title": "“創業感謝祭”開催のお知らせ",
+    "src": "https://dipperdan.jp/13518/"
+   },
+   {
+    "date": "2026-12-04",
+    "title": "”DipperDan 2027年福袋”の販売について",
+    "src": "https://dipperdan.jp/13451/"
+   },
+   {
+    "date": "2026-12-01",
+    "title": "＼新登場／冬季限定クレープ＆ドリンク「mellow marshmallow (メロウ マシュマロ)」",
+    "src": "https://dipperdan.jp/13445/"
+   },
+   {
+    "date": "2026-11-10",
+    "title": "★2026年11月 NEW OPEN！★「イオンモール 伊達」店",
+    "src": "https://dipperdan.jp/13438/"
+   },
+   {
+    "date": "2026-10-30",
+    "title": "『ブレイクマイケース』×ディッパーダンクレープ コラボキャンペーン開催決定！！",
+    "src": "https://dipperdan.jp/13422/"
+   }
+  ],
+  "とんかつ 濱かつ": [
+   {
+    "date": "2026-12-22",
+    "title": "おいしさと安全 「アレルギー・栄養価情報」を更新しました",
+    "src": "https://www.hamakatsu.jp/quality/allergy/"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "年末年始の営業時間について",
+    "src": "https://www.hamakatsu.jp/news/2026/1221_1/"
+   },
+   {
+    "date": "2026-12-18",
+    "title": "【年末年始オードブルキャンペーン】期間中「オードブル」をお受け取りの方限定で、 美味しいプレゼントが付いてくる！ 期間：2026年12月24日（木）〜2027年1月6日（水）",
+    "src": "https://www.hamakatsu.jp/cp/platter202612/"
+   },
+   {
+    "date": "2026-12-18",
+    "title": "「アレンジレシピ」を更新しました",
+    "src": "https://www.hamakatsu.jp/recipe/017/"
+   },
+   {
+    "date": "2026-12-14",
+    "title": "ランチメニュー価格改定のお知らせ",
+    "src": "https://www.hamakatsu.jp/news/2026/1214_1/"
+   },
+   {
+    "date": "2026-12-10",
+    "title": "「濵かつ サニーサイドモール小倉店」が2026年12月18日（金）にオープン！",
+    "src": "https://www.hamakatsu.jp/news/2026/1210_1/"
+   },
+   {
+    "date": "2026-12-07",
+    "title": "【年末年始 ランチ休止のお知らせ】 12月26日（土）～2027年1月3日（日）はお昼のランチメニューの販売を休止させていただきます。",
+    "src": "https://www.hamakatsu.jp/menu/lunch/"
+   },
+   {
+    "date": "2026-12-01",
+    "title": "「楽天ポイント」付与サービス 取り扱い終了のお知らせ",
+    "src": "https://www.hamakatsu.jp/news/2026/1201_1/"
+   },
+   {
+    "date": "2026-12-01",
+    "title": "濵かつの辛鍋が今年も登場！ 「チゲ御膳と牡蠣ふらい」一部店舗限定で販売開始",
+    "src": "https://www.hamakatsu.jp/menu/menu_limited/winter_2026/"
+   },
+   {
+    "date": "2026-12-01",
+    "title": "おいしさと安全 「主要商品の原産地情報」を更新しました",
+    "src": "https://www.hamakatsu.jp/quality/place_origin/"
+   },
+   {
+    "date": "2026-12-01",
+    "title": "おいしさと安全 「契約農家のご紹介」を更新しました",
+    "src": "https://www.hamakatsu.jp/quality/farm/"
+   },
+   {
+    "date": "2026-11-26",
+    "title": "毎年大好評！濵かつ新春先取り「福袋」 2026年12月10日（木）より店舗・オンラインショップにて数量限定販売開始",
+    "src": "https://www.hamakatsu.jp/news/2026/1126_1/"
+   },
+   {
+    "date": "2026-11-17",
+    "title": "『濵かつTOKYO』1号店「濵かつ 飯田橋店」が11月25日（水）オープン！",
+    "src": "https://www.hamakatsu.jp/news/2026/1117_1/"
+   },
+   {
+    "date": "2026-11-14",
+    "title": "「かつ尽くしがお得キャンペーン」開催！かつ尽くしシリーズをご購入のお客様に、200円OFFレシート券プレゼント！ 期間：2026年11月14日（土）〜11月23日（月・祝） ＜終了いたしました＞",
+    "src": "https://www.hamakatsu.jp/cp/katsu202611/"
+   },
+   {
+    "date": "2026-11-13",
+    "title": "「キッズ応援 七五三キャンペーン」開催！期間中、店舗限定でキッズメニューが全品半額！ 期間：11月14日（土）・15日（日） ＜終了いたしました＞",
+    "src": "https://www.hamakatsu.jp/cp/shichigosan2026/"
+   },
+   {
+    "date": "2026-11-13",
+    "title": "月に一度のおいしい値！毎月29日は、濵かつの【肉の日】！",
+    "src": "https://www.hamakatsu.jp/news/nikuwari/"
+   },
+   {
+    "date": "2026-11-12",
+    "title": "メニュー 濵かつ人気メニュー『牡蠣ふらい』が2026年11月19日(木)より期間限定販売開始！",
+    "src": "https://www.hamakatsu.jp/news/2026/1112_1/"
+   },
+   {
+    "date": "2026-10-29",
+    "title": "【ソフトバンクホークス日本シリーズ優勝記念】 九州・山口エリア限定で「肉の日5日間」開催！期間：10月30日（金）～11月3日（火・祝） ＜終了いたしました＞",
+    "src": "https://www.hamakatsu.jp/news/2026/1029_1/"
+   },
+   {
+    "date": "2026-10-16",
+    "title": "首都圏エリア再進出！「濵かつ 飯田橋店」が2026年11月25日（水）オープン！",
+    "src": "https://www.hamakatsu.jp/news/2026/1016_1/"
+   },
+   {
+    "date": "2026-09-18",
+    "title": "【ソフトバンクホークス優勝記念】5日間の特別キャンペーン開催！ 期間：9月19日（土）～23日（水・祝）※惣菜店・広島地区は除く ＜終了いたしました＞",
+    "src": "https://www.hamakatsu.jp/news/2026/0918_1/"
+   },
+   {
+    "date": "2026-09-14",
+    "title": "抽選で福岡ソフトバンクホークスの豪華賞品などが当たる！ 「濵かつLINEレシートキャンペーン」開催！ 期間：2026年9月14日（月）〜10月18日（日） ＜終了いたしました＞",
+    "src": "https://www.hamakatsu.jp/cp/softbankhawks2026_2/"
+   },
+   {
+    "date": "2026-09-14",
+    "title": "メニュー 「選べるロースかつ御膳から新たに「かつお節と和風醤油だしのロースかつ御膳」が登場！",
+    "src": "https://www.hamakatsu.jp/menu/eraberu/katsuobushi_loin_go/"
+   },
+   {
+    "date": "2026-08-27",
+    "title": "メニュー 「味玉月見かつ」と「チーズ重ねかつ」が2026年9月14日(月)より期間限定で販売開始！",
+    "src": "https://www.hamakatsu.jp/news/2026/0827_1/"
+   }
+  ],
+  "元祖 辛麺屋桝元": [
+   {
+    "date": "2026-12-21",
+    "title": "年末年始の営業時間変更について 年末年始期間中は、各店舗にて休業、または営業時間を短縮して営業する場合がございます。各店舗の詳しい……",
+    "src": "https://www.karamenya-masumoto.com/news/nenmatsunenshi/"
+   },
+   {
+    "date": "2026-12-15",
+    "title": "店舗 桝元本店：12月16日 移転リニューアルオープン！ 桝元発祥の店、桝元本店が移転リニューアルオープンします！ 移転先はすぐ近くの建物になります。……",
+    "src": "https://www.karamenya-masumoto.com/news/news-3184/"
+   },
+   {
+    "date": "2026-12-11",
+    "title": "店舗 群馬県：前橋下小出店 12月24日の営業時間変更のお知らせ 2026年12月24日（木）、前橋下小出店は営業時間を短縮しての営業とさせていただきます。 ……",
+    "src": "https://www.karamenya-masumoto.com/news/news-3182/"
+   },
+   {
+    "date": "2026-12-01",
+    "title": "イベント 福岡地区5店舗限定：歳末大感謝祭 開催中！ 福岡地区の5店舗（イオンスタイル笹丘店、マークイズ福岡ももち店、橋本店、那珂川店、イオンモール福岡……",
+    "src": "https://www.karamenya-masumoto.com/news/news-3173/"
+   },
+   {
+    "date": "2026-11-24",
+    "title": "店舗 パークプレイス店（大分県大分市）：12月オープン！ 2026年 12月に、大分県内7店舗目となる、パークプレイス大分店が開店いたします！ 場所は……",
+    "src": "https://www.karamenya-masumoto.com/news/news-3166/"
+   },
+   {
+    "date": "2026-11-18",
+    "title": "店舗 八幡店、沼本町店、久留米店 臨時休業のお知らせ 本日11/18(水)は、店舗メンテナンスのため八幡店、沼本町店は、臨時休業となります。 来週……",
+    "src": "https://www.karamenya-masumoto.com/news/news-3165/"
+   },
+   {
+    "date": "2026-11-11",
+    "title": "協賛 「2026 道場わっしょい！in 宮崎」が開催されます！ 2026年11月14日（土）・15日（日）、アスリートタウン延岡アリーナにて「2026 道場わっし……",
+    "src": "https://www.karamenya-masumoto.com/news/news-3160/"
+   },
+   {
+    "date": "2026-11-11",
+    "title": "協賛 宮崎市フェニックス自然動物園にて「第51回UMK秋のスケッチ大会」が開催されました！ 2026年11月8日（日）、宮崎市フェニックス自然動物園にて「第51回UMK秋のスケッチ大会」が開……",
+    "src": "https://www.karamenya-masumoto.com/news/news-3157/"
+   },
+   {
+    "date": "2026-10-27",
+    "title": "トピック 2027年度 新卒採用 エントリー受付中です！ 現在株式会社桝元では、2027年度新卒採用2次募集を受付中です！ 学歴不問です。ぜひ一度ご興……",
+    "src": "https://www.karamenya-masumoto.com/news/news-3141/"
+   },
+   {
+    "date": "2026-10-23",
+    "title": "イベント 【お知らせ】新・桝元キッチンカー始動！29日に静岡ブルーレヴズ様へ辛麺を激励品として提供 辛麺屋桝元に新しいキッチンカーがやってきました！ そして10月29日(木)、……",
+    "src": "https://www.karamenya-masumoto.com/news/news-3137/"
+   },
+   {
+    "date": "2026-10-21",
+    "title": "【第3回 辛麺屋桝元杯ゴルフコンペ-秋の陣- 】を開催しました 10月20日(火)、宮崎県延岡市のチェリーゴルフ北方コースにて、辛麺屋桝元杯ゴルフコンペが……",
+    "src": "https://www.karamenya-masumoto.com/news/news-3132/"
+   },
+   {
+    "date": "2026-10-21",
+    "title": "協賛 【第51回UMK秋のスケッチ大会】開催のお知らせ 辛麺屋 桝元が協賛する「第51回UMK秋のスケッチ大会」が、2026年11月8日（日）に宮崎市フェ……",
+    "src": "https://www.karamenya-masumoto.com/news/news-3129/"
+   }
+  ],
+  "天ぷら一代": [
+   {
+    "date": "2026-12-09",
+    "title": "てんぷら一代の季節限定メニューが12月10日よりスタートします！",
+    "src": "https://www.pierthirty.co.jp/brand.php?brand=10&page=news&id=334"
+   },
+   {
+    "date": "2026-11-27",
+    "title": "新店情報 【てんぷら一代・イオンモール倉敷店】NEWオープンのお知らせ",
+    "src": "https://www.pierthirty.co.jp/brand.php?brand=10&page=news&id=320"
+   },
+   {
+    "date": "2026-11-02",
+    "title": "てんぷら一代のテイクアウトサービスがスタート！",
+    "src": "https://www.pierthirty.co.jp/brand.php?brand=10&page=news&id=316"
+   }
+  ],
+  "しゃぶしゃぶ 美山": [
+   {
+    "date": "2026-11-30",
+    "title": "美山の季節限定メニューが12月上旬よりスタートします！",
+    "src": "https://www.pierthirty.co.jp/brand.php?brand=8&page=news&id=325"
+   },
+   {
+    "date": "2026-11-30",
+    "title": "一人一鍋美山の季節限定出汁が12月上旬よりスタートします！",
+    "src": "https://www.pierthirty.co.jp/brand.php?brand=8&page=news&id=324"
+   },
+   {
+    "date": "2026-11-13",
+    "title": "新店情報 【しゃぶしゃぶ美山・イオンモール伊達店】GRANDオープンのお知らせ",
+    "src": "https://www.pierthirty.co.jp/brand.php?brand=8&page=news&id=335"
+   },
+   {
+    "date": "2026-10-08",
+    "title": "新店情報 【しゃぶしゃぶ美山・リーフウォーク稲沢店】リニューアルオープンのお知らせ",
+    "src": "https://www.pierthirty.co.jp/brand.php?brand=8&page=news&id=315"
+   }
+  ]
+ }
+}

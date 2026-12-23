@@ -1,0 +1,41 @@
+# 期間限定メニューを毎日自動で集めて menus-auto.js を更新する（APIキー・追加費用なし）
+name: 期間限定メニューの自動更新
+on:
+  schedule:
+    - cron: '37 20 * * *'      # 毎日 5:37（日本時間）
+  workflow_dispatch:           # Actions 画面の「Run workflow」で今すぐ実行
+  push:                        # 取得プログラムを直したときは、その場で動作を確かめる
+    paths: ['tools/fetch-menus.mjs', '.github/workflows/update-menus.yml']
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: update-menus-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TZ: Asia/Tokyo
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 公開ページから集める
+        run: node tools/fetch-menus.mjs
+      - name: 形式と動作を検査する（おかしければ公開しない）
+        run: node --test tests/*.test.js
+      - name: 変化があれば保存して公開する
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add menus-auto.js tools/menu-cache.json
+          if ! node tools/needs-publish.mjs; then echo "内容に変化なし"; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "期間限定メニューを自動更新 ($(date +%Y-%m-%d))"
+          for i in 1 2 3; do git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && break; sleep $((i * 5)); done
+          # Actions からの push では GitHub Pages が作り直されないため、main のときだけ明示的に依頼する
+          if [ "$GITHUB_REF_NAME" = main ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "::warning::Pages の再公開を依頼できませんでした"; fi

@@ -2,6 +2,8 @@
 // checked : 内容を確認した日。30日たつと画面に「古い可能性」の注意が出る
 // limited : 期間限定。from〜to（両日を含む）の間だけ表示される。終了日が未公表なら to は null
 // hide    : 「1月上旬終了予定」のように終了日が確定していないとき、表示をやめる目安日
+// exclude : 自動取得（menus-auto.js）で見つかっても載せない商品（宮崎店が対象外・不明など）
+// 新しい期間限定は tools/fetch-menus.mjs が毎日自動で menus-auto.js に集める。ここは定番と、手で補う分
 // skip    : 期間中でも販売しない日　　warn : 店ごとの注意書き
 // kind    : main / noodle / don / teishoku / light / sweet / drink / side
 // taste   : spicy meat fish veg warm cold sweet light rich（五行の相性・季節の判定に使う）
@@ -90,8 +92,7 @@ window.LFN_MENU_DATA = {
         {"name":"ブルーベリー 抹茶 ショコリキサー","kind":"drink","taste":["sweet","cold"],"from":"2026-11-01","to":null,"toNote":"数量限定","src":"https://www.godiva.co.jp/drink/"},
         {"name":"クレームブリュレ ショコリキサー","kind":"drink","taste":["sweet","cold","rich"],"from":"2026-10-16","to":null,"toNote":"数量限定","src":"https://www.godiva.co.jp/drink/"},
         {"name":"ホットショコリキサー スパイスチャイ","kind":"drink","taste":["sweet","warm","rich"],"from":"2026-10-16","to":null,"toNote":"数量限定","src":"https://www.godiva.co.jp/drink/"},
-        {"name":"ホットショコリキサー 宇治抹茶","kind":"drink","taste":["sweet","warm","rich"],"from":"2026-10-02","to":null,"toNote":"数量限定","src":"https://www.godiva.co.jp/drink/"},
-        {"name":"フォンダンショコラ ショコリキサー","kind":"drink","taste":["sweet","cold","rich"],"from":"2027-01-08","to":null,"toNote":"終了日未公表","src":"https://www.godiva.co.jp/drink/"}
+        {"name":"ホットショコリキサー 宇治抹茶","kind":"drink","taste":["sweet","warm","rich"],"from":"2026-10-02","to":null,"toNote":"数量限定","src":"https://www.godiva.co.jp/drink/"}
       ]
     },
     "カフェ イタリアン・トマト": {
@@ -253,7 +254,8 @@ window.LFN_MENU_DATA = {
         {"name":"広島県産牡蠣とカブのバターしょう油","kind":"noodle","taste":["fish","veg","warm","rich"],"from":"2026-12-16","to":"2027-02-28","toNote":"","src":"https://www.popolamama.com/info/category/menu_seasonal"},
         {"name":"天恵美豚とカブのみぞれスープパスタ","kind":"noodle","taste":["meat","veg","warm","light"],"from":"2026-12-16","to":"2027-02-28","toNote":"","src":"https://www.popolamama.com/info/category/menu_seasonal"},
         {"name":"天恵美豚とカブ・長ネギのおろしポン酢","kind":"noodle","taste":["meat","veg","warm","light"],"from":"2026-12-16","to":"2027-02-28","toNote":"","src":"https://www.popolamama.com/info/category/menu_seasonal"}
-      ]
+      ],
+      exclude: ["うにのビスマルクピッツァ"]
     },
     "紅虎餃子房": {
       regular: [
@@ -400,7 +402,8 @@ window.LFN_MENU_DATA = {
         {"name":"牡蠣ふらいとロース御膳","kind":"teishoku","taste":["fish","meat","warm","rich"],"from":"2026-11-19","to":null,"toNote":"終了日未公表","src":"https://www.hamakatsu.jp/news/2026/1112_1/"},
         {"name":"牡蠣ふらいとヒレ御膳","kind":"teishoku","taste":["fish","meat","warm","rich"],"from":"2026-11-19","to":null,"toNote":"終了日未公表","src":"https://www.hamakatsu.jp/news/2026/1112_1/"},
         {"name":"牡蠣ふらいと盛り合わせ御膳","kind":"teishoku","taste":["fish","meat","warm","rich"],"from":"2026-11-19","to":null,"toNote":"終了日未公表","src":"https://www.hamakatsu.jp/news/2026/1112_1/"}
-      ]
+      ],
+      exclude: ["チゲ御膳と牡蠣ふらい","牡蠣ふらい"]
     },
     "元祖 辛麺屋桝元": {
       regular: [
@@ -475,7 +478,8 @@ window.LFN_MENU_DATA = {
         {"name":"冨岡義勇の凪かしわ天","kind":"side","taste":["meat","warm"],"from":"2026-12-22","to":"2027-01-04","toNote":"","skip":["2026-12-31"],"src":"https://jp.marugame.com/campaign/kimetsu/"},
         {"name":"胡蝶しのぶの蝶ノ舞かしわ天","kind":"side","taste":["meat","warm","light"],"from":"2027-01-05","to":"2027-01-11","toNote":"","src":"https://jp.marugame.com/campaign/kimetsu/"},
         {"name":"大海老天と本ずわい蟹の玉子あんかけうどん","kind":"noodle","taste":["fish","warm","rich"],"from":"2027-01-03","to":null,"toNote":"なくなり次第終了","src":"https://trilltrill.jp/articles/5279931"}
-      ]
+      ],
+      exclude: ["焼き鴨ねぎうどん","牡蠣たまあんかけうどん"]
     },
     "魁力屋": {
       regular: [

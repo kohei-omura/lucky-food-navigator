@@ -72,7 +72,7 @@ window.LFN_MENU_AUTO = {
         {"name":"もっちり抹茶 ミルクティー","kind":"drink","taste":["sweet"],"from":"2026-12-28","to":null,"hide":"2027-02-01","toNote":"終了日未公表","src":"https://prtimes.jp/main/html/rd/p/000000468.000048503.html"}
       ],
       news: [
-        {"title":"ゴンチャの冬は、あまおうづくし！今年はジェラッティー(R)が新登場「あまおう(R)Holiday」11月26日(木)より","from":"2026-11-18","to":null,"src":"https://prtimes.jp/main/html/rd/p/000000455.000048503.html"},
+        {"title":"ゴンチャの冬は、あまおうづくし！今年はジェラッティーが新登場「あまおうHoliday」11月26日(木)より期間限定販売","from":"2026-11-18","to":null,"src":"https://prtimes.jp/main/html/rd/p/000000455.000048503.html"},
         {"title":"シャリッと、じゅわり。梨×りんご×アールグレイの華やかなハーモニー「華やぐ 梨＆りんご」11月5日(木)より期間限定で登","from":"2026-10-27","to":null,"src":"https://prtimes.jp/main/html/rd/p/000000443.000048503.html"}
       ]
     },

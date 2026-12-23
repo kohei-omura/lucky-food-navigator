@@ -38,6 +38,7 @@ test('お知らせ一覧: 日付つきの見出しから商品名と開始日を
   assert.equal(l[0].src, 'https://example.com/n/1/');
   assert.deepEqual(readHeadline(l[0]).items, ['サーロインステーキ']);
   assert.equal(readHeadline(l[1]), null);
+  assert.deepEqual(readHeadline({ date: '2026-11-18', title: '「あまおう(R)ミルクティー」を発売' }).items, ['あまおうミルクティー'], '商標記号は落とす');
   const c = readHeadline(l[2]); assert.deepEqual(c.items, []); assert.equal(c.from, '2026-12-09');
   assert.equal(readHeadline({ date: '2026-12-22', title: '『りんごと紅茶の「生」食パン』1月5日(火)より販売開始' }).from, '2027-01-05', '年をまたぐ');
 });

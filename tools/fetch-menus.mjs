@@ -91,7 +91,8 @@ export const isDish = n => isFood(n) && KIND_RULES.some(([, re]) => re.test(n));
 export const isFood = n => n.length >= 3 && n.length <= 45 && !NOT_FOOD.test(n) &&
   (KIND_RULES.some(([, re]) => re.test(n)) || TASTE_RULES.some(([, re]) => re.test(n)));      // 食べ物らしい語が1つも無いものは拾わない
 // 商品名の飾りを落としてそろえる: 【期間限定】、（HOT/ICED）、（8個入り）、「並・大・得」など
-export const cleanName = n => n.replace(/^【[^】]*】/, '').replace(/^[－\-]\s*(.+?監修)\s*[－\-]\s*/, '$1 ')
+const noMark = t => t.replace(/[(（]\s*(R|TM)\s*[)）]/g, '');       // 登録商標などの記号
+export const cleanName = n => noMark(n).replace(/^【[^】]*】/, '').replace(/^[－\-]\s*(.+?監修)\s*[－\-]\s*/, '$1 ')
   .replace(/（(HOT|ICED?|ホット|アイス)[^）]*）|\((HOT|ICED?)[^)]*\)/gi, '').replace(/[（(][^）)]*(個|本|枚|杯|貫|切|サイズ|入り?|ピース)[^）)]*[）)]$/, '')
   .replace(/\s*\d+(個|本|枚|ピース)(入り?)?$/, '').replace(/\s+(並|大|得|特盛|レギュラー|ラージ)$/, '').replace(/^『|』$/g, '').replace(/[\s\u3000]+/g, ' ').trim();
 // 見出しで分かる「新商品の発売」ではない記事
@@ -312,12 +313,12 @@ export async function collect({ today = jstToday(), cache, log = console.log }) 
   for (const p of NEWS_LISTS) for (const x of cache.lists[p.shop] || []) {
     const h = readHeadline(x); if (!h) continue;
     for (const name of h.items) { const it = { name, ...classify(name), from: h.from, to: h.end.to || null, ...(h.end.hide ? { hide: h.end.hide } : {}), toNote: h.end.toNote || '', src: x.src }; if (alive(it)) put(p.shop, 'limited', it); }
-    if (!h.items.length && today <= (h.end.to || addDays(x.date, 60))) put(p.shop, 'news', { title: x.title.slice(0, 60), from: x.date, to: h.end.to || null, src: x.src });
+    if (!h.items.length && today <= (h.end.to || addDays(x.date, 60))) put(p.shop, 'news', { title: noMark(x.title).slice(0, 60), from: x.date, to: h.end.to || null, src: x.src });
   }
   for (const [u, x] of Object.entries(cache.mall)) {
     const shop = x && x.shop && mallShop(x.shop, shops);
     if (!shop || !x.title || !x.from || (x.to || addDays(x.from, 30)) < today || addDays(x.from, 100) < today || /求人|募集|アルバイト|スタッフ/.test(x.title + x.category)) continue;
-    put(shop, 'news', { title: x.title.slice(0, 60), from: x.from, to: x.to, src: u });
+    put(shop, 'news', { title: noMark(x.title).slice(0, 60), from: x.from, to: x.to, src: u });
   }
   for (const o of Object.values(out)) { o.limited.sort((a, b) => a.from < b.from ? 1 : a.from > b.from ? -1 : a.name < b.name ? -1 : 1); o.news.sort((a, b) => a.from < b.from ? 1 : -1); o.news = o.news.slice(0, 3); }
   const ordered = {}; for (const s of shops) if (out[s] && (out[s].limited.length || out[s].news.length)) ordered[s] = out[s];

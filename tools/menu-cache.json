@@ -12,7 +12,6 @@
   "https://miyazaki.aeonmall.jp/news/shopnews/374d3c0f-8047-4c77-82d9-4df81061c3d9": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/3b61596e-e313-4d21-9705-d2d6a44056a2": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/1351c3fb-c4de-40a9-8fbc-19362d4b5d80": null,
-  "https://miyazaki.aeonmall.jp/news/shopnews/85ec017f-e764-499c-ad41-56ca3509ef39": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/baffc4f6-7c44-43bb-b14c-bcf8c98141e7": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/610297e0-6ddc-4bd5-9030-3378c88fa049": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/c1f2a0a5-acaf-4f35-a77d-e0599bcce6f9": null,
@@ -157,7 +156,9 @@
   "https://miyazaki.aeonmall.jp/news/shopnews/7ee7f413-c8ba-4202-a459-2c9dc3dce625": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/713bd8ad-61a6-4e41-8a32-1b3fc8daa80d": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/aa987a5f-3b0f-4b5b-83bf-90231c2ae0cd": null,
-  "https://miyazaki.aeonmall.jp/news/shopnews/14841b38-308b-46ab-aa99-7d606dbcfb7f": null
+  "https://miyazaki.aeonmall.jp/news/shopnews/14841b38-308b-46ab-aa99-7d606dbcfb7f": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/0b653f11-485b-43a7-9bbc-c82b2832f51a": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/ea457622-5c03-4070-8c5a-c6ca2c5c5f56": null
  },
  "pages": {
   "魁力屋": {
@@ -213,6 +214,12 @@
    }
   },
   "ゴディバ": {
+   "フォンダンショコラショコリキサ": {
+    "name": "フォンダンショコラ ショコリキサー",
+    "from": "2027-01-08",
+    "seen": "2026-12-24",
+    "end": ""
+   },
    "ドバイチョコレトショコリキサ": {
     "name": "ドバイチョコレート ショコリキサー",
     "from": "2025-12-11",

@@ -7,7 +7,7 @@
     <meta name="description" content="イオンモール宮崎 開運グルメガイド｜六曜・月相・九星気学・風水であなたに最適な店を占う">
     <meta property="og:title" content="Lucky Food Navigator">
     <meta property="og:description" content="イオンモール宮崎 開運グルメガイド。今日の運勢から、行く店と食べるメニューまで">
-    <meta property="og:image" content="https://kohei-omura.github.io/lucky-food-navigator/icon-512.png">
+    <meta property="og:image" content="https://kohei-omura.github.io/lucky-food-navigator/icon-512.png?v=2">
     <!-- フォントは使う文字だけに絞って自前で持つ（旧: Google Fonts の設定だけで通信177KB・定義744個あり、読み終わるまで画面が真っ白だった） -->
     <link rel="preload" href="fonts/rounded-800.woff2" as="font" type="font/woff2" crossorigin>
     <!-- PWA -->
@@ -18,9 +18,9 @@
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <meta name="apple-mobile-web-app-title" content="Lucky Food">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
-    <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2">
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=2">
     <style>
         @font-face { font-family: 'M PLUS Rounded 1c'; src: url(fonts/rounded-400.woff2) format('woff2'); font-weight: 100 500; font-display: swap; }
         @font-face { font-family: 'M PLUS Rounded 1c'; src: url(fonts/rounded-800.woff2) format('woff2'); font-weight: 600 900; font-display: swap; }
@@ -215,6 +215,19 @@
         .log-backup input { position: absolute; width: 1px; height: 1px; opacity: 0; }
         .hours-note { margin-top: 12px; padding: 12px 16px; border-radius: var(--radius-sm); background: var(--closing-bg); color: var(--closing-fg); font-size: 0.8rem; line-height: 1.7; }
         .hours-note a { color: inherit; font-weight: 700; }
+        .movecard { margin-bottom: 20px; padding: 16px 18px; border-radius: var(--radius-sm); background: var(--surface); box-shadow: var(--shadow-lg); }
+        .move-title { font-size: 0.98rem; font-weight: 700; color: var(--text); }
+        .move-text, .log-move p, .log-move li { font-size: 0.8rem; line-height: 1.7; color: var(--muted-strong); }
+        .move-text { margin: 4px 0 12px; }
+        .log-move { margin-top: 16px; padding-top: 6px; border-top: 1px solid var(--line); }
+        .log-move summary { min-height: 44px; display: flex; align-items: center; font-size: 0.88rem; font-weight: 700; color: var(--muted-strong); cursor: pointer; }
+        .log-move ol { margin: 8px 0; padding-left: 1.5em; }
+        .move-btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+        .move-btns button { flex: 1 1 auto; min-height: 46px; padding: 0 14px; border: 0; border-radius: 12px; background: var(--btn-muted-bg); color: var(--btn-muted-fg); font: inherit; font-size: 0.86rem; font-weight: 700; cursor: pointer; }
+        .move-btns .main { background: #D2404B; color: #fff; }
+        .move-btns button:active { transform: scale(0.97); }
+        .move-ta { width: 100%; margin-top: 10px; padding: 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-2); color: var(--text); font-size: 16px; }
+        .toast { position: fixed; left: 50%; bottom: max(24px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 60; width: max-content; max-width: min(90vw, 420px); padding: 12px 18px; border-radius: 14px; background: #2C3E50; color: #fff; font-size: 0.85rem; font-weight: 700; line-height: 1.6; box-shadow: var(--shadow-lg); }
         .update-bar { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 50; padding: 12px 18px; border: 0; border-radius: 999px; background: #2C3E50; color: #fff; font: inherit; font-size: 0.85rem; font-weight: 700; white-space: nowrap; box-shadow: var(--shadow-lg); cursor: pointer; }
         .log-empty { text-align: center; padding: 28px 0; font-size: 0.88rem; line-height: 1.9; color: var(--muted); }
         .log-list { list-style: none; margin-top: 8px; }
@@ -736,11 +749,14 @@
 
 <div class="container">
     <header>
-        <img class="logo" src="logo.webp" width="96" height="96" alt="" fetchpriority="high">
+        <img class="logo" src="logo.webp?v=2" width="96" height="96" alt="" fetchpriority="high">
         <h1>Lucky Food Navigator</h1>
         <p class="subtitle">イオンモール宮崎専用 開運グルメガイド</p>
     </header>
     
+    <!-- 入れ直した直後の空のアプリでだけ、引き継ぎの案内が出る -->
+    <div id="movebar"></div>
+
     <div class="time-display">
         <div class="time-label">📅 今の日時</div>
         <div class="time-value" id="current-time">取得中...</div>
@@ -766,6 +782,7 @@
     </footer>
 </div>
 
+<script src="move.js"></script>
 <script src="menus.js"></script>
 <script src="menus-auto.js"></script>
 <script>
@@ -2347,13 +2364,43 @@ function lfnLogRestore(input) {
     input.value = '';
 }
 
+// ── 引き継ぎ（ホーム画面アプリの入れ直し用。部品は move.js）──
+//  iPhone のホーム画面アプリは保存場所がアプリごとに別なので、アイコンを変えるために入れ直すと記録が空になる。
+//  端末内のクリップボードだけで、記録・占いの履歴・設定（lfn_ で始まる保存データ）を新しいアプリへ運ぶ。
+function lfnMoveHtml() {
+    return `<details class="log-move"><summary>📲 アプリの入れ直し（引き継ぎ）</summary>
+        <p>アイコンを新しくするためにホーム画面へ追加し直しても、食べた記録・占いの履歴・設定をそのまま運べます。</p>
+        <ol><li>ここで「コピー」を押す</li><li>Safari で開いて「ホーム画面に追加」</li><li>新しいアプリで「貼り付けて引き継ぐ」</li><li>記録が戻ったのを確かめてから、古いアプリを削除</li></ol>
+        <p>コードはこの端末のクリップボードだけを通ります。LINE などには貼らないでください。</p>
+        <div class="move-btns"><button type="button" class="main" onclick="Move.copy()">📦 引き継ぎコードをコピー</button><button type="button" onclick="Move.paste('movePaste')">📥 貼り付けて引き継ぐ</button></div>
+        <textarea id="movePaste" class="move-ta" rows="3" aria-label="引き継ぎコード" placeholder="自動で読めない時は、ここに長押しで貼り付け" style="display:none"></textarea></details>`;
+}
+// 記録は上書きせず合わせる。同じ記録(id)は、今のアプリにある方を残す
+function lfnLogMerge(cur, inc) {
+    const read = s => { try { const a = JSON.parse(s || '[]'); return Array.isArray(a) ? a.filter(x => x && x.id) : []; } catch (e) { return []; } };
+    const a = read(cur), have = new Set(a.map(x => x.id));
+    return JSON.stringify(a.concat(read(inc).filter(x => !have.has(x.id))));
+}
+let _toastTimer = null;
+function lfnToast(msg) {
+    const old = document.querySelector('.toast'); if (old) old.remove();
+    const t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = msg;
+    (document.querySelector('dialog[open]') || document.body).appendChild(t);      // 開いたダイアログの裏に隠れないように
+    clearTimeout(_toastTimer); _toastTimer = setTimeout(() => t.remove(), 6000);
+}
+if (window.createMove) {
+    window.Move = createMove({ appName: 'アプリ', codePrefix: 'LUCKYFOOD-MOVE1:', keyPrefixes: ['lfn_'], merge: { lfn_log: lfnLogMerge }, notify: lfnToast,
+        isFresh: () => !lfnLogAll().length && !localStorage.getItem('lfn_shown') && !localStorage.getItem('lfn_hist') });
+    document.addEventListener('DOMContentLoaded', () => Move.renderBar('movebar'));
+}
+
 let _logEdit = null;     // 編集中の記録（新規なら id なし）
 function lfnLogOpen() {
     document.getElementById('logTitle').textContent = '📖 食べた記録';
     document.getElementById('logBody').innerHTML =
         '<button type="button" class="log-primary" onclick="lfnLogForm({})">＋ 記録する</button><p id="logMsg" class="log-msg" role="status"></p>' + lfnLogListHtml() +
         '<div class="log-backup"><p>記録はこの端末の中だけにあります。機種変更やアプリの入れ直しの前に、書き出しておくと安心です。</p>' +
-        (lfnLogAll().length ? '<button type="button" onclick="lfnLogBackup()">⬆ 書き出す</button>' : '') + '<label>⬇ 読み込む<input type="file" accept=".json,application/json" onchange="lfnLogRestore(this)"></label></div>';
+        (lfnLogAll().length ? '<button type="button" onclick="lfnLogBackup()">⬆ 書き出す</button>' : '') + '<label>⬇ 読み込む<input type="file" accept=".json,application/json" onchange="lfnLogRestore(this)"></label></div>' + lfnMoveHtml();
     const d = document.getElementById('logDialog');
     if (!d.open) d.showModal();
     d.scrollTop = 0;

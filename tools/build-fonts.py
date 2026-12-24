@@ -17,7 +17,7 @@ FILES = [('mplusrounded1c/MPLUSRounded1c-Regular.ttf', 'rounded-400.woff2', None
 
 def needed():
     text = EXTRA + ''.join(chr(c) for a, b in RANGES for c in range(a, b + 1))
-    for f in ('index.html', 'menus.js', 'menus-auto.js'):
+    for f in ('index.html', 'move.js', 'menus.js', 'menus-auto.js'):
         text += open(os.path.join(ROOT, f), encoding='utf8').read()
     return {c for c in text if 0x20 <= ord(c) < 0x1F000}
 

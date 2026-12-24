@@ -24,6 +24,7 @@ window.LFN_MENU_AUTO = {
     },
     "ゴディバ": {
       limited: [
+        {"name":"フォンダンショコラ ショコリキサー","kind":"drink","taste":["sweet"],"from":"2027-01-08","to":null,"hide":"2026-12-27","toNote":"公式ページに掲載中","src":"https://www.godiva.co.jp/drink/"},
         {"name":"クレームブリュレ ショコリキサー","kind":"drink","taste":[],"from":"2026-12-24","to":null,"hide":"2026-12-27","toNote":"公式ページに掲載中","src":"https://www.godiva.co.jp/drink/"},
         {"name":"ホットショコリキサー スパイスチャイ","kind":"drink","taste":["spicy","warm"],"from":"2026-12-24","to":null,"hide":"2026-12-27","toNote":"公式ページに掲載中","src":"https://www.godiva.co.jp/drink/"},
         {"name":"鶴乃子 ショコラ","kind":"sweet","taste":["sweet"],"from":"2026-12-09","to":null,"hide":"2027-01-13","toNote":"なくなり次第終了","src":"https://gourmet.watch.impress.co.jp/docs/news/2161679.html"},

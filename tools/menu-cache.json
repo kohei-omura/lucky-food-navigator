@@ -3,12 +3,10 @@
  "mall": {
   "https://miyazaki.aeonmall.jp/news/shopnews/7877d3ad-705a-47df-908f-bb9b0a6817f8": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/5ee48731-4ea1-4ad3-b5a8-5837e02c2594": null,
-  "https://miyazaki.aeonmall.jp/news/shopnews/d4d45416-1358-4215-888c-17465bc98796": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/0aa2a3e4-8530-4181-8a10-05532eb79fe4": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/731f7011-d1ee-41ac-90fc-86e6d1dbe0f5": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/385d5dae-fab4-4725-a088-6d365cad94fb": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/f9576120-c522-4462-a2c1-d29ac71d8c50": null,
-  "https://miyazaki.aeonmall.jp/news/shopnews/d17ad8e2-5b7c-4998-bed7-6e1162bf64d1": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/374d3c0f-8047-4c77-82d9-4df81061c3d9": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/3b61596e-e313-4d21-9705-d2d6a44056a2": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/1351c3fb-c4de-40a9-8fbc-19362d4b5d80": null,
@@ -20,11 +18,9 @@
   "https://miyazaki.aeonmall.jp/news/shopnews/1db142f2-e4c0-45a2-b6ca-9bfaf0e42d28": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/15c7280d-ff8f-4f25-aa7c-1e92df208c69": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/b6bec296-3ad3-46ad-ab35-ac551f0c7417": null,
-  "https://miyazaki.aeonmall.jp/news/shopnews/fad0d5f4-49da-4942-a349-a4eee8486aa4": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/04ab212a-63e3-463c-80c9-663ad689f588": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/9aba851a-af08-4559-ab53-7841e7d51fc4": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/3fdeece5-f837-49b0-a437-1527405d1884": null,
-  "https://miyazaki.aeonmall.jp/news/shopnews/71031990-0ae7-4ecd-aa38-45d380771fa6": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/19955eaa-c340-4c78-92e9-7ed94dbd2bb5": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/ae597bd9-83a1-49dd-87aa-ea3b58c814ee": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/6be57be5-f9c2-4503-8b0c-1796a655c441": null,
@@ -158,26 +154,36 @@
   "https://miyazaki.aeonmall.jp/news/shopnews/aa987a5f-3b0f-4b5b-83bf-90231c2ae0cd": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/14841b38-308b-46ab-aa99-7d606dbcfb7f": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/0b653f11-485b-43a7-9bbc-c82b2832f51a": null,
-  "https://miyazaki.aeonmall.jp/news/shopnews/ea457622-5c03-4070-8c5a-c6ca2c5c5f56": null
+  "https://miyazaki.aeonmall.jp/news/shopnews/ea457622-5c03-4070-8c5a-c6ca2c5c5f56": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/8b3c41d2-3478-40d8-be41-481c13951b8d": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/f2698fe1-8e85-4500-9d4e-96d933255836": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/afa0a411-e921-4702-8e9b-30ca0c4122da": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/2d28c768-eccb-45b2-94f8-f0ceeba8ebce": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/9d2481f9-3865-4f28-b119-b635c77b62ad": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/80078186-1c7d-4dfb-abcc-6586785570f3": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/43a9cf1f-c56d-4ae5-bd5a-bd92abf283e6": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/11526483-e5a0-46d5-9d5a-1a0c576dd7f8": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/d986ba57-209d-4bec-98d6-95b90ede1a5b": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/01c1a1ae-e2f0-4e2c-9f3a-dbbd7caaad63": null
  },
  "pages": {
   "魁力屋": {
    "京都漆黒醤油ラメン": {
     "name": "京都漆黒醤油ラーメン",
     "from": "2026-12-24",
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "end": ""
    },
    "背脂生姜味噌らぁめん": {
     "name": "背脂生姜味噌らぁめん",
     "from": "2026-12-24",
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "end": ""
    },
    "北海道濃厚味噌らぁめん": {
     "name": "北海道濃厚味噌らぁめん",
     "from": "2026-12-24",
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "end": ""
    }
   },
@@ -185,31 +191,31 @@
    "広島県産牡蠣とカブの出汁豆乳仕立て": {
     "name": "広島県産牡蠣とカブの出汁豆乳仕立て",
     "from": "2026-12-24",
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "end": "2027年2月28日まで"
    },
    "広島県産牡蠣とカブのバタしょう油": {
     "name": "広島県産牡蠣とカブのバターしょう油",
     "from": "2026-12-24",
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "end": "2027年2月28日まで"
    },
    "天恵美豚とカブのみぞれスプパスタ": {
     "name": "天恵美豚とカブのみぞれスープパスタ",
     "from": "2026-12-24",
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "end": "2027年2月28日まで"
    },
    "天恵美豚とカブ長ネギのおろしポン酢": {
     "name": "天恵美豚とカブ・長ネギのおろしポン酢",
     "from": "2026-12-24",
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "end": "2027年2月28日まで"
    },
    "うにのビスマルクピッツァ": {
     "name": "うにのビスマルクピッツァ",
     "from": "2026-12-24",
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "end": "2027年2月28日まで"
    }
   },
@@ -217,55 +223,55 @@
    "フォンダンショコラショコリキサ": {
     "name": "フォンダンショコラ ショコリキサー",
     "from": "2027-01-08",
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "end": ""
    },
    "ドバイチョコレトショコリキサ": {
     "name": "ドバイチョコレート ショコリキサー",
     "from": "2025-12-11",
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "end": ""
    },
    "ティラミスショコリキサ": {
     "name": "ティラミス ショコリキサー",
     "from": "2026-11-27",
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "end": ""
    },
    "ロイヤルミルクティホットショコリキサ": {
     "name": "ロイヤルミルクティー ホットショコリキサー",
     "from": "2026-11-27",
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "end": ""
    },
    "ミルクチョコレトマカダミアヘゼルナッツショコリキサ": {
     "name": "ミルクチョコレート マカダミア＆ヘーゼルナッツ ショコリキサー",
     "from": "2026-11-13",
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "end": ""
    },
    "ブルベリ抹茶ショコリキサ": {
     "name": "ブルーベリー 抹茶 ショコリキサー",
     "from": "2026-11-01",
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "end": ""
    },
    "クレムブリュレショコリキサ": {
     "name": "クレームブリュレ ショコリキサー",
     "from": "2026-12-24",
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "end": ""
    },
    "ホットショコリキサスパイスチャイ": {
     "name": "ホットショコリキサー スパイスチャイ",
     "from": "2026-12-24",
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "end": ""
    },
    "ホットショコリキサ宇治抹茶": {
     "name": "ホットショコリキサー 宇治抹茶",
     "from": "2026-10-02",
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "end": ""
    }
   }
@@ -1011,6 +1017,31 @@
      "toNote": "なくなり次第終了"
     }
    }
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2167819.html": {
+   "title": "マクドナルド×鬼滅の刃、リワードでフィギュアや“柱”9人のピンズセットが当たる！",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2167677.html": {
+   "title": "マクドナルド×鬼滅の刃、炭治郎などをイメージしたバーガーなど発売！リワードで新たにフィギュア/ピンズセットが登場",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2167713.html": {
+   "title": "タリーズ、グレープフルーツのような果実感のケニア産コーヒー豆「ケニア バラカ」発売！　デカフェも用意",
+   "art": null
+  },
+  "https://gourmet.watch.impress.co.jp/docs/news/2167562.html": {
+   "title": "ゴディバ、チョコレートづくしで濃厚な「フォンダンショコラ ショコリキサー」を発売",
+   "art": {
+    "from": "2027-01-08",
+    "items": [
+     "フォンダンショコラ ショコリキサー"
+    ],
+    "end": {
+     "hide": "2027-02-12",
+     "toNote": "なくなり次第終了"
+    }
+   }
   }
  },
  "lists": {
@@ -1204,11 +1235,6 @@
     "date": "2026-08-28",
     "title": "ゴンチャでこれからも、いいお茶しよう。グローバル誕生20周年記念キャンペーンを8月31日(月)よりスタート！",
     "src": "https://prtimes.jp/main/html/rd/p/000000427.000048503.html"
-   },
-   {
-    "date": "2026-08-26",
-    "title": "ゴンチャから、巨峰果汁たっぷりのジューシーな秋、はじまる「JUICY巨峰」9月3日(木)より期間限定で登場",
-    "src": "https://prtimes.jp/main/html/rd/p/000000428.000048503.html"
    }
   ],
   "シアトルズベストコーヒー": [

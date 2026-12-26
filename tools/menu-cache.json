@@ -15,7 +15,6 @@
   "https://miyazaki.aeonmall.jp/news/shopnews/ffb2d4c7-f559-403f-b743-f15bd98fb1da": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/5cd01d93-e5d4-4eca-b3fa-23c7705a7568": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/1db142f2-e4c0-45a2-b6ca-9bfaf0e42d28": null,
-  "https://miyazaki.aeonmall.jp/news/shopnews/15c7280d-ff8f-4f25-aa7c-1e92df208c69": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/b6bec296-3ad3-46ad-ab35-ac551f0c7417": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/9aba851a-af08-4559-ab53-7841e7d51fc4": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/3fdeece5-f837-49b0-a437-1527405d1884": null,
@@ -136,16 +135,13 @@
   "https://miyazaki.aeonmall.jp/news/shopnews/aa987a5f-3b0f-4b5b-83bf-90231c2ae0cd": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/14841b38-308b-46ab-aa99-7d606dbcfb7f": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/0b653f11-485b-43a7-9bbc-c82b2832f51a": null,
-  "https://miyazaki.aeonmall.jp/news/shopnews/ea457622-5c03-4070-8c5a-c6ca2c5c5f56": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/8b3c41d2-3478-40d8-be41-481c13951b8d": null,
-  "https://miyazaki.aeonmall.jp/news/shopnews/f2698fe1-8e85-4500-9d4e-96d933255836": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/afa0a411-e921-4702-8e9b-30ca0c4122da": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/2d28c768-eccb-45b2-94f8-f0ceeba8ebce": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/9d2481f9-3865-4f28-b119-b635c77b62ad": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/43a9cf1f-c56d-4ae5-bd5a-bd92abf283e6": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/11526483-e5a0-46d5-9d5a-1a0c576dd7f8": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/01c1a1ae-e2f0-4e2c-9f3a-dbbd7caaad63": null,
-  "https://miyazaki.aeonmall.jp/news/shopnews/28548844-b8f9-473a-b06c-2f8ffda50566": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/3f965c91-4445-49f2-a288-179c91c067dd": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/635d2232-2f7f-450f-972d-3241b16253e6": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/86027b4a-b9ff-4f6c-814d-7f4952099f83": null,
@@ -155,6 +151,17 @@
    "from": "2026-12-31",
    "to": "2026-12-31",
    "shop": "丸亀製麺"
+  },
+  "https://miyazaki.aeonmall.jp/news/shopnews/95c204f1-2fa0-4408-b783-83bad332f63f": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/6f623a63-de6e-4f89-a634-3ff539b3489d": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/c1655133-4a78-44d6-9881-81ddf7b729ff": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/cbf63098-3e15-41f8-b0b3-506b72812ca5": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/1e79a9f0-f83f-46a9-9e0c-f5ca0da00e74": {
+   "title": "ビビン亭の福袋！",
+   "category": "お知らせ",
+   "from": "2027-01-01",
+   "to": "2027-01-07",
+   "shop": "ビビン亭"
   }
  },
  "pages": {
@@ -162,19 +169,19 @@
    "京都漆黒醤油ラメン": {
     "name": "京都漆黒醤油ラーメン",
     "from": "2026-12-24",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "end": ""
    },
    "背脂生姜味噌らぁめん": {
     "name": "背脂生姜味噌らぁめん",
     "from": "2026-12-24",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "end": ""
    },
    "北海道濃厚味噌らぁめん": {
     "name": "北海道濃厚味噌らぁめん",
     "from": "2026-12-24",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "end": ""
    }
   },
@@ -182,31 +189,31 @@
    "広島県産牡蠣とカブの出汁豆乳仕立て": {
     "name": "広島県産牡蠣とカブの出汁豆乳仕立て",
     "from": "2026-12-24",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "end": "2027年2月28日まで"
    },
    "広島県産牡蠣とカブのバタしょう油": {
     "name": "広島県産牡蠣とカブのバターしょう油",
     "from": "2026-12-24",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "end": "2027年2月28日まで"
    },
    "天恵美豚とカブのみぞれスプパスタ": {
     "name": "天恵美豚とカブのみぞれスープパスタ",
     "from": "2026-12-24",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "end": "2027年2月28日まで"
    },
    "天恵美豚とカブ長ネギのおろしポン酢": {
     "name": "天恵美豚とカブ・長ネギのおろしポン酢",
     "from": "2026-12-24",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "end": "2027年2月28日まで"
    },
    "うにのビスマルクピッツァ": {
     "name": "うにのビスマルクピッツァ",
     "from": "2026-12-24",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "end": "2027年2月28日まで"
    }
   },
@@ -214,54 +221,54 @@
    "フォンダンショコラショコリキサ": {
     "name": "フォンダンショコラ ショコリキサー",
     "from": "2027-01-08",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "end": ""
    },
    "ドバイチョコレトショコリキサ": {
     "name": "ドバイチョコレート ショコリキサー",
     "from": "2025-12-11",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "end": ""
    },
    "ティラミスショコリキサ": {
     "name": "ティラミス ショコリキサー",
     "from": "2026-11-27",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "end": ""
    },
    "ロイヤルミルクティホットショコリキサ": {
     "name": "ロイヤルミルクティー ホットショコリキサー",
     "from": "2026-11-27",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "end": ""
    },
    "ミルクチョコレトマカダミアヘゼルナッツショコリキサ": {
     "name": "ミルクチョコレート マカダミア＆ヘーゼルナッツ ショコリキサー",
     "from": "2026-11-13",
-    "seen": "2026-12-26",
-    "end": ""
-   },
-   "ブルベリ抹茶ショコリキサ": {
-    "name": "ブルーベリー 抹茶 ショコリキサー",
-    "from": "2026-11-01",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "end": ""
    },
    "クレムブリュレショコリキサ": {
     "name": "クレームブリュレ ショコリキサー",
     "from": "2026-12-24",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "end": ""
    },
    "ホットショコリキサスパイスチャイ": {
     "name": "ホットショコリキサー スパイスチャイ",
     "from": "2026-12-24",
-    "seen": "2026-12-26",
+    "seen": "2026-12-27",
     "end": ""
    },
    "ホットショコリキサ宇治抹茶": {
     "name": "ホットショコリキサー 宇治抹茶",
     "from": "2026-10-02",
+    "seen": "2026-12-27",
+    "end": ""
+   },
+   "ブルベリ抹茶ショコリキサ": {
+    "name": "ブルーベリー 抹茶 ショコリキサー",
+    "from": "2026-11-01",
     "seen": "2026-12-26",
     "end": ""
    }
@@ -1237,14 +1244,14 @@
     "date": "2026-09-08",
     "title": "蜜入りりんごのような甘い香りを楽しむ秋限定の新作ティーTEACRAFT第四弾「蜜りんごジャスミン」9月10日(木)より期間限定で販売",
     "src": "https://prtimes.jp/main/html/rd/p/000000429.000048503.html"
-   },
-   {
-    "date": "2026-08-28",
-    "title": "ゴンチャでこれからも、いいお茶しよう。グローバル誕生20周年記念キャンペーンを8月31日(月)よりスタート！",
-    "src": "https://prtimes.jp/main/html/rd/p/000000427.000048503.html"
    }
   ],
   "シアトルズベストコーヒー": [
+   {
+    "date": "2026-12-26",
+    "title": "この冬を華やかに彩る『ラズベリードリンク』が12月26日(土)より期間限定で登場！",
+    "src": "https://www.jrff.co.jp/seabest/news/2026-12-26/"
+   },
    {
     "date": "2026-12-01",
     "title": "2027年福袋 店頭予約にて12/1(火)より受付開始！",

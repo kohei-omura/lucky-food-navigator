@@ -155,26 +155,39 @@
    "shop": "ビビン亭"
   },
   "https://miyazaki.aeonmall.jp/news/shopnews/9bb9bccf-b531-4daa-81dc-3052dbc19df2": null,
-  "https://miyazaki.aeonmall.jp/news/shopnews/4eed89d0-6486-4467-b27d-e3b3b43781d8": null
+  "https://miyazaki.aeonmall.jp/news/shopnews/4eed89d0-6486-4467-b27d-e3b3b43781d8": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/f0c5aa47-827a-4a95-beba-25c9c47213cf": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/0dcdb228-9566-4e1c-a990-f0d6ee818319": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/f0960033-afde-4a7a-9d8e-ad1f657c9475": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/889c21b8-8f2a-43e3-807b-4ebd805547f8": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/a0ff1a9c-18cb-4c13-9e02-d4f145ce3ea5": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/06f04202-5c4f-4d4f-b51f-6f8ce7c76574": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/1571331d-2f2c-4a4d-9009-56c2d448100d": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/4828b3c8-9253-4d8d-8105-bd6550f6d789": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/1f83241e-b5a7-4a5c-bbb9-c92da911f9e0": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/d87e1dbb-91f9-4839-b19f-9307fcc79dd4": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/ab7604fd-e05d-472a-b316-a712b72e610a": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/80d92465-45ec-4d44-9e92-c707c3d1b209": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/96db9b3e-758b-436a-ba08-02d6859c2722": null
  },
  "pages": {
   "魁力屋": {
    "京都漆黒醤油ラメン": {
     "name": "京都漆黒醤油ラーメン",
     "from": "2026-12-24",
-    "seen": "2026-12-28",
+    "seen": "2026-12-29",
     "end": ""
    },
    "背脂生姜味噌らぁめん": {
     "name": "背脂生姜味噌らぁめん",
     "from": "2026-12-24",
-    "seen": "2026-12-28",
+    "seen": "2026-12-29",
     "end": ""
    },
    "北海道濃厚味噌らぁめん": {
     "name": "北海道濃厚味噌らぁめん",
     "from": "2026-12-24",
-    "seen": "2026-12-28",
+    "seen": "2026-12-29",
     "end": ""
    }
   },
@@ -182,31 +195,31 @@
    "広島県産牡蠣とカブの出汁豆乳仕立て": {
     "name": "広島県産牡蠣とカブの出汁豆乳仕立て",
     "from": "2026-12-24",
-    "seen": "2026-12-28",
+    "seen": "2026-12-29",
     "end": "2027年2月28日まで"
    },
    "広島県産牡蠣とカブのバタしょう油": {
     "name": "広島県産牡蠣とカブのバターしょう油",
     "from": "2026-12-24",
-    "seen": "2026-12-28",
+    "seen": "2026-12-29",
     "end": "2027年2月28日まで"
    },
    "天恵美豚とカブのみぞれスプパスタ": {
     "name": "天恵美豚とカブのみぞれスープパスタ",
     "from": "2026-12-24",
-    "seen": "2026-12-28",
+    "seen": "2026-12-29",
     "end": "2027年2月28日まで"
    },
    "天恵美豚とカブ長ネギのおろしポン酢": {
     "name": "天恵美豚とカブ・長ネギのおろしポン酢",
     "from": "2026-12-24",
-    "seen": "2026-12-28",
+    "seen": "2026-12-29",
     "end": "2027年2月28日まで"
    },
    "うにのビスマルクピッツァ": {
     "name": "うにのビスマルクピッツァ",
     "from": "2026-12-24",
-    "seen": "2026-12-28",
+    "seen": "2026-12-29",
     "end": "2027年2月28日まで"
    }
   },
@@ -214,49 +227,49 @@
    "フォンダンショコラショコリキサ": {
     "name": "フォンダンショコラ ショコリキサー",
     "from": "2027-01-08",
-    "seen": "2026-12-28",
+    "seen": "2026-12-29",
     "end": ""
    },
    "ドバイチョコレトショコリキサ": {
     "name": "ドバイチョコレート ショコリキサー",
     "from": "2025-12-11",
-    "seen": "2026-12-28",
+    "seen": "2026-12-29",
     "end": ""
    },
    "ティラミスショコリキサ": {
     "name": "ティラミス ショコリキサー",
     "from": "2026-11-27",
-    "seen": "2026-12-28",
+    "seen": "2026-12-29",
     "end": ""
    },
    "ロイヤルミルクティホットショコリキサ": {
     "name": "ロイヤルミルクティー ホットショコリキサー",
     "from": "2026-11-27",
-    "seen": "2026-12-28",
+    "seen": "2026-12-29",
     "end": ""
    },
    "ミルクチョコレトマカダミアヘゼルナッツショコリキサ": {
     "name": "ミルクチョコレート マカダミア＆ヘーゼルナッツ ショコリキサー",
     "from": "2026-11-13",
-    "seen": "2026-12-28",
+    "seen": "2026-12-29",
     "end": ""
    },
    "クレムブリュレショコリキサ": {
     "name": "クレームブリュレ ショコリキサー",
     "from": "2026-12-24",
-    "seen": "2026-12-28",
+    "seen": "2026-12-29",
     "end": ""
    },
    "ホットショコリキサスパイスチャイ": {
     "name": "ホットショコリキサー スパイスチャイ",
     "from": "2026-12-24",
-    "seen": "2026-12-28",
+    "seen": "2026-12-29",
     "end": ""
    },
    "ホットショコリキサ宇治抹茶": {
     "name": "ホットショコリキサー 宇治抹茶",
     "from": "2026-10-02",
-    "seen": "2026-12-28",
+    "seen": "2026-12-29",
     "end": ""
    },
    "ブルベリ抹茶ショコリキサ": {
@@ -1280,9 +1293,14 @@
   ],
   "いきなりステーキ": [
    {
+    "date": "2026-12-29",
+    "title": "いきなり！ステーキ オンラインショップ メンテナンスのお知らせ",
+    "src": "https://ikinaristeak.com/news/%e3%81%84%e3%81%8d%e3%81%aa%e3%82%8a%ef%bc%81%e3%82%b9%e3%83%86%e3%83%bc%e3%82%ad-%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e3%82%b7%e3%83%a7%e3%83%83%e3%83%97-%e3%83%a1%e3%83%b3%e3%83%86%e3%83%8a/"
+   },
+   {
     "date": "2026-12-28",
     "title": "年末年始に伴う平日限定ランチメニュー 販売休止のお知らせ",
-    "src": "https://ikinaristeak.com/news/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ab%e4%bc%b4%e3%81%86%e5%b9%b3%e6%97%a5%e9%99%90%e5%ae%9a%e3%83%a9%e3%83%b3%e3%83%81%e3%83%a1%e3%83%8b%e3%83%a5%e3%83%bc-%e8%b2%a9%e5%a3%b2%e4%bc%91%e6%ad%a2/"
+    "src": "https://ikinaristeak.com/news/2027lunch/"
    },
    {
     "date": "2026-12-21",
@@ -1323,11 +1341,6 @@
     "date": "2026-11-05",
     "title": "店舗オープン 佐賀県に『いきなり！ステーキ次世代型店舗』オープン！",
     "src": "https://ikinaristeak.com/news/%e4%bd%90%e8%b3%80%e7%9c%8c%e3%81%ab%e3%80%8e%e3%81%84%e3%81%8d%e3%81%aa%e3%82%8a%ef%bc%81%e3%82%b9%e3%83%86%e3%83%bc%e3%82%ad%e6%ac%a1%e4%b8%96%e4%bb%a3%e5%9e%8b%e5%ba%97%e8%88%97%e3%80%8f%e3%82%aa/"
-   },
-   {
-    "date": "2026-10-27",
-    "title": "10月29日「肉の日」は、お食事2回分の「肉マネークーポン」を進呈！",
-    "src": "https://ikinaristeak.com/news/261029/"
    }
   ],
   "五穀": [
@@ -1391,6 +1404,11 @@
   ],
   "Dipper Dan": [
    {
+    "date": "2026-12-28",
+    "title": "物流トラブルによる品切れ発生につきまして",
+    "src": "https://dipperdan.jp/13566/"
+   },
+   {
     "date": "2026-12-18",
     "title": "★2026年12月 NEW OPEN！★「イオンモール豊川」店",
     "src": "https://dipperdan.jp/13490/"
@@ -1414,14 +1432,14 @@
     "date": "2026-11-10",
     "title": "★2026年11月 NEW OPEN！★「イオンモール 伊達」店",
     "src": "https://dipperdan.jp/13438/"
-   },
-   {
-    "date": "2026-10-30",
-    "title": "『ブレイクマイケース』×ディッパーダンクレープ コラボキャンペーン開催決定！！",
-    "src": "https://dipperdan.jp/13422/"
    }
   ],
   "とんかつ 濱かつ": [
+   {
+    "date": "2026-12-28",
+    "title": "スマートフォン スタンプカード「Zeetle（ジートル）」の「対応機種」を更新しました",
+    "src": "https://www.hamakatsu.jp/zeetle/"
+   },
    {
     "date": "2026-12-25",
     "title": "月に一度のおいしい値！毎月29日は、濵かつの【肉の日】！",
@@ -1679,6 +1697,7 @@
   "https://miyazaki.aeonmall.jp/news/mallnews/0d4352e4-768f-40a0-a188-c9d62df21b08": null,
   "https://miyazaki.aeonmall.jp/news/mallnews/d0573d19-c89f-4bc4-b431-98d4c74bc0c8": null,
   "https://miyazaki.aeonmall.jp/news/mallnews/75ef2942-af44-492d-911f-34f0d0001a56": null,
-  "https://miyazaki.aeonmall.jp/news/mallnews/52fcc223-f0fa-4fe6-98e5-9d886ec975b0": null
+  "https://miyazaki.aeonmall.jp/news/mallnews/52fcc223-f0fa-4fe6-98e5-9d886ec975b0": null,
+  "https://miyazaki.aeonmall.jp/news/mallnews/6f543f87-aac1-4f67-bcd0-c3986aa56591": null
  }
 }

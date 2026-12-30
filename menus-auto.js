@@ -1,6 +1,6 @@
 // 自動生成（tools/fetch-menus.mjs が毎日更新）。手で直しても次の更新で上書きされる。手で足すときは menus.js へ
 window.LFN_MENU_AUTO = {
-  checked: "2026-12-29",
+  checked: "2026-12-30",
   // 営業時間が変わる日（モール公式のお知らせより）。mall=専門店街・フードコート / rest=レストラン街、0時からの分
   hours: {"2026-12-31":{"mall":[600,1200],"rest":[660,1200]},"2027-01-01":{"mall":[540,1260],"rest":[600,1320]}},
   hoursSrc: "https://miyazaki.aeonmall.jp/news/mallnews/523fa709-261f-40ad-98e9-df147b2b1723",
@@ -21,16 +21,15 @@ window.LFN_MENU_AUTO = {
     "ゴディバ": {
       limited: [
         {"name":"ゴディバ meets ピクミン G ショコラ アソートメント 6粒入 缶入り","kind":"sweet","taste":["sweet"],"from":"2027-01-08","to":"2027-02-15","toNote":"","src":"https://gourmet.watch.impress.co.jp/docs/news/2168005.html"},
-        {"name":"フォンダンショコラ ショコリキサー","kind":"drink","taste":["sweet"],"from":"2027-01-08","to":null,"hide":"2027-01-01","toNote":"公式ページに掲載中","src":"https://www.godiva.co.jp/drink/"},
-        {"name":"クレームブリュレ ショコリキサー","kind":"drink","taste":[],"from":"2026-12-24","to":null,"hide":"2027-01-01","toNote":"公式ページに掲載中","src":"https://www.godiva.co.jp/drink/"},
-        {"name":"ホットショコリキサー スパイスチャイ","kind":"drink","taste":["spicy","warm"],"from":"2026-12-24","to":null,"hide":"2027-01-01","toNote":"公式ページに掲載中","src":"https://www.godiva.co.jp/drink/"},
+        {"name":"フォンダンショコラ ショコリキサー","kind":"drink","taste":["sweet"],"from":"2027-01-08","to":null,"hide":"2027-01-02","toNote":"公式ページに掲載中","src":"https://www.godiva.co.jp/drink/"},
+        {"name":"クレームブリュレ ショコリキサー","kind":"drink","taste":[],"from":"2026-12-24","to":null,"hide":"2027-01-02","toNote":"公式ページに掲載中","src":"https://www.godiva.co.jp/drink/"},
+        {"name":"ホットショコリキサー スパイスチャイ","kind":"drink","taste":["spicy","warm"],"from":"2026-12-24","to":null,"hide":"2027-01-02","toNote":"公式ページに掲載中","src":"https://www.godiva.co.jp/drink/"},
         {"name":"鶴乃子 ショコラ","kind":"sweet","taste":["sweet"],"from":"2026-12-09","to":null,"hide":"2027-01-13","toNote":"なくなり次第終了","src":"https://gourmet.watch.impress.co.jp/docs/news/2161679.html"},
-        {"name":"ティラミス ショコリキサー","kind":"drink","taste":["sweet"],"from":"2026-11-27","to":null,"hide":"2027-01-01","toNote":"公式ページに掲載中","src":"https://www.godiva.co.jp/drink/"},
-        {"name":"ロイヤルミルクティー ホットショコリキサー","kind":"drink","taste":["sweet","warm"],"from":"2026-11-27","to":null,"hide":"2027-01-01","toNote":"公式ページに掲載中","src":"https://www.godiva.co.jp/drink/"},
-        {"name":"ミルクチョコレート マカダミア＆ヘーゼルナッツ ショコリキサー","kind":"drink","taste":["sweet"],"from":"2026-11-13","to":null,"hide":"2027-01-01","toNote":"公式ページに掲載中","src":"https://www.godiva.co.jp/drink/"},
-        {"name":"ブルーベリー 抹茶 ショコリキサー","kind":"drink","taste":["sweet"],"from":"2026-11-01","to":null,"hide":"2026-12-29","toNote":"公式ページに掲載中","src":"https://www.godiva.co.jp/drink/"},
-        {"name":"ホットショコリキサー 宇治抹茶","kind":"drink","taste":["sweet","warm"],"from":"2026-10-02","to":null,"hide":"2027-01-01","toNote":"公式ページに掲載中","src":"https://www.godiva.co.jp/drink/"},
-        {"name":"ドバイチョコレート ショコリキサー","kind":"drink","taste":["sweet"],"from":"2025-12-11","to":null,"hide":"2027-01-01","toNote":"公式ページに掲載中","src":"https://www.godiva.co.jp/drink/"}
+        {"name":"ティラミス ショコリキサー","kind":"drink","taste":["sweet"],"from":"2026-11-27","to":null,"hide":"2027-01-02","toNote":"公式ページに掲載中","src":"https://www.godiva.co.jp/drink/"},
+        {"name":"ロイヤルミルクティー ホットショコリキサー","kind":"drink","taste":["sweet","warm"],"from":"2026-11-27","to":null,"hide":"2027-01-02","toNote":"公式ページに掲載中","src":"https://www.godiva.co.jp/drink/"},
+        {"name":"ミルクチョコレート マカダミア＆ヘーゼルナッツ ショコリキサー","kind":"drink","taste":["sweet"],"from":"2026-11-13","to":null,"hide":"2027-01-02","toNote":"公式ページに掲載中","src":"https://www.godiva.co.jp/drink/"},
+        {"name":"ホットショコリキサー 宇治抹茶","kind":"drink","taste":["sweet","warm"],"from":"2026-10-02","to":null,"hide":"2027-01-02","toNote":"公式ページに掲載中","src":"https://www.godiva.co.jp/drink/"},
+        {"name":"ドバイチョコレート ショコリキサー","kind":"drink","taste":["sweet"],"from":"2025-12-11","to":null,"hide":"2027-01-02","toNote":"公式ページに掲載中","src":"https://www.godiva.co.jp/drink/"}
       ],
       news: []
     },
@@ -144,9 +143,9 @@ window.LFN_MENU_AUTO = {
     },
     "魁力屋": {
       limited: [
-        {"name":"京都漆黒醤油ラーメン","kind":"noodle","taste":["warm"],"from":"2026-12-24","to":null,"hide":"2027-01-01","toNote":"公式ページに掲載中","src":"https://www.kairikiya.co.jp/menu/menu_limited"},
-        {"name":"北海道濃厚味噌らぁめん","kind":"noodle","taste":["rich","warm"],"from":"2026-12-24","to":null,"hide":"2027-01-01","toNote":"公式ページに掲載中","src":"https://www.kairikiya.co.jp/menu/menu_limited"},
-        {"name":"背脂生姜味噌らぁめん","kind":"noodle","taste":["rich","warm"],"from":"2026-12-24","to":null,"hide":"2027-01-01","toNote":"公式ページに掲載中","src":"https://www.kairikiya.co.jp/menu/menu_limited"},
+        {"name":"京都漆黒醤油ラーメン","kind":"noodle","taste":["warm"],"from":"2026-12-24","to":null,"hide":"2027-01-02","toNote":"公式ページに掲載中","src":"https://www.kairikiya.co.jp/menu/menu_limited"},
+        {"name":"北海道濃厚味噌らぁめん","kind":"noodle","taste":["rich","warm"],"from":"2026-12-24","to":null,"hide":"2027-01-02","toNote":"公式ページに掲載中","src":"https://www.kairikiya.co.jp/menu/menu_limited"},
+        {"name":"背脂生姜味噌らぁめん","kind":"noodle","taste":["rich","warm"],"from":"2026-12-24","to":null,"hide":"2027-01-02","toNote":"公式ページに掲載中","src":"https://www.kairikiya.co.jp/menu/menu_limited"},
         {"name":"京都背脂醤油 油そば","kind":"noodle","taste":["rich"],"from":"2026-12-02","to":null,"hide":"2027-01-06","toNote":"終了日未公表","src":"https://gourmet.watch.impress.co.jp/docs/news/2161191.html"}
       ],
       news: []

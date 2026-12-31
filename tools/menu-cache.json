@@ -20,8 +20,6 @@
   "https://miyazaki.aeonmall.jp/news/shopnews/19955eaa-c340-4c78-92e9-7ed94dbd2bb5": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/ae597bd9-83a1-49dd-87aa-ea3b58c814ee": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/24cfc8d6-0df9-40fd-852c-9d69176d31d2": null,
-  "https://miyazaki.aeonmall.jp/news/shopnews/d1a088a9-99eb-4942-b511-db947416ac25": null,
-  "https://miyazaki.aeonmall.jp/news/shopnews/e1c46b10-040b-4ba3-9768-037c1bfddf41": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/86f38926-2889-4ccc-8512-020f63defbf4": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/33237945-58a7-42f0-8cfc-e97aa0a59e0b": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/28a37892-3fac-4950-8d63-c089791192ab": null,
@@ -50,7 +48,6 @@
   "https://miyazaki.aeonmall.jp/news/shopnews/cb1cf4d4-e078-48b7-9470-92b39e2d4fa8": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/2106ca86-c492-40d5-91db-2d4c38139c43": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/f1015a16-7e88-4acb-ade0-21cbc4389993": null,
-  "https://miyazaki.aeonmall.jp/news/shopnews/8bcd9f40-6ef1-4da8-9b4c-a7b59596159c": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/27ae0e90-ca71-40cc-b934-d2692fd1465a": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/bdf28482-4d2d-4001-a80c-7ed914bd3f7e": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/46e2a7b0-968d-4f2b-9cad-276c9524fae8": null,
@@ -156,7 +153,6 @@
   },
   "https://miyazaki.aeonmall.jp/news/shopnews/9bb9bccf-b531-4daa-81dc-3052dbc19df2": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/4eed89d0-6486-4467-b27d-e3b3b43781d8": null,
-  "https://miyazaki.aeonmall.jp/news/shopnews/f0c5aa47-827a-4a95-beba-25c9c47213cf": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/0dcdb228-9566-4e1c-a990-f0d6ee818319": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/06f04202-5c4f-4d4f-b51f-6f8ce7c76574": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/1571331d-2f2c-4a4d-9009-56c2d448100d": null,
@@ -171,26 +167,28 @@
   "https://miyazaki.aeonmall.jp/news/shopnews/62f5eb01-da6d-4fa2-ad48-2171379e7d14": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/2ac9552f-bf0e-4f68-85b5-b6fd7767e8e6": null,
   "https://miyazaki.aeonmall.jp/news/shopnews/065d34e8-8381-4646-a0f1-da978635f827": null,
-  "https://miyazaki.aeonmall.jp/news/shopnews/6fbc00de-bcc5-4844-8bc4-1c24c9a0be75": null
+  "https://miyazaki.aeonmall.jp/news/shopnews/6fbc00de-bcc5-4844-8bc4-1c24c9a0be75": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/78aaac95-d85c-4b24-bdd7-4948b39e14ed": null,
+  "https://miyazaki.aeonmall.jp/news/shopnews/a0ff1a9c-18cb-4c13-9e02-d4f145ce3ea5": null
  },
  "pages": {
   "魁力屋": {
    "京都漆黒醤油ラメン": {
     "name": "京都漆黒醤油ラーメン",
     "from": "2026-12-24",
-    "seen": "2026-12-30",
+    "seen": "2026-12-31",
     "end": ""
    },
    "背脂生姜味噌らぁめん": {
     "name": "背脂生姜味噌らぁめん",
     "from": "2026-12-24",
-    "seen": "2026-12-30",
+    "seen": "2026-12-31",
     "end": ""
    },
    "北海道濃厚味噌らぁめん": {
     "name": "北海道濃厚味噌らぁめん",
     "from": "2026-12-24",
-    "seen": "2026-12-30",
+    "seen": "2026-12-31",
     "end": ""
    }
   },
@@ -198,31 +196,31 @@
    "広島県産牡蠣とカブの出汁豆乳仕立て": {
     "name": "広島県産牡蠣とカブの出汁豆乳仕立て",
     "from": "2026-12-24",
-    "seen": "2026-12-30",
+    "seen": "2026-12-31",
     "end": "2027年2月28日まで"
    },
    "広島県産牡蠣とカブのバタしょう油": {
     "name": "広島県産牡蠣とカブのバターしょう油",
     "from": "2026-12-24",
-    "seen": "2026-12-30",
+    "seen": "2026-12-31",
     "end": "2027年2月28日まで"
    },
    "天恵美豚とカブのみぞれスプパスタ": {
     "name": "天恵美豚とカブのみぞれスープパスタ",
     "from": "2026-12-24",
-    "seen": "2026-12-30",
+    "seen": "2026-12-31",
     "end": "2027年2月28日まで"
    },
    "天恵美豚とカブ長ネギのおろしポン酢": {
     "name": "天恵美豚とカブ・長ネギのおろしポン酢",
     "from": "2026-12-24",
-    "seen": "2026-12-30",
+    "seen": "2026-12-31",
     "end": "2027年2月28日まで"
    },
    "うにのビスマルクピッツァ": {
     "name": "うにのビスマルクピッツァ",
     "from": "2026-12-24",
-    "seen": "2026-12-30",
+    "seen": "2026-12-31",
     "end": "2027年2月28日まで"
    }
   },
@@ -230,49 +228,49 @@
    "フォンダンショコラショコリキサ": {
     "name": "フォンダンショコラ ショコリキサー",
     "from": "2027-01-08",
-    "seen": "2026-12-30",
+    "seen": "2026-12-31",
     "end": ""
    },
    "ドバイチョコレトショコリキサ": {
     "name": "ドバイチョコレート ショコリキサー",
     "from": "2025-12-11",
-    "seen": "2026-12-30",
+    "seen": "2026-12-31",
     "end": ""
    },
    "ティラミスショコリキサ": {
     "name": "ティラミス ショコリキサー",
     "from": "2026-11-27",
-    "seen": "2026-12-30",
+    "seen": "2026-12-31",
     "end": ""
    },
    "ロイヤルミルクティホットショコリキサ": {
     "name": "ロイヤルミルクティー ホットショコリキサー",
     "from": "2026-11-27",
-    "seen": "2026-12-30",
+    "seen": "2026-12-31",
     "end": ""
    },
    "ミルクチョコレトマカダミアヘゼルナッツショコリキサ": {
     "name": "ミルクチョコレート マカダミア＆ヘーゼルナッツ ショコリキサー",
     "from": "2026-11-13",
-    "seen": "2026-12-30",
+    "seen": "2026-12-31",
     "end": ""
    },
    "クレムブリュレショコリキサ": {
     "name": "クレームブリュレ ショコリキサー",
     "from": "2026-12-24",
-    "seen": "2026-12-30",
+    "seen": "2026-12-31",
     "end": ""
    },
    "ホットショコリキサスパイスチャイ": {
     "name": "ホットショコリキサー スパイスチャイ",
     "from": "2026-12-24",
-    "seen": "2026-12-30",
+    "seen": "2026-12-31",
     "end": ""
    },
    "ホットショコリキサ宇治抹茶": {
     "name": "ホットショコリキサー 宇治抹茶",
     "from": "2026-10-02",
-    "seen": "2026-12-30",
+    "seen": "2026-12-31",
     "end": ""
    }
   }
@@ -1401,6 +1399,11 @@
   ],
   "Dipper Dan": [
    {
+    "date": "2026-12-30",
+    "title": "2027年福袋引換券のご利用について（発注システム障害影響による影響）",
+    "src": "https://dipperdan.jp/13573/"
+   },
+   {
     "date": "2026-12-28",
     "title": "発注システム障害による品切れ発生につきまして",
     "src": "https://dipperdan.jp/13566/"
@@ -1424,11 +1427,6 @@
     "date": "2026-12-01",
     "title": "＼新登場／冬季限定クレープ＆ドリンク「mellow marshmallow (メロウ マシュマロ)」",
     "src": "https://dipperdan.jp/13445/"
-   },
-   {
-    "date": "2026-11-10",
-    "title": "★2026年11月 NEW OPEN！★「イオンモール 伊達」店",
-    "src": "https://dipperdan.jp/13438/"
    }
   ],
   "とんかつ 濱かつ": [
